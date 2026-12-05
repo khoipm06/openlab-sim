@@ -1,0 +1,86 @@
+{
+  "standard": "au-acara",
+  "standardTitle": "ACARA — Australian Curriculum: Science (v9.0, Years 7-10) and Senior Secondary Physics (Units 1-4)",
+  "entries": [
+    {
+      "code": "AC9S6U03",
+      "title": "Investigate the transfer and transformation of energy in electrical circuits, including the role of circuit components, insulators and conductors",
+      "gradeBand": "7-10",
+      "subject": "physics",
+      "topic": "electric-circuits",
+      "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/curriculum-workbook.xlsx"
+    },
+    {
+      "code": "AC9S7U04",
+      "title": "Investigate and represent balanced and unbalanced forces, including gravitational force, and relate changes in an object's motion to its mass and the forces acting on it",
+      "gradeBand": "7-10",
+      "subject": "physics",
+      "topic": "forces-and-motion",
+      "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/curriculum-workbook.xlsx"
+    },
+    {
+      "code": "AC9S8U01",
+      "title": "Recognise cells as the basic units of living things, compare plant and animal cells, and describe the functions of specialised cell structures and organelles",
+      "gradeBand": "7-10",
+      "subject": "biology",
+      "topic": "cell-membrane-transport",
+      "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/curriculum-workbook.xlsx"
+    },
+    {
+      "code": "AC9S8U05",
+      "title": "Classify different types of energy as kinetic or potential and investigate energy transfer and transformations in simple systems",
+      "gradeBand": "7-10",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/curriculum-workbook.xlsx"
+    },
+    {
+      "code": "AC9S8U06",
+      "title": "Classify matter as elements, compounds or mixtures and compare different representations, including 2D and 3D models, symbols for elements and formulas for molecules and compounds",
+      "gradeBand": "7-10",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/curriculum-workbook.xlsx"
+    },
+    {
+      "code": "AC9S9U04",
+      "title": "Use wave and particle models to describe energy transfer through different mediums and examine the usefulness of each model for explaining phenomena",
+      "gradeBand": "7-10",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/curriculum-workbook.xlsx"
+    },
+    {
+      "code": "AC9S9U05",
+      "title": "Apply the law of conservation of energy to analyse system efficiency in terms of energy inputs, outputs, transfers and transformations",
+      "gradeBand": "7-10",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/curriculum-workbook.xlsx"
+    },
+    {
+      "code": "AC9S10U05",
+      "title": "Investigate Newton's laws of motion and quantitatively analyse the relationship between force, mass and acceleration of objects",
+      "gradeBand": "7-10",
+      "subject": "physics",
+      "topic": "forces-and-motion",
+      "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/curriculum-workbook.xlsx"
+    },
+    {
+      "code": "ACSPH044",
+      "title": "Circuit analysis and design: calculation of the potential difference across, the current in, and the power supplied to, components in series, parallel and series/parallel circuits (Physics Unit 1: Thermal, nuclear and electrical physics)",
+      "gradeBand": "11-12",
+      "subject": "physics",
+      "topic": "electric-circuits",
+      "source": "https://www.australiancurriculum.edu.au/senior-secondary-curriculum"
+    },
+    {
+      "code": "ACSPH063",
+      "title": "Apply Newton's first two laws of motion to a variety of everyday situations, including both static and dynamic examples (Physics Unit 2: Linear motion and waves)",
+      "gradeBand": "11-12",
+      "subject": "physics",
+      "topic": "forces-and-motion",
+      "source": "https://www.australiancurriculum.edu.au/senior-secondary-curriculum"
+    }
+  ]
+}

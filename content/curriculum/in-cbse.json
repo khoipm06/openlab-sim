@@ -1,0 +1,78 @@
+{
+  "standard": "in-cbse",
+  "standardTitle": "CBSE / NCERT (India) — Classes 9-12",
+  "entries": [
+    {
+      "code": "PHY-XI-Ch3",
+      "title": "Motion in a Plane (Class 11 Physics)",
+      "gradeBand": "11-12",
+      "subject": "physics",
+      "topic": "projectile-motion",
+      "source": "http://ncert.nic.in/textbook.php?keph1=0-3"
+    },
+    {
+      "code": "PHY-XI-Ch4",
+      "title": "Laws of Motion (Class 11 Physics)",
+      "gradeBand": "11-12",
+      "subject": "physics",
+      "topic": "forces-and-motion",
+      "source": "http://ncert.nic.in/textbook.php?keph1=0-4"
+    },
+    {
+      "code": "PHY-XI-Ch5",
+      "title": "Work, Energy and Power (Class 11 Physics)",
+      "gradeBand": "11-12",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "http://ncert.nic.in/textbook.php?keph1=0-5"
+    },
+    {
+      "code": "PHY-XI-Ch7",
+      "title": "Gravitation (Class 11 Physics)",
+      "gradeBand": "11-12",
+      "subject": "physics",
+      "topic": "gravity-and-orbits",
+      "source": "http://ncert.nic.in/textbook.php?keph1=0-7"
+    },
+    {
+      "code": "PHY-XII-Ch3",
+      "title": "Current Electricity (Class 12 Physics)",
+      "gradeBand": "11-12",
+      "subject": "physics",
+      "topic": "electric-circuits",
+      "source": "http://ncert.nic.in/textbook.php?leph1=0-3"
+    },
+    {
+      "code": "CHE-XI-Ch4",
+      "title": "Chemical Bonding and Molecular Structure (Class 11 Chemistry)",
+      "gradeBand": "11-12",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "http://ncert.nic.in/textbook.php?kech1=0-4"
+    },
+    {
+      "code": "BIO-XI-Ch8",
+      "title": "Cell: The Unit of Life (Class 11 Biology)",
+      "gradeBand": "11-12",
+      "subject": "biology",
+      "topic": "cell-membrane-transport",
+      "source": "http://ncert.nic.in/textbook.php?kebo1=0-8"
+    },
+    {
+      "code": "MTH-XI-Ch2",
+      "title": "Relations and Functions (Class 11 Mathematics)",
+      "gradeBand": "11-12",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "http://ncert.nic.in/textbook.php?kemh1=0-2"
+    },
+    {
+      "code": "SCI-IX-Ch7",
+      "title": "Work, Energy and Simple Machines (Class 9 Science)",
+      "gradeBand": "9-10",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "http://ncert.nic.in/textbook.php?iesc1=0-7"
+    }
+  ]
+}

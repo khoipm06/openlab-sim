@@ -1,0 +1,126 @@
+{
+  "standard": "vn-gdpt",
+  "standardTitle": "Chương trình Giáo dục phổ thông 2018 (Việt Nam) — Vật lí, Hóa học, Sinh học, Toán học THPT, ban hành kèm Thông tư 32/2018/TT-BGDĐT",
+  "entries": [
+    {
+      "code": "Vật lí 10 · Bài 12",
+      "title": "Chuyển động ném (Vật lí 10, Kết nối tri thức với cuộc sống)",
+      "gradeBand": "10",
+      "subject": "physics",
+      "topic": "projectile-motion",
+      "source": "http://c3giongrieng.edu.vn/images/Upload/n_5843.pdf"
+    },
+    {
+      "code": "Vật lí 10 · Bài 23",
+      "title": "Năng lượng. Công cơ học (Vật lí 10, Kết nối tri thức với cuộc sống)",
+      "gradeBand": "10",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "http://c3giongrieng.edu.vn/images/Upload/n_5843.pdf"
+    },
+    {
+      "code": "Vật lí 10 · Bài 26",
+      "title": "Cơ năng và định luật bảo toàn cơ năng (Vật lí 10, Kết nối tri thức với cuộc sống)",
+      "gradeBand": "10",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "http://c3giongrieng.edu.vn/images/Upload/n_5843.pdf"
+    },
+    {
+      "code": "Vật lí 10 · Bài 32",
+      "title": "Lực hướng tâm và gia tốc hướng tâm (Vật lí 10, Kết nối tri thức với cuộc sống)",
+      "gradeBand": "10",
+      "subject": "physics",
+      "topic": "gravity-and-orbits",
+      "source": "http://c3giongrieng.edu.vn/images/Upload/n_5843.pdf"
+    },
+    {
+      "code": "Vật lí 11 · Chương IV",
+      "title": "Dòng điện. Mạch điện (Vật lí 11, Kết nối tri thức với cuộc sống)",
+      "gradeBand": "11",
+      "subject": "physics",
+      "topic": "electric-circuits",
+      "source": "http://c3giongrieng.edu.vn/images/Upload/n_5843.pdf"
+    },
+    {
+      "code": "Vật lí 11 · Bài 22",
+      "title": "Cường độ dòng điện (Vật lí 11, Kết nối tri thức với cuộc sống)",
+      "gradeBand": "11",
+      "subject": "physics",
+      "topic": "electric-circuits",
+      "source": "http://c3giongrieng.edu.vn/images/Upload/n_5843.pdf"
+    },
+    {
+      "code": "Vật lí 11 · Bài 24",
+      "title": "Nguồn điện (Vật lí 11, Kết nối tri thức với cuộc sống)",
+      "gradeBand": "11",
+      "subject": "physics",
+      "topic": "electric-circuits",
+      "source": "http://c3giongrieng.edu.vn/images/Upload/n_5843.pdf"
+    },
+    {
+      "code": "Hóa học 10 · Bài 1",
+      "title": "Cấu tạo nguyên tử (Hóa học 10, Kết nối tri thức với cuộc sống)",
+      "gradeBand": "10",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "https://thcshuonglam.huongkhe.edu.vn/upload/55788/20220617/13__CT_Hoa_hoc_38c19.pdf"
+    },
+    {
+      "code": "Hóa học 10 · Bài 3",
+      "title": "Cấu trúc lớp vỏ electron nguyên tử (Hóa học 10, Kết nối tri thức với cuộc sống)",
+      "gradeBand": "10",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "https://thcshuonglam.huongkhe.edu.vn/upload/55788/20220617/13__CT_Hoa_hoc_38c19.pdf"
+    },
+    {
+      "code": "Hóa học 10 · Bài 10",
+      "title": "Quy tắc octet (Hóa học 10, Kết nối tri thức với cuộc sống)",
+      "gradeBand": "10",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "https://thcshuonglam.huongkhe.edu.vn/upload/55788/20220617/13__CT_Hoa_hoc_38c19.pdf"
+    },
+    {
+      "code": "Hóa học 10 · Bài 11",
+      "title": "Liên kết ion (Hóa học 10, Kết nối tri thức với cuộc sống)",
+      "gradeBand": "10",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "https://thcshuonglam.huongkhe.edu.vn/upload/55788/20220617/13__CT_Hoa_hoc_38c19.pdf"
+    },
+    {
+      "code": "Hóa học 10 · Bài 12",
+      "title": "Liên kết cộng hóa trị (Hóa học 10, Kết nối tri thức với cuộc sống)",
+      "gradeBand": "10",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "https://thcshuonglam.huongkhe.edu.vn/upload/55788/20220617/13__CT_Hoa_hoc_38c19.pdf"
+    },
+    {
+      "code": "Sinh học 10 · Bài 10",
+      "title": "Trao đổi chất qua màng tế bào (Sinh học 10, Kết nối tri thức với cuộc sống)",
+      "gradeBand": "10",
+      "subject": "biology",
+      "topic": "cell-membrane-transport",
+      "source": "https://thcsandong.haiphong.edu.vn/van-ban-nganh/chuong-trinh-giao-duc-pho-thong-mon-sinh-hoc-ban-hanh-kem-theo-thong-tu-so-3220/ctmb/20405/91191"
+    },
+    {
+      "code": "Toán 10 · Hàm số bậc nhất",
+      "title": "Hàm số bậc nhất y = ax + b (a ≠ 0) và đồ thị (Toán 10, Chương trình GDPT 2018)",
+      "gradeBand": "10-12",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://thcshuonglam.huongkhe.edu.vn/upload/55788/20220617/3__CT_Toan_a6d45.pdf"
+    },
+    {
+      "code": "Toán 10 · Hàm số y = ax²",
+      "title": "Hàm số y = ax² (a ≠ 0) và đồ thị (Toán 10, Chương trình GDPT 2018)",
+      "gradeBand": "10-12",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://thcshuonglam.huongkhe.edu.vn/upload/55788/20220617/3__CT_Toan_a6d45.pdf"
+    }
+  ]
+}

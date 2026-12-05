@@ -1,0 +1,94 @@
+{
+  "standard": "ib-myp",
+  "standardTitle": "IB Middle Years Programme (ages 11-16) — Sciences and Mathematics (criteria and related concepts)",
+  "entries": [
+    {
+      "code": "Sciences Criterion A",
+      "title": "Criterion A: Knowing and understanding (MYP Sciences)",
+      "gradeBand": "11-16",
+      "subject": "physics",
+      "topic": "projectile-motion",
+      "source": "https://resources.finalsite.net/images/v1564700396/istanganika/ae4kofob8ax3fol2uwbg/IB_MYP_Subject_Briefs.pdf"
+    },
+    {
+      "code": "Sciences Criterion B",
+      "title": "Criterion B: Inquiring and designing (MYP Sciences)",
+      "gradeBand": "11-16",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "https://resources.finalsite.net/images/v1564700396/istanganika/ae4kofob8ax3fol2uwbg/IB_MYP_Subject_Briefs.pdf"
+    },
+    {
+      "code": "Sciences Criterion C",
+      "title": "Criterion C: Processing and evaluating (MYP Sciences)",
+      "gradeBand": "11-16",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "https://resources.finalsite.net/images/v1564700396/istanganika/ae4kofob8ax3fol2uwbg/IB_MYP_Subject_Briefs.pdf"
+    },
+    {
+      "code": "Sciences Criterion D",
+      "title": "Criterion D: Reflecting on the impacts of science (MYP Sciences)",
+      "gradeBand": "11-16",
+      "subject": "biology",
+      "topic": "cell-membrane-transport",
+      "source": "https://resources.finalsite.net/images/v1564700396/istanganika/ae4kofob8ax3fol2uwbg/IB_MYP_Subject_Briefs.pdf"
+    },
+    {
+      "code": "Sciences related concept: movement",
+      "title": "Related concept: Movement (MYP Sciences)",
+      "gradeBand": "11-16",
+      "subject": "physics",
+      "topic": "projectile-motion",
+      "source": "https://resources.finalsite.net/images/v1564700396/istanganika/ae4kofob8ax3fol2uwbg/IB_MYP_Subject_Briefs.pdf"
+    },
+    {
+      "code": "Sciences related concept: energy",
+      "title": "Related concept: Energy (MYP Sciences)",
+      "gradeBand": "11-16",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "https://resources.finalsite.net/images/v1564700396/istanganika/ae4kofob8ax3fol2uwbg/IB_MYP_Subject_Briefs.pdf"
+    },
+    {
+      "code": "Sciences related concept: models",
+      "title": "Related concept: Models (MYP Sciences)",
+      "gradeBand": "11-16",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "https://resources.finalsite.net/images/v1564700396/istanganika/ae4kofob8ax3fol2uwbg/IB_MYP_Subject_Briefs.pdf"
+    },
+    {
+      "code": "Mathematics Criterion A",
+      "title": "Criterion A: Knowing and understanding (MYP Mathematics)",
+      "gradeBand": "11-16",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://resources.finalsite.net/images/v1740389083/dfsdorg/elkw7fgtro5my0djsont/mypbrief-math.pdf"
+    },
+    {
+      "code": "Mathematics Criterion B",
+      "title": "Criterion B: Investigating patterns (MYP Mathematics)",
+      "gradeBand": "11-16",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://resources.finalsite.net/images/v1740389083/dfsdorg/elkw7fgtro5my0djsont/mypbrief-math.pdf"
+    },
+    {
+      "code": "Mathematics Criterion C",
+      "title": "Criterion C: Communicating (MYP Mathematics)",
+      "gradeBand": "11-16",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://resources.finalsite.net/images/v1740389083/dfsdorg/elkw7fgtro5my0djsont/mypbrief-math.pdf"
+    },
+    {
+      "code": "Mathematics Criterion D",
+      "title": "Criterion D: Applying mathematics in real-life contexts (MYP Mathematics)",
+      "gradeBand": "11-16",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://resources.finalsite.net/images/v1740389083/dfsdorg/elkw7fgtro5my0djsont/mypbrief-math.pdf"
+    }
+  ]
+}

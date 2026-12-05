@@ -1,0 +1,78 @@
+{
+  "standard": "jp-mext",
+  "standardTitle": "Japan MEXT — 学習指導要領（高等学校, 平成30年告示）: 理科 (物理基礎・化学基礎・生物) and 数学I/II",
+  "entries": [
+    {
+      "code": "物理基礎-(1)運動とエネルギー：運動の表し方・様々な力とその働き",
+      "title": "物体の運動とエネルギー：運動の表し方、様々な力とその働き",
+      "gradeBand": "10-12",
+      "subject": "physics",
+      "topic": "forces-and-motion",
+      "source": "https://www.mext.go.jp/content/20230120-mxt_kyoiku02-100002604_03.pdf"
+    },
+    {
+      "code": "物理基礎-(1)運動とエネルギー：力学的エネルギー",
+      "title": "物体の運動とエネルギー：力学的エネルギー（運動エネルギーと位置エネルギー、力学的エネルギーの保存）",
+      "gradeBand": "10-12",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "https://www.mext.go.jp/content/20230120-mxt_kyoiku02-100002604_03.pdf"
+    },
+    {
+      "code": "物理基礎-(2)様々な物理現象とエネルギーの利用",
+      "title": "様々な物理現象とエネルギーの利用：熱（原子や分子の熱運動、熱と仕事の変換）",
+      "gradeBand": "10-12",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "https://www.mext.go.jp/content/20230120-mxt_kyoiku02-100002604_03.pdf"
+    },
+    {
+      "code": "物理基礎-(4)電気と磁気",
+      "title": "電気と磁気：電気と電流（電気回路における基本的な法則）",
+      "gradeBand": "10-12",
+      "subject": "physics",
+      "topic": "electric-circuits",
+      "source": "https://www.mext.go.jp/content/20230120-mxt_kyoiku02-100002604_03.pdf"
+    },
+    {
+      "code": "化学基礎-(2)物質の構成",
+      "title": "物質の構成：物質と化学結合（イオン結合、共有結合）",
+      "gradeBand": "10-12",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "https://www.mext.go.jp/content/20230120-mxt_kyoiku02-100002604_03.pdf"
+    },
+    {
+      "code": "生物-(2)生命現象と物質",
+      "title": "生命現象と物質：生体物質と細胞（生体膜を含む細胞の構造と機能）",
+      "gradeBand": "10-12",
+      "subject": "biology",
+      "topic": "cell-membrane-transport",
+      "source": "https://www.mext.go.jp/content/20230120-mxt_kyoiku02-100002604_03.pdf"
+    },
+    {
+      "code": "数学Ⅰ-(3)二次関数",
+      "title": "二次関数：二次関数の値の変化やグラフの特徴",
+      "gradeBand": "10-12",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://www.mext.go.jp/content/20230120-mxt_kyoiku02-100002604_03.pdf"
+    },
+    {
+      "code": "数学Ⅱ-(3)指数関数・対数関数",
+      "title": "指数関数・対数関数：関数の値の変化やグラフの特徴",
+      "gradeBand": "10-12",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://www.mext.go.jp/content/20230120-mxt_kyoiku02-100002604_03.pdf"
+    },
+    {
+      "code": "数学Ⅱ-(5)微分・積分の考え",
+      "title": "微分・積分の考え：導関数、接線と関数の値の増減（グラフの変化）",
+      "gradeBand": "10-12",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://www.mext.go.jp/content/20230120-mxt_kyoiku02-100002604_03.pdf"
+    }
+  ]
+}

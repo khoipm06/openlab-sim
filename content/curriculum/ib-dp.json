@@ -1,0 +1,134 @@
+{
+  "standard": "ib-dp",
+  "standardTitle": "IB Diploma Programme (ages 16-19) — Group 4 sciences and mathematics guides (Physics, Chemistry, Biology first assessment 2025; Mathematics first assessment 2021)",
+  "entries": [
+    {
+      "code": "DP Physics A.1",
+      "title": "A.1 Kinematics",
+      "gradeBand": "16-19",
+      "subject": "physics",
+      "topic": "projectile-motion",
+      "source": "https://anatolia.edu.gr/images/highschool/IBDP/Physics%20Guide%202025.pdf"
+    },
+    {
+      "code": "DP Physics A.2",
+      "title": "A.2 Forces and momentum",
+      "gradeBand": "16-19",
+      "subject": "physics",
+      "topic": "projectile-motion",
+      "source": "https://anatolia.edu.gr/images/highschool/IBDP/Physics%20Guide%202025.pdf"
+    },
+    {
+      "code": "DP Physics A.3",
+      "title": "A.3 Work, energy and power",
+      "gradeBand": "16-19",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "https://anatolia.edu.gr/images/highschool/IBDP/Physics%20Guide%202025.pdf"
+    },
+    {
+      "code": "DP Physics A.4",
+      "title": "A.4 Rigid body mechanics",
+      "gradeBand": "16-19",
+      "subject": "physics",
+      "topic": "gravity-and-orbits",
+      "source": "https://anatolia.edu.gr/images/highschool/IBDP/Physics%20Guide%202025.pdf"
+    },
+    {
+      "code": "DP Physics B.5",
+      "title": "B.5 Current and circuits",
+      "gradeBand": "16-19",
+      "subject": "physics",
+      "topic": "electric-circuits",
+      "source": "https://anatolia.edu.gr/images/highschool/IBDP/Physics%20Guide%202025.pdf"
+    },
+    {
+      "code": "DP Physics D.1",
+      "title": "D.1 Gravitational fields",
+      "gradeBand": "16-19",
+      "subject": "physics",
+      "topic": "gravity-and-orbits",
+      "source": "https://anatolia.edu.gr/images/highschool/IBDP/Physics%20Guide%202025.pdf"
+    },
+    {
+      "code": "DP Chemistry Structure 1.2",
+      "title": "Structure 1.2 The nuclear atom",
+      "gradeBand": "16-19",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "https://anatolia.edu.gr/images/highschool/IBDP/Chemistry%20Guide%202025.pdf"
+    },
+    {
+      "code": "DP Chemistry Structure 1.3",
+      "title": "Structure 1.3 Electron configurations",
+      "gradeBand": "16-19",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "https://anatolia.edu.gr/images/highschool/IBDP/Chemistry%20Guide%202025.pdf"
+    },
+    {
+      "code": "DP Chemistry Structure 2.1",
+      "title": "Structure 2.1 The ionic model",
+      "gradeBand": "16-19",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "https://anatolia.edu.gr/images/highschool/IBDP/Chemistry%20Guide%202025.pdf"
+    },
+    {
+      "code": "DP Chemistry Structure 2.2",
+      "title": "Structure 2.2 The covalent model",
+      "gradeBand": "16-19",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "https://anatolia.edu.gr/images/highschool/IBDP/Chemistry%20Guide%202025.pdf"
+    },
+    {
+      "code": "DP Biology B2.1",
+      "title": "B2.1 Membranes and membrane transport",
+      "gradeBand": "16-19",
+      "subject": "biology",
+      "topic": "cell-membrane-transport",
+      "source": "https://anatolia.edu.gr/images/highschool/IBDP/Biology%20Guide%202025.pdf"
+    },
+    {
+      "code": "DP Biology B2.1.5",
+      "title": "B2.1.5 Movement of water molecules across membranes by osmosis and the role of aquaporins",
+      "gradeBand": "16-19",
+      "subject": "biology",
+      "topic": "cell-membrane-transport",
+      "source": "https://anatolia.edu.gr/images/highschool/IBDP/Biology%20Guide%202025.pdf"
+    },
+    {
+      "code": "DP Biology B2.1.7",
+      "title": "B2.1.7 Pump proteins for active transport",
+      "gradeBand": "16-19",
+      "subject": "biology",
+      "topic": "cell-membrane-transport",
+      "source": "https://anatolia.edu.gr/images/highschool/IBDP/Biology%20Guide%202025.pdf"
+    },
+    {
+      "code": "DP Mathematics AA SL 2.2",
+      "title": "SL 2.2 Concept of a function, domain, range and graph",
+      "gradeBand": "16-19",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://ibmathematics.org/wp-content/uploads/2025/06/mathematics-analysis-and-approaches-guide-en_2fee6541-b171-4cba-aa13-afa2a5ac98eb.pdf"
+    },
+    {
+      "code": "DP Mathematics AA SL 2.6",
+      "title": "SL 2.6 The quadratic function f(x) = ax² + bx + c: its graph",
+      "gradeBand": "16-19",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://ibmathematics.org/wp-content/uploads/2025/06/mathematics-analysis-and-approaches-guide-en_2fee6541-b171-4cba-aa13-afa2a5ac98eb.pdf"
+    },
+    {
+      "code": "DP Mathematics AI SL 2.2",
+      "title": "SL 2.2 Concept of a function, domain, range and graph",
+      "gradeBand": "16-19",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://ibmathematics.org/wp-content/uploads/2019/09/AI-guide.pdf"
+    }
+  ]
+}

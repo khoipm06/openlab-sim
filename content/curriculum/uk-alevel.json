@@ -1,0 +1,118 @@
+{
+  "standard": "uk-alevel",
+  "standardTitle": "GCE A-Level (England, AQA specifications: Physics 7408, Chemistry 7405, Biology 7402, Mathematics 7357)",
+  "entries": [
+    {
+      "code": "3.4.1.4",
+      "title": "Projectile motion",
+      "gradeBand": "16-18",
+      "subject": "physics",
+      "topic": "projectile-motion",
+      "source": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/mechanics-and-materials"
+    },
+    {
+      "code": "3.4.1.7",
+      "title": "Work, energy and power",
+      "gradeBand": "16-18",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/mechanics-and-materials"
+    },
+    {
+      "code": "3.4.1.8",
+      "title": "Conservation of energy",
+      "gradeBand": "16-18",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/mechanics-and-materials"
+    },
+    {
+      "code": "3.5.1.1",
+      "title": "Basics of electricity",
+      "gradeBand": "16-18",
+      "subject": "physics",
+      "topic": "electric-circuits",
+      "source": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electricity"
+    },
+    {
+      "code": "3.5.1.4",
+      "title": "Circuits",
+      "gradeBand": "16-18",
+      "subject": "physics",
+      "topic": "electric-circuits",
+      "source": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/electricity"
+    },
+    {
+      "code": "3.7.2.1",
+      "title": "Newton's law",
+      "gradeBand": "16-18",
+      "subject": "physics",
+      "topic": "gravity-and-orbits",
+      "source": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    },
+    {
+      "code": "3.7.2.4",
+      "title": "Orbits of planets and satellites",
+      "gradeBand": "16-18",
+      "subject": "physics",
+      "topic": "gravity-and-orbits",
+      "source": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content/fields-and-their-consequences-a-level-only"
+    },
+    {
+      "code": "3.1.1.3",
+      "title": "Electron configuration",
+      "gradeBand": "16-18",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "https://www.aqa.org.uk/subjects/chemistry/a-level/chemistry-7405/specification/subject-content/physical-chemistry"
+    },
+    {
+      "code": "3.1.3.2",
+      "title": "Nature of covalent and dative covalent bonds",
+      "gradeBand": "16-18",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "https://www.aqa.org.uk/subjects/chemistry/a-level/chemistry-7405/specification/subject-content/physical-chemistry"
+    },
+    {
+      "code": "3.1.3.4",
+      "title": "Bonding and physical properties",
+      "gradeBand": "16-18",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "https://www.aqa.org.uk/subjects/chemistry/a-level/chemistry-7405/specification/subject-content/physical-chemistry"
+    },
+    {
+      "code": "3.1.3.5",
+      "title": "Shapes of simple molecules and ions",
+      "gradeBand": "16-18",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "https://www.aqa.org.uk/subjects/chemistry/a-level/chemistry-7405/specification/subject-content/physical-chemistry"
+    },
+    {
+      "code": "3.2.3",
+      "title": "Transport across cell membranes",
+      "gradeBand": "16-18",
+      "subject": "biology",
+      "topic": "cell-membrane-transport",
+      "source": "https://www.aqa.org.uk/subjects/biology/a-level/biology-7402/specification/subject-content/cells"
+    },
+    {
+      "code": "B3",
+      "title": "Work with quadratic functions and their graphs",
+      "gradeBand": "16-18",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://www.aqa.org.uk/subjects/mathematics/a-level/mathematics-7357/specification/subject-content/b-algebra-and-functions"
+    },
+    {
+      "code": "B7",
+      "title": "Understand and use graphs of functions",
+      "gradeBand": "16-18",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://www.aqa.org.uk/subjects/mathematics/a-level/mathematics-7357/specification/subject-content/b-algebra-and-functions"
+    }
+  ]
+}

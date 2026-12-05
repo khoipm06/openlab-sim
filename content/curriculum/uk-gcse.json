@@ -1,0 +1,134 @@
+{
+  "standard": "uk-gcse",
+  "standardTitle": "AQA GCSE — United Kingdom (AQA specifications 8300, 8461, 8462, 8463)",
+  "entries": [
+    {
+      "code": "A9",
+      "title": "Plot graphs of equations that correspond to straight-line graphs in the coordinate plane",
+      "gradeBand": "14-16",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://www.aqa.org.uk/subjects/mathematics/gcse/mathematics-8300/specification/subject-content/3.2-algebra"
+    },
+    {
+      "code": "A10",
+      "title": "Identify and interpret gradients and intercepts of linear functions graphically and algebraically",
+      "gradeBand": "14-16",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://www.aqa.org.uk/subjects/mathematics/gcse/mathematics-8300/specification/subject-content/3.2-algebra"
+    },
+    {
+      "code": "A12",
+      "title": "Recognise, sketch and interpret graphs of linear functions and quadratic functions",
+      "gradeBand": "14-16",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://www.aqa.org.uk/subjects/mathematics/gcse/mathematics-8300/specification/subject-content/3.2-algebra"
+    },
+    {
+      "code": "A14",
+      "title": "Plot and interpret graphs, and graphs of non-standard functions in real contexts, to find approximate solutions to problems such as simple kinematic problems involving distance, speed and acceleration",
+      "gradeBand": "14-16",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://www.aqa.org.uk/subjects/mathematics/gcse/mathematics-8300/specification/subject-content/3.2-algebra"
+    },
+    {
+      "code": "4.2.1.3",
+      "title": "Current, resistance and potential difference",
+      "gradeBand": "14-16",
+      "subject": "physics",
+      "topic": "electric-circuits",
+      "source": "https://www.aqa.org.uk/subjects/physics/gcse/physics-8463/specification/subject-content/electricity"
+    },
+    {
+      "code": "4.2.2",
+      "title": "Series and parallel circuits",
+      "gradeBand": "14-16",
+      "subject": "physics",
+      "topic": "electric-circuits",
+      "source": "https://www.aqa.org.uk/subjects/physics/gcse/physics-8463/specification/subject-content/electricity"
+    },
+    {
+      "code": "4.2.4.1",
+      "title": "Power",
+      "gradeBand": "14-16",
+      "subject": "physics",
+      "topic": "electric-circuits",
+      "source": "https://www.aqa.org.uk/subjects/physics/gcse/physics-8463/specification/subject-content/electricity"
+    },
+    {
+      "code": "4.5.6.1.4",
+      "title": "The distance–time relationship",
+      "gradeBand": "14-16",
+      "subject": "physics",
+      "topic": "projectile-motion",
+      "source": "https://www.aqa.org.uk/subjects/physics/gcse/physics-8463/specification/subject-content/forces"
+    },
+    {
+      "code": "4.5.6.1.5",
+      "title": "Acceleration",
+      "gradeBand": "14-16",
+      "subject": "physics",
+      "topic": "projectile-motion",
+      "source": "https://www.aqa.org.uk/subjects/physics/gcse/physics-8463/specification/subject-content/forces"
+    },
+    {
+      "code": "4.5.6.2.2",
+      "title": "Newton’s Second Law",
+      "gradeBand": "14-16",
+      "subject": "physics",
+      "topic": "projectile-motion",
+      "source": "https://www.aqa.org.uk/subjects/physics/gcse/physics-8463/specification/subject-content/forces"
+    },
+    {
+      "code": "4.1.1.2",
+      "title": "Changes in energy",
+      "gradeBand": "14-16",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "https://www.aqa.org.uk/subjects/physics/gcse/physics-8463/specification/subject-content/energy"
+    },
+    {
+      "code": "4.1.2.1",
+      "title": "Energy transfers in a system",
+      "gradeBand": "14-16",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "https://www.aqa.org.uk/subjects/physics/gcse/physics-8463/specification/subject-content/energy"
+    },
+    {
+      "code": "4.2.1.1",
+      "title": "Chemical bonds",
+      "gradeBand": "14-16",
+      "subject": "chemistry",
+      "topic": "molecular-structure-and-bonding",
+      "source": "https://www.aqa.org.uk/subjects/chemistry/gcse/chemistry-8462/specification/subject-content/bonding-structure-and-the-properties-of-matter"
+    },
+    {
+      "code": "4.2.1.4",
+      "title": "Covalent bonding",
+      "gradeBand": "14-16",
+      "subject": "chemistry",
+      "topic": "molecular-structure-and-bonding",
+      "source": "https://www.aqa.org.uk/subjects/chemistry/gcse/chemistry-8462/specification/subject-content/bonding-structure-and-the-properties-of-matter"
+    },
+    {
+      "code": "4.1.3.2",
+      "title": "Osmosis",
+      "gradeBand": "14-16",
+      "subject": "biology",
+      "topic": "cell-membrane-transport",
+      "source": "https://www.aqa.org.uk/subjects/biology/gcse/biology-8461/specification/subject-content/cell-biology"
+    },
+    {
+      "code": "4.8.1.3",
+      "title": "Orbital motion, natural and artificial satellites",
+      "gradeBand": "14-16",
+      "subject": "physics",
+      "topic": "gravity-orbits",
+      "source": "https://www.aqa.org.uk/subjects/physics/gcse/physics-8463/specification/subject-content/space-physics-physics-only"
+    }
+  ]
+}

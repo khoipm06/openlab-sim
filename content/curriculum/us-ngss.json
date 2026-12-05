@@ -1,0 +1,118 @@
+{
+  "standard": "us-ngss",
+  "standardTitle": "NGSS — Next Generation Science Standards (United States)",
+  "entries": [
+    {
+      "code": "HS-PS2-1",
+      "title": "Analyze data to support the claim that Newton’s second law of motion describes the mathematical relationship among the net force on a macroscopic object, its mass, and its acceleration.",
+      "gradeBand": "9-12",
+      "subject": "physics",
+      "topic": "functions-and-graphing",
+      "source": "https://www.nextgenscience.org/pe/hs-ps2-1-motion-and-stability-forces-and-interactions"
+    },
+    {
+      "code": "MS-PS2-2",
+      "title": "Plan an investigation to provide evidence that the change in an object’s motion depends on the sum of the forces on the object and the mass of the object.",
+      "gradeBand": "6-8",
+      "subject": "physics",
+      "topic": "projectile-motion",
+      "source": "https://www.nextgenscience.org/pe/ms-ps2-2-motion-and-stability-forces-and-interactions"
+    },
+    {
+      "code": "HS-PS2-4",
+      "title": "Use mathematical representations of Newton’s Law of Gravitation and Coulomb’s Law to describe and predict the gravitational and electrostatic forces between objects.",
+      "gradeBand": "9-12",
+      "subject": "physics",
+      "topic": "gravity-orbits",
+      "source": "https://www.nextgenscience.org/pe/hs-ps2-4-motion-and-stability-forces-and-interactions"
+    },
+    {
+      "code": "HS-ESS1-4",
+      "title": "Use mathematical or computational representations to predict the motion of orbiting objects in the solar system.",
+      "gradeBand": "9-12",
+      "subject": "physics",
+      "topic": "gravity-orbits",
+      "source": "https://www.nextgenscience.org/pe/hs-ess1-4-earths-place-universe"
+    },
+    {
+      "code": "HS-PS3-1",
+      "title": "Create a computational model to calculate the change in the energy of one component in a system when the change in energy of the other component(s) and energy flows in and out of the system are known.",
+      "gradeBand": "9-12",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "https://www.nextgenscience.org/pe/hs-ps3-1-energy"
+    },
+    {
+      "code": "HS-PS3-2",
+      "title": "Develop and use models to illustrate that energy at the macroscopic scale can be accounted for as a combination of energy associated with the motions of particles (objects) and energy associated with the relative positions of particles (objects).",
+      "gradeBand": "9-12",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "https://www.nextgenscience.org/pe/hs-ps3-2-energy"
+    },
+    {
+      "code": "HS-PS3-3",
+      "title": "Design, build, and refine a device that works within given constraints to convert one form of energy into another form of energy.",
+      "gradeBand": "9-12",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "https://www.nextgenscience.org/pe/hs-ps3-3-energy"
+    },
+    {
+      "code": "4-PS3-4",
+      "title": "Apply scientific ideas to design, test, and refine a device that converts energy from one form to another.",
+      "gradeBand": "3-5",
+      "subject": "physics",
+      "topic": "electric-circuits",
+      "source": "https://www.nextgenscience.org/pe/4-ps3-4-energy"
+    },
+    {
+      "code": "MS-PS1-1",
+      "title": "Develop models to describe the atomic composition of simple molecules and extended structures.",
+      "gradeBand": "6-8",
+      "subject": "chemistry",
+      "topic": "molecular-structure-and-bonding",
+      "source": "https://www.nextgenscience.org/pe/ms-ps1-1-matter-and-its-interactions"
+    },
+    {
+      "code": "MS-PS1-2",
+      "title": "Analyze and interpret data on the properties of substances before and after the substances interact to determine if a chemical reaction has occurred.",
+      "gradeBand": "6-8",
+      "subject": "chemistry",
+      "topic": "molecular-structure-and-bonding",
+      "source": "https://www.nextgenscience.org/pe/ms-ps1-2-matter-and-its-interactions"
+    },
+    {
+      "code": "MS-LS1-2",
+      "title": "Develop and use a model to describe the function of a cell as a whole and ways the parts of cells contribute to the function.",
+      "gradeBand": "6-8",
+      "subject": "biology",
+      "topic": "cell-membrane-transport",
+      "source": "https://www.nextgenscience.org/pe/ms-ls1-2-molecules-organisms-structures-and-processes"
+    },
+    {
+      "code": "MS-LS1-6",
+      "title": "Construct a scientific explanation based on evidence for the role of photosynthesis in the cycling of matter and flow of energy into and out of organisms.",
+      "gradeBand": "6-8",
+      "subject": "biology",
+      "topic": "energy",
+      "source": "https://www.nextgenscience.org/pe/ms-ls1-6-molecules-organisms-structures-and-processes"
+    },
+    {
+      "code": "MS-LS1-7",
+      "title": "Develop a model to describe how food is rearranged through chemical reactions forming new molecules that support growth and/or release energy as this matter moves through an organism.",
+      "gradeBand": "6-8",
+      "subject": "biology",
+      "topic": "energy",
+      "source": "https://www.nextgenscience.org/pe/ms-ls1-7-molecules-organisms-structures-and-processes"
+    },
+    {
+      "code": "MS-PS3-5",
+      "title": "Construct, use, and present arguments to support the claim that when the kinetic energy of an object changes, energy is transferred to or from the object.",
+      "gradeBand": "6-8",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "https://www.nextgenscience.org/pe/ms-ps3-5-energy"
+    }
+  ]
+}

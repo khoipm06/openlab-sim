@@ -1,0 +1,102 @@
+{
+  "standard": "us-ap",
+  "standardTitle": "AP — Advanced Placement (College Board, United States)",
+  "entries": [
+    {
+      "code": "AP Physics 1 Unit 1: Kinematics",
+      "title": "Kinematics",
+      "gradeBand": "11-12",
+      "subject": "physics",
+      "topic": "projectile-motion",
+      "source": "https://apcentral.collegeboard.org/courses/ap-physics-1"
+    },
+    {
+      "code": "AP Physics 1 Unit 2: Force and Translational Dynamics",
+      "title": "Force and Translational Dynamics",
+      "gradeBand": "11-12",
+      "subject": "physics",
+      "topic": "projectile-motion",
+      "source": "https://apcentral.collegeboard.org/courses/ap-physics-1"
+    },
+    {
+      "code": "AP Physics 1 Unit 3: Work, Energy, and Power",
+      "title": "Work, Energy, and Power",
+      "gradeBand": "11-12",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "https://apcentral.collegeboard.org/courses/ap-physics-1"
+    },
+    {
+      "code": "AP Physics 2 Unit 11: Electric Circuits",
+      "title": "Electric Circuits",
+      "gradeBand": "11-12",
+      "subject": "physics",
+      "topic": "electric-circuits",
+      "source": "https://apcentral.collegeboard.org/courses/ap-physics-2"
+    },
+    {
+      "code": "AP Chemistry Unit 1: Atomic Structure and Properties",
+      "title": "Atomic Structure and Properties",
+      "gradeBand": "11-12",
+      "subject": "chemistry",
+      "topic": "molecular-structure-and-bonding",
+      "source": "https://apcentral.collegeboard.org/courses/ap-chemistry"
+    },
+    {
+      "code": "AP Chemistry Unit 2: Compound Structure and Properties",
+      "title": "Compound Structure and Properties",
+      "gradeBand": "11-12",
+      "subject": "chemistry",
+      "topic": "molecular-structure-and-bonding",
+      "source": "https://apcentral.collegeboard.org/courses/ap-chemistry"
+    },
+    {
+      "code": "AP Chemistry Unit 6: Thermochemistry",
+      "title": "Thermochemistry",
+      "gradeBand": "11-12",
+      "subject": "chemistry",
+      "topic": "energy",
+      "source": "https://apcentral.collegeboard.org/courses/ap-chemistry"
+    },
+    {
+      "code": "AP Biology Unit 2: Cells",
+      "title": "Cells",
+      "gradeBand": "11-12",
+      "subject": "biology",
+      "topic": "cell-membrane-transport",
+      "source": "https://apcentral.collegeboard.org/courses/ap-biology"
+    },
+    {
+      "code": "AP Biology Unit 3: Cellular Energetics",
+      "title": "Cellular Energetics",
+      "gradeBand": "11-12",
+      "subject": "biology",
+      "topic": "energy",
+      "source": "https://apcentral.collegeboard.org/courses/ap-biology"
+    },
+    {
+      "code": "AP Precalculus Unit 1: Polynomial and Rational Functions",
+      "title": "Polynomial and Rational Functions",
+      "gradeBand": "11-12",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://apcentral.collegeboard.org/courses/ap-precalculus"
+    },
+    {
+      "code": "AP Precalculus Unit 2: Exponential and Logarithmic Functions",
+      "title": "Exponential and Logarithmic Functions",
+      "gradeBand": "11-12",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://apcentral.collegeboard.org/courses/ap-precalculus"
+    },
+    {
+      "code": "AP Precalculus Unit 3: Trigonometric and Polar Functions",
+      "title": "Trigonometric and Polar Functions",
+      "gradeBand": "11-12",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "https://apcentral.collegeboard.org/courses/ap-precalculus"
+    }
+  ]
+}

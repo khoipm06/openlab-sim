@@ -1,0 +1,78 @@
+{
+  "standard": "cn-curriculum",
+  "standardTitle": "普通高中课程标准（2017年版2020年修订）— China, Senior Secondary Curriculum Standards",
+  "entries": [
+    {
+      "code": "物理-必修2-2.2.2",
+      "title": "曲线运动：平抛运动的规律与抛体运动分析",
+      "gradeBand": "10-12",
+      "subject": "physics",
+      "topic": "projectile-motion",
+      "source": "http://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html"
+    },
+    {
+      "code": "物理-必修2-2.2.4-2.2.5",
+      "title": "曲线运动：万有引力定律、人造地球卫星的环绕速度",
+      "gradeBand": "10-12",
+      "subject": "physics",
+      "topic": "gravity-and-orbits",
+      "source": "http://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html"
+    },
+    {
+      "code": "物理-必修2-2.1",
+      "title": "机械能及其守恒定律",
+      "gradeBand": "10-12",
+      "subject": "physics",
+      "topic": "energy",
+      "source": "http://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html"
+    },
+    {
+      "code": "物理-必修3-3.2",
+      "title": "电路及其应用",
+      "gradeBand": "10-12",
+      "subject": "physics",
+      "topic": "electric-circuits",
+      "source": "http://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html"
+    },
+    {
+      "code": "化学-必修-主题3",
+      "title": "物质结构基础与化学反应规律",
+      "gradeBand": "10-12",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "http://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html"
+    },
+    {
+      "code": "化学-选择性必修-模块2-主题2",
+      "title": "物质结构与性质：微粒间的相互作用与物质的性质",
+      "gradeBand": "10-12",
+      "subject": "chemistry",
+      "topic": "molecular-structure-bonding",
+      "source": "http://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html"
+    },
+    {
+      "code": "生物-必修-模块1-2.1",
+      "title": "物质通过被动运输、主动运输等方式进出细胞",
+      "gradeBand": "10-12",
+      "subject": "biology",
+      "topic": "cell-membrane-transport",
+      "source": "http://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html"
+    },
+    {
+      "code": "数学-必修-主题二-1",
+      "title": "函数概念与性质（函数图象）",
+      "gradeBand": "10-12",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "http://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html"
+    },
+    {
+      "code": "数学-必修-主题二-2",
+      "title": "幂函数、指数函数、对数函数",
+      "gradeBand": "10-12",
+      "subject": "math",
+      "topic": "functions-and-graphing",
+      "source": "http://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html"
+    }
+  ]
+}
