@@ -1,0 +1,4112 @@
+[
+  {
+    "id": "functions-vertex-origin",
+    "engine": "functions",
+    "title": "The parent parabola",
+    "summary": "y = x^2 with every dial at its simplest.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 2 },
+    "lesson": {
+      "objective": "Locate the vertex of y = x^2 and describe its symmetry.",
+      "theory": "With kind 0 and a = 1, b = 0, h = 0, k = 0 the panel draws y = x^2, the parent parabola. Its vertex sits at the origin and the curve is mirror-symmetric about the y-axis. The probe readout reports the height and slope at any x you choose.",
+      "steps": [
+        "Set a = 1, b = 0, h = 0, k = 0.",
+        "Move probeX to 2 and read probeY and slope.",
+        "Move probeX to -2 and compare both readouts.",
+        "Change k to 3 and find the new vertex."
+      ],
+      "questions": [
+        "Why do probeX = 2 and -2 give the same height but opposite slopes?",
+        "What does changing k do to the vertex?"
+      ]
+    }
+  },
+  {
+    "id": "functions-shift-right",
+    "engine": "functions",
+    "title": "Slide the parabola right",
+    "summary": "y = (x - 3)^2 moves the vertex without bending the curve.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 3, "k": 0, "probeX": 3 },
+    "lesson": {
+      "objective": "Show that h shifts the parabola horizontally.",
+      "theory": "Setting h = 3 gives y = (x - 3)^2, the parent parabola carried three units right. The vertex lands at (3, 0) and the curve touches the x-axis once there. Every point moves the same distance, so the shape is unchanged.",
+      "steps": [
+        "Set a = 1, b = 0, h = 3, k = 0.",
+        "Probe near x = 3 and find where the slope reads 0.",
+        "Set h = -3 and repeat."
+      ],
+      "questions": [
+        "Why does positive h move the curve right rather than left?",
+        "How many times does y = (x - 3)^2 cross or touch the x-axis?"
+      ]
+    }
+  },
+  {
+    "id": "functions-shift-vertical",
+    "engine": "functions",
+    "title": "Lift the parabola",
+    "summary": "y = x^2 + 5 floats clear of the x-axis.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 5, "probeX": 0 },
+    "lesson": {
+      "objective": "Show that k shifts the parabola vertically.",
+      "theory": "With k = 5 the curve is y = x^2 + 5, the parent parabola raised five units. The vertex moves to (0, 5) and the whole graph clears the x-axis, so there are no real roots. The probe confirms the smallest height on the curve is 5.",
+      "steps": [
+        "Set a = 1, b = 0, h = 0, k = 5.",
+        "Probe several x values and find the smallest probeY.",
+        "Scan for any point where the curve meets the x-axis."
+      ],
+      "questions": [
+        "How many real roots does y = x^2 + 5 have?",
+        "Where is the vertex, and how does k show up there?"
+      ]
+    }
+  },
+  {
+    "id": "functions-vertex-shift",
+    "engine": "functions",
+    "title": "Vertex form in one move",
+    "summary": "y = (x - 2)^2 - 4 puts the vertex on display.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 2, "k": -4, "probeX": 2 },
+    "lesson": {
+      "objective": "Read the vertex directly from vertex form and verify it with the probe.",
+      "theory": "The curve y = (x - 2)^2 - 4 has its vertex at (2, -4): h gives the horizontal shift and k the vertical one. Setting the squared term to zero shows why. Solving y = 0 gives roots at x = 0 and x = 4, two units either side of the vertex.",
+      "steps": [
+        "Set a = 1, b = 0, h = 2, k = -4.",
+        "Probe x = 2 and confirm probeY = -4 and slope = 0.",
+        "Probe x = 0 and x = 4 and confirm both read 0."
+      ],
+      "questions": [
+        "Where is the vertex of y = (x - 2)^2 - 4, and which parameters say so?",
+        "Why are the roots symmetric about the vertex?"
+      ]
+    }
+  },
+  {
+    "id": "functions-width-narrow",
+    "engine": "functions",
+    "title": "Narrow the bowl",
+    "summary": "y = 3x^2 climbs three times as fast.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 3, "b": 0, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Show that a greater than 1 narrows the parabola.",
+      "theory": "With a = 3 the curve is y = 3x^2: every height triples, so the bowl steepens. The vertex stays at the origin and the symmetry does not move. At probeX = 1 the height is 3 instead of 1.",
+      "steps": [
+        "Set a = 3, b = 0, h = 0, k = 0.",
+        "Probe x = 1 and x = -1.",
+        "Compare the heights with the parent parabola at the same points."
+      ],
+      "questions": [
+        "What does a = 3 do to the height at x = 2?",
+        "Does changing a move the vertex?"
+      ]
+    }
+  },
+  {
+    "id": "functions-width-wide",
+    "engine": "functions",
+    "title": "Flatten the bowl",
+    "summary": "y = 0.25x^2 barely climbs.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 0.25, "b": 0, "h": 0, "k": 0, "probeX": 4 },
+    "lesson": {
+      "objective": "Show that a between 0 and 1 widens the parabola.",
+      "theory": "With a = 0.25 the curve is y = 0.25x^2, a quarter of the parent's height at every point. The graph spreads out sideways while the vertex stays at the origin. Small a means gentle slopes near the vertex.",
+      "steps": [
+        "Set a = 0.25, b = 0, h = 0, k = 0.",
+        "Probe x = 4 and read the height.",
+        "Compare with the parent parabola at x = 4."
+      ],
+      "questions": [
+        "What height does y = 0.25x^2 reach at x = 4?",
+        "Which a would make the curve even flatter?"
+      ]
+    }
+  },
+  {
+    "id": "functions-opens-down",
+    "engine": "functions",
+    "title": "Turn the bowl upside down",
+    "summary": "y = -x^2 + 4 peaks where the parent bottoms out.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": -1, "b": 0, "h": 0, "k": 4, "probeX": 0 },
+    "lesson": {
+      "objective": "Show that negative a reflects the parabola vertically.",
+      "theory": "With a = -1 and k = 4 the curve is y = -x^2 + 4: an upside-down parabola peaking at (0, 4). Roots appear where it crosses the x-axis, at x = -2 and x = 2. The probe's slope turns from positive to negative as x passes the vertex.",
+      "steps": [
+        "Set a = -1, b = 0, h = 0, k = 4.",
+        "Probe x = -2, 0, and 2.",
+        "Confirm the slope's sign change across the vertex."
+      ],
+      "questions": [
+        "Where does y = -x^2 + 4 cross the x-axis?",
+        "How does the sign of a show up in the probe's slope?"
+      ]
+    }
+  },
+  {
+    "id": "functions-vertex-left",
+    "engine": "functions",
+    "title": "Vertex in the negative half",
+    "summary": "y = 0.5(x + 2)^2 - 3 parks the minimum left of the axis.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 0.5, "b": 0, "h": -2, "k": -3, "probeX": -2 },
+    "lesson": {
+      "objective": "Interpret a negative h in vertex form.",
+      "theory": "The curve y = 0.5(x + 2)^2 - 3 is 0.5(x - (-2))^2 - 3, so its vertex sits at (-2, -3). The +2 inside the square is the giveaway of a negative h. Its roots sit about 2.45 units either side, near x = 0.45 and x = -4.45.",
+      "steps": [
+        "Set a = 0.5, b = 0, h = -2, k = -3.",
+        "Probe x = -2 and confirm the minimum.",
+        "Probe near x = 0.5 and x = -4.5 to find where the curve crosses the axis."
+      ],
+      "questions": [
+        "Why does (x + 2)^2 mean the vertex is at h = -2?",
+        "Roughly where are the two roots?"
+      ]
+    }
+  },
+  {
+    "id": "functions-double-root",
+    "engine": "functions",
+    "title": "Kissing the axis",
+    "summary": "y = (x - 2)^2 touches zero once without crossing.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 2, "k": 0, "probeX": 2 },
+    "lesson": {
+      "objective": "Recognize a double root from the graph and the probe.",
+      "theory": "The curve y = (x - 2)^2 sits on the x-axis at exactly one point, x = 2, because the square cannot be negative. That single touch is a double root: the vertex lies on the axis. The probe's slope reads 0 there, and the curve stays on one side everywhere else.",
+      "steps": [
+        "Set a = 1, b = 0, h = 2, k = 0.",
+        "Probe x = 2 and read probeY and slope.",
+        "Probe x = 1.9 and x = 2.1 and note the slope's sign."
+      ],
+      "questions": [
+        "Why does y = (x - 2)^2 have one root instead of two?",
+        "What would move the vertex off the axis and create two roots?"
+      ]
+    }
+  },
+  {
+    "id": "functions-no-roots",
+    "engine": "functions",
+    "title": "Out of reach",
+    "summary": "y = x^2 + 3 never comes down to zero.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 3, "probeX": 0 },
+    "lesson": {
+      "objective": "Connect an all-positive quadratic to the absence of real roots.",
+      "theory": "The curve y = x^2 + 3 stays at least three units above the x-axis because x^2 is never negative. With no crossing and no touching, the equation x^2 + 3 = 0 has no real solutions. The probe's smallest height, 3 at x = 0, is the gap.",
+      "steps": [
+        "Set a = 1, b = 0, h = 0, k = 3.",
+        "Probe x = 0 and read the minimum height.",
+        "Sweep probeX across the window looking for probeY = 0."
+      ],
+      "questions": [
+        "How small can probeY get on this curve?",
+        "What k value would just bring the curve down to touch the axis?"
+      ]
+    }
+  },
+  {
+    "id": "functions-linear-term",
+    "engine": "functions",
+    "title": "The b term appears",
+    "summary": "y = x^2 + 2x hides its vertex at (-1, -1).",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 2, "h": 0, "k": 0, "probeX": -1 },
+    "lesson": {
+      "objective": "See how a linear term moves the vertex off the axis of symmetry.",
+      "theory": "With h = 0 the panel draws y = x^2 + 2x, a parabola whose extra linear term drags the vertex left to (-1, -1). Completing the square shows x^2 + 2x = (x + 1)^2 - 1. The roots sit at x = 0 and x = -2, symmetric about the vertex.",
+      "steps": [
+        "Set a = 1, b = 2, h = 0, k = 0.",
+        "Probe around x = -1 until the slope reads 0.",
+        "Probe x = 0 and x = -2 to confirm the roots."
+      ],
+      "questions": [
+        "What does x^2 + 2x equal in vertex form?",
+        "Why is the vertex no longer at x = 0?"
+      ]
+    }
+  },
+  {
+    "id": "functions-vertex-general",
+    "engine": "functions",
+    "title": "Vertex form with both shifts",
+    "summary": "y = (x - 1)^2 - 3(x - 1) + 1 expands to x^2 - 5x + 3.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": -3, "h": 1, "k": 1, "probeX": 2.5 },
+    "lesson": {
+      "objective": "Locate the vertex and roots of a quadratic written with a linear term inside the shift.",
+      "theory": "The curve y = (x - 1)^2 - 3(x - 1) + 1 expands to y = x^2 - 5x + 3. Its slope is 2(x - 1) - 3, which vanishes at x = 2.5, so the vertex is (2.5, -1.25). The roots sit at x = 2.5 - 1.80 and 2.5 + 1.80, about 0.70 and 4.30.",
+      "steps": [
+        "Set a = 1, b = -3, h = 1, k = 1.",
+        "Expand the formula by hand to y = x^2 - 5x + 3.",
+        "Probe x = 2.5 and confirm the vertex.",
+        "Probe near x = 0.7 and x = 4.3 to confirm the roots."
+      ],
+      "questions": [
+        "Why does the vertex land at x = 2.5 rather than at h = 1?",
+        "What are the roots of x^2 - 5x + 3, to one decimal place?"
+      ]
+    }
+  },
+  {
+    "id": "functions-slope-symmetry",
+    "engine": "functions",
+    "title": "Opposite slopes, mirror points",
+    "summary": "The probe measures the climb at matched heights.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 2 },
+    "lesson": {
+      "objective": "Use the probe to verify the parabola's mirror symmetry through slopes.",
+      "theory": "On y = x^2 the points x = 2 and x = -2 share the height 4 but sit on opposite sides of the vertex, so their slopes are 4 and -4. Slope measures the climb, and mirroring flips its sign. The readout makes the symmetry numeric.",
+      "steps": [
+        "Set a = 1, b = 0, h = 0, k = 0 and probeX = 2.",
+        "Read probeY and slope.",
+        "Set probeX = -2 and compare."
+      ],
+      "questions": [
+        "How are the slopes at x and -x related on y = x^2?",
+        "What happens to both readouts as the probe approaches the vertex?"
+      ]
+    }
+  },
+  {
+    "id": "functions-slope-at-vertex",
+    "engine": "functions",
+    "title": "Zero slope marks the bottom",
+    "summary": "Find the minimum by hunting for slope 0.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 0.5, "b": 0, "h": 2, "k": -4, "probeX": 2 },
+    "lesson": {
+      "objective": "Use the slope readout to locate a parabola's vertex.",
+      "theory": "The slope of y = 0.5(x - 2)^2 - 4 is (x - 2), which vanishes exactly at the vertex. Slope 0 means the curve is momentarily level: a minimum for a positive a. Probing around the vertex shows the slope flipping from negative to positive.",
+      "steps": [
+        "Set a = 0.5, b = 0, h = 2, k = -4 and probeX = 2.",
+        "Confirm slope 0 and probeY -4.",
+        "Probe x = 1 and x = 3 and compare the slopes' signs."
+      ],
+      "questions": [
+        "Why does slope 0 locate the vertex?",
+        "How does the slope's sign change tell you the vertex is a minimum?"
+      ]
+    }
+  },
+  {
+    "id": "functions-cubic-origin",
+    "engine": "functions",
+    "title": "The parent cubic",
+    "summary": "y = x^3 climbs through the origin with a flat inflection.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Describe the shape and symmetry of y = x^3.",
+      "theory": "With kind 1, a = 1, b = 0, h = 0, k = 0 the panel draws y = x^3. It falls on the left and climbs on the right, flattening exactly at the origin where the slope reads 0. Unlike the parabola, it keeps climbing after the flat spot: the origin is an inflection point, not a turning point.",
+      "steps": [
+        "Set kind 1, a = 1, b = 0, h = 0, k = 0.",
+        "Probe x = 0 and read the slope.",
+        "Probe x = -1 and x = 1 and compare."
+      ],
+      "questions": [
+        "How is the flat point at the origin different from a parabola's vertex?",
+        "What does the curve do for large negative x?"
+      ]
+    }
+  },
+  {
+    "id": "functions-cubic-shift",
+    "engine": "functions",
+    "title": "Slide the cubic",
+    "summary": "y = (x - 1)^3 carries the inflection to x = 1.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": 0, "h": 1, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Show that h and k move the cubic's inflection point.",
+      "theory": "The curve y = (x - 1)^3 is the parent cubic shifted right one unit. Its inflection point, where the curve changes from concave down to concave up, lands at (1, 0) and the slope there is still 0. The overall climbing shape survives the shift.",
+      "steps": [
+        "Set kind 1, a = 1, b = 0, h = 1, k = 0.",
+        "Probe x = 1 and read the slope.",
+        "Set k = 2 and probe x = 1 again."
+      ],
+      "questions": [
+        "Where is the inflection point of y = (x - 1)^3 + 2?",
+        "Does the shifted cubic ever turn around?"
+      ]
+    }
+  },
+  {
+    "id": "functions-cubic-falling",
+    "engine": "functions",
+    "title": "The falling cubic",
+    "summary": "y = -x^3 descends through the origin.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": -1, "b": 0, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Show that negative a reflects the cubic through the x-axis.",
+      "theory": "With a = -1 the curve is y = -x^3: it climbs on the left and falls on the right, the mirror image of the parent. The slope at the origin is 0 but the curve does not turn there. Every height of the parent flips sign.",
+      "steps": [
+        "Set kind 1, a = -1, b = 0, h = 0, k = 0.",
+        "Probe x = -1, 0, and 1.",
+        "Compare each height with the parent cubic's."
+      ],
+      "questions": [
+        "Which is the only axis intercept of y = -x^3?",
+        "How does the sign of a flip the cubic's behavior?"
+      ]
+    }
+  },
+  {
+    "id": "functions-cubic-two-turns",
+    "engine": "functions",
+    "title": "A cubic with a hill and a valley",
+    "summary": "y = x^3 - 3x bends twice.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Locate the local maximum and minimum of y = x^3 - 3x.",
+      "theory": "The curve y = x^3 - 3x has slope 3x^2 - 3, which vanishes at x = -1 and x = 1. The first is a local maximum at height 2, the second a local minimum at height -2. Roots sit at x = 0 and at about -1.73 and 1.73.",
+      "steps": [
+        "Set kind 1, a = 1, b = -3, h = 0, k = 0.",
+        "Probe x = -1 and confirm slope 0 and height 2.",
+        "Probe x = 1 and confirm slope 0 and height -2.",
+        "Probe near x = 1.7 to find the positive root."
+      ],
+      "questions": [
+        "Why does this cubic have two turning points when y = x^3 has none?",
+        "Where does the curve cross the x-axis?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-basic",
+    "engine": "functions",
+    "title": "The parent sine wave",
+    "summary": "y = sin x, one wave every 6.28 units.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 1, "h": 0, "k": 0, "probeX": 1.6 },
+    "lesson": {
+      "objective": "Identify the amplitude, midline, and period of y = sin x.",
+      "theory": "With kind 2 and a = 1, b = 1, h = 0, k = 0 the panel draws y = sin x. It oscillates between -1 and 1 about the midline y = 0 and repeats every 2pi, about 6.28 units. The probe's slope reads 1 at the midline crossings and 0 at the peaks.",
+      "steps": [
+        "Set kind 2, a = 1, b = 1, h = 0, k = 0.",
+        "Probe x = 0 and read height and slope.",
+        "Probe x = 1.6, near the first peak.",
+        "Probe x = 3.1, near the first zero crossing after the peak."
+      ],
+      "questions": [
+        "How far apart are successive peaks of y = sin x?",
+        "What are the largest and smallest probeY values you can find?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-amplitude",
+    "engine": "functions",
+    "title": "Taller waves",
+    "summary": "y = 3 sin x swings three times as far.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 3, "b": 1, "h": 0, "k": 0, "probeX": 1.6 },
+    "lesson": {
+      "objective": "Show that a sets the sine wave's amplitude.",
+      "theory": "With a = 3 the curve is y = 3 sin x: every height of the parent wave triples, so the band stretches from -3 to 3. The period and midline stay put. Steeper midline crossings show up as a larger slope at x = 0.",
+      "steps": [
+        "Set kind 2, a = 3, b = 1, h = 0, k = 0.",
+        "Probe x = 1.6 and find the peak height.",
+        "Probe x = 0 and compare the slope with the parent wave's."
+      ],
+      "questions": [
+        "What range does y = 3 sin x cover?",
+        "How does amplitude show up in the slope at the midline?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-period",
+    "engine": "functions",
+    "title": "Squeezed waves",
+    "summary": "y = sin 2x repeats twice as often.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 2, "h": 0, "k": 0, "probeX": 0.8 },
+    "lesson": {
+      "objective": "Show that b sets the sine wave's period.",
+      "theory": "The curve y = sin 2x completes a full cycle every pi units, since its period is 2pi/b. Doubling b packs twice as many waves into the same window. The amplitude stays 1; only the spacing changes.",
+      "steps": [
+        "Set kind 2, a = 1, b = 2, h = 0, k = 0.",
+        "Probe successive zero crossings and measure their spacing.",
+        "Compare the spacing with the parent wave's."
+      ],
+      "questions": [
+        "What is the period of y = sin 2x?",
+        "What would b = 3 do to the spacing?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-midline",
+    "engine": "functions",
+    "title": "Lifted waves",
+    "summary": "y = 2 sin x + 1 rides a midline at height 1.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 2, "b": 1, "h": 0, "k": 1, "probeX": 1.6 },
+    "lesson": {
+      "objective": "Show that k shifts the sine wave's midline.",
+      "theory": "The curve y = 2 sin x + 1 oscillates between -1 and 3 about the midline y = 1. The k value names the midline, and the amplitude 2 names the swing either side of it. Probing the peaks and troughs confirms the band.",
+      "steps": [
+        "Set kind 2, a = 2, b = 1, h = 0, k = 1.",
+        "Probe x = 1.6 for the peak and x = -1.6 for the trough.",
+        "Confirm the two heights are symmetric about 1."
+      ],
+      "questions": [
+        "What are the highest and lowest points of y = 2 sin x + 1?",
+        "Where is the midline, and which parameter set it?"
+      ]
+    }
+  },
+  {
+    "id": "functions-match-vertex-form",
+    "engine": "functions",
+    "title": "Rebuild x^2 - 6x + 5",
+    "summary": "Complete the square, then check on the probe.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 3, "k": -4, "probeX": 3 },
+    "lesson": {
+      "objective": "Convert a standard-form quadratic to vertex form and verify it in the panel.",
+      "theory": "Completing the square turns x^2 - 6x + 5 into (x - 3)^2 - 4. The vertex form names the vertex (3, -4) and the roots 1 and 5 immediately. The panel confirms both readings.",
+      "steps": [
+        "Set a = 1, b = 0, h = 3, k = -4.",
+        "Confirm the drawn curve is y = (x - 3)^2 - 4.",
+        "Probe x = 3 for the vertex and x = 1, 5 for the roots."
+      ],
+      "questions": [
+        "What is (x - 3)^2 - 4 in expanded form?",
+        "Where are the vertex and roots of x^2 - 6x + 5?"
+      ]
+    }
+  },
+  {
+    "id": "functions-match-lead-two",
+    "engine": "functions",
+    "title": "Rebuild 2x^2 + 8x + 6",
+    "summary": "Factor out the 2, then complete the square.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 2, "b": 0, "h": -2, "k": -2, "probeX": -2 },
+    "lesson": {
+      "objective": "Handle a leading coefficient other than 1 when converting to vertex form.",
+      "theory": "The quadratic 2x^2 + 8x + 6 factors as 2(x + 1)(x + 3) and rewrites as 2(x + 2)^2 - 2. Its vertex is (-2, -2) and its roots -1 and -3. Both forms describe the same curve, which the panel draws once the parameters match.",
+      "steps": [
+        "Set a = 2, b = 0, h = -2, k = -2.",
+        "Expand 2(x + 2)^2 - 2 by hand and check it gives 2x^2 + 8x + 6.",
+        "Probe x = -2 for the vertex and x = -1, -3 for the roots."
+      ],
+      "questions": [
+        "Where is the vertex of 2x^2 + 8x + 6?",
+        "Why does the factor of 2 matter when completing the square?"
+      ]
+    }
+  },
+  {
+    "id": "functions-transform-chain",
+    "engine": "functions",
+    "title": "Three shifts, one curve",
+    "summary": "From y = x^2 to y = 0.25(x - 4)^2 - 1 in three moves.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 0.25, "b": 0, "h": 4, "k": -1, "probeX": 4 },
+    "lesson": {
+      "objective": "Apply width, horizontal, and vertical transformations in sequence.",
+      "theory": "Starting from the parent parabola, setting a = 0.25 flattens it, h = 4 carries it right, and k = -1 drops it: y = 0.25(x - 4)^2 - 1. The vertex travels to (4, -1) and the roots to x = 2 and x = 6. Each move is predictable before it is drawn.",
+      "steps": [
+        "Set a = 1, b = 0, h = 0, k = 0 and note the vertex.",
+        "Change a to 0.25 and predict the new steepness.",
+        "Change h to 4 and k to -1.",
+        "Probe x = 2 and x = 6 to confirm the roots."
+      ],
+      "questions": [
+        "What single formula describes the final curve?",
+        "Which move placed the vertex at x = 4?"
+      ]
+    }
+  },
+  {
+    "id": "functions-vertex-hunt",
+    "engine": "functions",
+    "title": "Find the bottom by slope alone",
+    "summary": "Sweep the probe until the slope reads zero.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 2, "k": -5, "probeX": 2 },
+    "lesson": {
+      "objective": "Locate a vertex numerically using the slope readout.",
+      "theory": "On y = (x - 2)^2 - 5 the slope equals x - 2, negative left of the vertex and positive right of it. Sliding the probe until the slope crosses zero pins the minimum at (2, -5). This is the graphical version of setting a derivative to zero.",
+      "steps": [
+        "Set a = 1, b = 0, h = 2, k = -5.",
+        "Probe x = 0 and x = 4 and read both slopes.",
+        "Narrow the search until the slope reads 0.",
+        "Record the vertex coordinates."
+      ],
+      "questions": [
+        "At what x does the slope of this parabola vanish?",
+        "How do the slope's signs on either side identify a minimum?"
+      ]
+    }
+  },
+  {
+    "id": "functions-b-term-sweep",
+    "engine": "functions",
+    "title": "Tilting with b",
+    "summary": "y = x^2 + bx slides its vertex as b grows.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 2, "h": 0, "k": 0, "probeX": -1 },
+    "lesson": {
+      "objective": "Trace how the linear term b moves a parabola's vertex and roots.",
+      "theory": "With a = 1 and h = k = 0 the curve is y = x^2 + bx, whose vertex sits at x = -b/2. Its roots are x = 0 and x = -b. Raising b from 0 to 2 walks the vertex left along the parent bowl.",
+      "steps": [
+        "Set a = 1, b = 0, h = 0, k = 0 and probe to confirm the vertex.",
+        "Set b = 1 and find the new vertex and roots.",
+        "Set b = 2 and repeat.",
+        "Compare the vertex positions with -b/2."
+      ],
+      "questions": [
+        "For y = x^2 + bx, where does the vertex sit in terms of b?",
+        "What stays the same as b changes?"
+      ]
+    }
+  },
+  {
+    "id": "functions-cubic-criticals",
+    "engine": "functions",
+    "title": "Slopes on a bent cubic",
+    "summary": "Probe the hill, the valley, and the drop between them.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 1, "k": 0, "probeX": 0 },
+    "lesson": {
+      "objective": "Use slope readings to identify a cubic's turning points.",
+      "theory": "For y = (x - 1)^3 - 3(x - 1) the slope is 3(x - 1)^2 - 3, which vanishes at x = 0 and x = 2. The first is a local maximum at height 2, the second a local minimum at height -2. Between them the slope dips to -3 at the inflection.",
+      "steps": [
+        "Set kind 1, a = 1, b = -3, h = 1, k = 0.",
+        "Probe x = 0 and x = 2 and confirm slope 0 at both.",
+        "Probe x = 1 and read the slope at the inflection."
+      ],
+      "questions": [
+        "Where are the turning points of this cubic?",
+        "What is the slope at the inflection point, and how does it compare with the parent cubic's?"
+      ]
+    }
+  },
+  {
+    "id": "functions-cubic-root-count",
+    "engine": "functions",
+    "title": "One root or three?",
+    "summary": "Lifting y = x^3 - 3x by 3 sinks two roots away.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 0, "k": 3, "probeX": 0 },
+    "lesson": {
+      "objective": "Show that the constant term changes how many real roots a cubic has.",
+      "theory": "The curve y = x^3 - 3x crosses the axis three times, but y = x^3 - 3x + 3 rides high enough to cross only once, near x = -2.1. The hill and valley are the same; only their height relative to the axis changed. Root count is a race between the wiggles and the vertical shift.",
+      "steps": [
+        "Set kind 1, a = 1, b = -3, h = 0, k = 0 and count the crossings.",
+        "Set k = 3 and count again.",
+        "Probe near x = -2.1 to locate the single root."
+      ],
+      "questions": [
+        "How many real roots does y = x^3 - 3x + 3 have?",
+        "What k value would put the curve exactly tangent to the axis?"
+      ]
+    }
+  },
+  {
+    "id": "functions-cubic-double-root",
+    "engine": "functions",
+    "title": "A cubic that grazes",
+    "summary": "y = x^3 - 3x - 2 touches the axis at x = -1.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 0, "k": -2, "probeX": -1 },
+    "lesson": {
+      "objective": "Identify a double root on a cubic from the graph and the probe.",
+      "theory": "The curve y = x^3 - 3x - 2 factors as (x + 1)^2 (x - 2), so it touches the axis at x = -1 and crosses at x = 2. At the touch the slope reads 0, just like a parabola's vertex. Double roots mark where a wiggle exactly meets the axis.",
+      "steps": [
+        "Set kind 1, a = 1, b = -3, h = 0, k = -2.",
+        "Probe x = -1 and read height and slope.",
+        "Probe x = 2 and confirm the crossing."
+      ],
+      "questions": [
+        "Why does the curve bounce off the axis at x = -1 but cross at x = 2?",
+        "What factoring of x^3 - 3x - 2 explains both behaviors?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-params-ordered",
+    "engine": "functions",
+    "title": "Rebuild a wave step by step",
+    "summary": "From y = sin x to y = 2 sin 2x - 1 in three changes.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 2, "b": 2, "h": 0, "k": -1, "probeX": 0.8 },
+    "lesson": {
+      "objective": "Track each sine parameter's effect when applied in sequence.",
+      "theory": "Raising a to 2 doubles the swing, raising b to 2 halves the period to pi, and setting k = -1 drops the midline to -1. The final curve y = 2 sin 2x - 1 oscillates between -3 and 1. Each change is visible the moment it lands.",
+      "steps": [
+        "Set kind 2, a = 1, b = 1, h = 0, k = 0.",
+        "Change a to 2 and probe the new peak.",
+        "Change b to 2 and measure the new period.",
+        "Change k to -1 and probe the peak and trough again."
+      ],
+      "questions": [
+        "What range does y = 2 sin 2x - 1 cover?",
+        "Which change altered the period, and what is the new period?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-roots",
+    "engine": "functions",
+    "title": "Where the wave crosses zero",
+    "summary": "Sine's roots arrive once every half period.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 1, "h": 0, "k": 0, "probeX": 3.1 },
+    "lesson": {
+      "objective": "Locate the roots of y = sin x and connect them to the period.",
+      "theory": "The curve y = sin x crosses zero at x = 0 and at multiples of pi: about 3.14 and 6.28 and their negatives within the window. Half a period separates neighbors. The probe's slope at each crossing alternates between 1 and -1.",
+      "steps": [
+        "Set kind 2, a = 1, b = 1, h = 0, k = 0.",
+        "Probe x = 0, 3.1, and -3.1 to confirm the crossings.",
+        "Read the slope at each and compare signs."
+      ],
+      "questions": [
+        "How far apart are consecutive roots of y = sin x?",
+        "Why do the slopes at consecutive roots have opposite signs?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-slopes",
+    "engine": "functions",
+    "title": "Steepest and stillest points",
+    "summary": "Slope 1 at the midline, slope 0 at the peaks.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 1, "h": 0, "k": 0, "probeX": 0 },
+    "lesson": {
+      "objective": "Map the sine wave's slope through one full period.",
+      "theory": "The slope of y = sin x is cos x: it peaks at 1 where the wave crosses its midline going up, reads 0 at every peak and trough, and bottoms at -1 on the way down. Probing a few landmarks verifies the pattern without any calculus machinery.",
+      "steps": [
+        "Set kind 2, a = 1, b = 1, h = 0, k = 0 and probeX = 0.",
+        "Read the slope, then probe x = 1.6 and x = -1.6.",
+        "Probe x = 3.1 and confirm the negative slope."
+      ],
+      "questions": [
+        "Where on the wave is the slope largest?",
+        "Why is the slope 0 at the peaks?"
+      ]
+    }
+  },
+  {
+    "id": "functions-family-switch",
+    "engine": "functions",
+    "title": "One triple, three families",
+    "summary": "The same a, h, k drawn as parabola, cubic, and sine.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 2, "k": -1, "probeX": 2 },
+    "lesson": {
+      "objective": "Compare how the three curve families use the same parameters.",
+      "theory": "With a = 1, h = 2, k = -1 the panel draws y = (x - 2)^2 - 1, y = (x - 2)^3 - 1, or sin(x - 2) - 1 depending on kind. All three pass through (2, -1), but their shapes and slopes there differ: the parabola and cubic level off while the sine crosses steeply. The family choice changes the geometry the parameters decorate.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 2, k = -1 and probe x = 2.",
+        "Switch to kind 1 and probe x = 2 again.",
+        "Switch to kind 2 and probe x = 2 a third time.",
+        "Compare the three heights and slopes."
+      ],
+      "questions": [
+        "Which families have slope 0 at x = 2, and which does not?",
+        "What does each family do far to the left of the window?"
+      ]
+    }
+  },
+  {
+    "id": "functions-parabola-from-roots",
+    "engine": "functions",
+    "title": "Build a parabola from its roots",
+    "summary": "Roots at -2 and 4, depth set by a = 0.5.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 0.5, "b": 0, "h": 1, "k": -4.5, "probeX": 1 },
+    "lesson": {
+      "objective": "Construct a quadratic from specified roots and verify it.",
+      "theory": "A parabola with roots -2 and 4 has form y = a(x + 2)(x - 4); choosing a = 0.5 gives y = 0.5x^2 - x - 4, or 0.5(x - 1)^2 - 4.5 in vertex form. The vertex sits halfway between the roots at (1, -4.5). The panel confirms all three readings.",
+      "steps": [
+        "Set a = 0.5, b = 0, h = 1, k = -4.5.",
+        "Probe x = -2 and x = 4 to confirm the roots.",
+        "Probe x = 1 to confirm the vertex."
+      ],
+      "questions": [
+        "Why is the vertex's x-coordinate midway between the roots?",
+        "What would a = -0.5 change about the same roots?"
+      ]
+    }
+  },
+  {
+    "id": "functions-slope-at-roots",
+    "engine": "functions",
+    "title": "Steepness at the crossings",
+    "summary": "y = x^2 - 4 meets the axis with slopes -4 and 4.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": -4, "probeX": 2 },
+    "lesson": {
+      "objective": "Relate a root's position to the slope the curve carries there.",
+      "theory": "The curve y = x^2 - 4 crosses the axis at x = -2 and x = 2 with slopes -4 and 4, since the slope equals 2x. Farther roots on a wider parabola would cross more gently. The probe turns each crossing into a number.",
+      "steps": [
+        "Set a = 1, b = 0, h = 0, k = -4.",
+        "Probe x = -2 and read the slope.",
+        "Probe x = 2 and read the slope.",
+        "Explain the two values using the slope formula 2x."
+      ],
+      "questions": [
+        "Why do the two crossings carry opposite slopes?",
+        "How would the slopes change if a were 0.5?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-vertex-anywhere",
+    "engine": "functions",
+    "title": "Park the vertex",
+    "summary": "Any downward parabola with its peak at (-3, 2).",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": -1, "b": 0, "h": -3, "k": 2, "probeX": -3 },
+    "lesson": {
+      "objective": "Construct a parabola with a given vertex and opening direction.",
+      "theory": "Vertex form hands over the answer: h = -3 and k = 2 fix the peak, and any negative a turns the bowl downward. The curve y = -(x + 3)^2 + 2 is one solution; a = -2 or a = -0.5 give equally valid others. Roots exist only while the peak sits above the axis.",
+      "steps": [
+        "Set b = 0, h = -3, k = 2, and a = -1.",
+        "Probe x = -3 to confirm the peak.",
+        "Try a = -2 and a = -0.5 and compare the shapes.",
+        "Check whether each has real roots."
+      ],
+      "questions": [
+        "Which of your three parabolas have real roots, and why?",
+        "What does changing a leave untouched?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-three-points",
+    "engine": "functions",
+    "title": "Three points, one parabola",
+    "summary": "Through (-1, 0), (3, 0), and (0, -3).",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 1, "k": -4, "probeX": 1 },
+    "lesson": {
+      "objective": "Determine the unique quadratic passing through three specified points.",
+      "theory": "Two roots at -1 and 3 force the form y = a(x + 1)(x - 3), and the third point (0, -3) pins a = 1. The result is y = x^2 - 2x - 3, vertex form (x - 1)^2 - 4. Three conditions, three unknowns, one curve.",
+      "steps": [
+        "Set a = 1, b = 0, h = 1, k = -4.",
+        "Probe x = -1 and x = 3 to confirm the roots.",
+        "Probe x = 0 to confirm the height -3.",
+        "Probe x = 1 to confirm the vertex."
+      ],
+      "questions": [
+        "How does the point (0, -3) fix the value of a?",
+        "Could a different parabola pass through the same three points?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-parabola-line",
+    "engine": "functions",
+    "title": "The flattest parabola is a line",
+    "summary": "a = 0 collapses the family to y = b(x - h) + k.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A10" }
+    ],
+    "params": { "kind": 0, "a": 0, "b": 2, "h": 0, "k": 1, "probeX": 1 },
+    "lesson": {
+      "objective": "Explore what remains of the family when a vanishes.",
+      "theory": "Setting a = 0 in y = a(x - h)^2 + b(x - h) + k leaves y = b(x - h) + k, a straight line of slope b through (h, k). The example gives y = 2x + 1. The probe reports the same slope everywhere, the signature of linearity.",
+      "steps": [
+        "Set kind 0, a = 0, b = 2, h = 0, k = 1.",
+        "Probe x = -2, 0, and 2 and compare the slopes.",
+        "Change b to 3 and h to 1 and read the new line."
+      ],
+      "questions": [
+        "Why is the slope identical at every probe point?",
+        "What does a = 0 with b = 0 draw?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-flat-cubic",
+    "engine": "functions",
+    "title": "The smallest wiggle",
+    "summary": "Shrink a until the cubic's S all but vanishes.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 0.05, "b": -0.3, "h": 0, "k": 0, "probeX": 2.4 },
+    "lesson": {
+      "objective": "Find how small a can be while the cubic keeps three visible roots.",
+      "theory": "The curve y = 0.05x^3 - 0.3x keeps its three roots at 0 and about 2.45 and -2.45, but its hill and valley shrink with a. Somewhere below this a the wiggles flatten into near-linearity. The threshold is a judgment call the window forces you to make.",
+      "steps": [
+        "Set kind 1, a = 0.05, b = -0.3, h = 0, k = 0.",
+        "Probe near x = 2.4 to confirm a root.",
+        "Reduce a in 0.05 steps and watch the wiggles.",
+        "Decide the smallest a that still shows three roots."
+      ],
+      "questions": [
+        "What happens to the turning points as a shrinks?",
+        "Does the cubic ever lose its third root while b stays fixed?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-sine-band",
+    "engine": "functions",
+    "title": "Trap the wave",
+    "summary": "Keep every height between 1 and 3.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 1, "h": 0, "k": 2, "probeX": 0 },
+    "lesson": {
+      "objective": "Choose sine parameters that confine the wave to a specified band.",
+      "theory": "A sine of amplitude a about midline k fills the band from k - |a| to k + |a|. Setting a = 1 and k = 2 gives y = sin(b(x - h)) + 2, which stays between 1 and 3 for any b and h. The band constraint fixes two parameters and leaves the rest free.",
+      "steps": [
+        "Set kind 2, a = 1, h = 0, k = 2.",
+        "Probe peaks and troughs to confirm the band 1 to 3.",
+        "Try b = 2 and b = 0.5 and re-check the band."
+      ],
+      "questions": [
+        "Which parameter choices keep the wave inside 1 to 3?",
+        "What band would a = 2, k = 0 fill?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-two-forms",
+    "engine": "functions",
+    "title": "Same curve, two addresses",
+    "summary": "y = 2(x - 1)^2 + 3 and y = 2x^2 - 4x + 5 are one curve.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 2, "b": 0, "h": 1, "k": 3, "probeX": 1 },
+    "lesson": {
+      "objective": "Show that one parabola admits multiple vertex-form parameter sets.",
+      "theory": "Expanding y = 2(x - 1)^2 + 3 gives y = 2x^2 - 4x + 5, which the family also writes with h = 0, b = -4, k = 5. The two parameter sets draw identical curves; the probe cannot tell them apart. Vertex form is a description, not an identity.",
+      "steps": [
+        "Set a = 2, b = 0, h = 1, k = 3 and probe x = 0 and x = 1.",
+        "Change to a = 2, b = -4, h = 0, k = 5.",
+        "Probe the same x values and compare."
+      ],
+      "questions": [
+        "Why do both parameter sets give the same probe readings?",
+        "Which set names the vertex (1, 3) directly?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-odd-symmetry",
+    "engine": "functions",
+    "title": "Point-symmetric cubics",
+    "summary": "Which cubics spin 180 degrees onto themselves?",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": 1, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Find the parameter conditions that make a cubic symmetric about the origin.",
+      "theory": "A curve is point-symmetric about the origin when every point (x, y) has a partner (-x, -y). The cubic y = a(x - h)^3 + b(x - h) + k manages it exactly when h = 0 and k = 0, leaving y = ax^3 + bx. The b term is allowed; the shifts are not.",
+      "steps": [
+        "Set kind 1, a = 1, b = 1, h = 0, k = 0 and probe x = 1 and x = -1.",
+        "Confirm the heights are opposites.",
+        "Set h = 0.5 and re-probe to see the symmetry break.",
+        "Reset h and set k = 1 to break it a second way."
+      ],
+      "questions": [
+        "Which parameter values preserve origin symmetry?",
+        "How does the probe pair (x, -x) test the symmetry?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-taylor-fit",
+    "engine": "functions",
+    "title": "Approximating sine with a cubic",
+    "summary": "Match y = sin x near the origin with -0.15x^3 + x.",
+    "subject": "math",
+    "gradeBands": ["university"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": -0.15, "b": 1, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Fit a cubic to the sine curve near the origin and judge the fit.",
+      "theory": "The Taylor series sin x = x - x^3/6 and onward suggests the cubic y = -x^3/6 + x hugs the wave near the origin. The panel's step size puts a at -0.15, close to -1/6 or about -0.167. Probing both curves away from the origin shows where the approximation peels off.",
+      "steps": [
+        "Set kind 2, a = 1, b = 1, h = 0, k = 0 and probe x = 0.5 and x = 1.",
+        "Set kind 1, a = -0.15, b = 1, h = 0, k = 0 and probe the same points.",
+        "Compare heights and slopes at each.",
+        "Push the probe to x = 2 and note where the fit fails."
+      ],
+      "questions": [
+        "At which probe points do the two curves agree, and to what precision?",
+        "Why does the fit fail by x = 2?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-cubic-discriminant",
+    "engine": "functions",
+    "title": "Counting roots along k",
+    "summary": "Sweep the constant of y = x^3 - 3x + k and find where roots merge.",
+    "subject": "math",
+    "gradeBands": ["university"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 0, "k": 2, "probeX": 1 },
+    "lesson": {
+      "objective": "Map how the number of real roots of a depressed cubic depends on its constant term.",
+      "theory": "For y = x^3 - 3x + k the hill and valley sit at heights 2 + k and -2 + k. While they straddle the axis, that is for -2 < k < 2, three roots exist; at k = 2 or k = -2 a double root appears; beyond, one root. The boundaries are exactly where the local extrema touch zero.",
+      "steps": [
+        "Set kind 1, a = 1, b = -3, h = 0, k = 2 and probe x = 1 to find the double root.",
+        "Set k = 1 and count the crossings.",
+        "Set k = -2 and probe x = -1.",
+        "Set k = 3 and confirm a single root."
+      ],
+      "questions": [
+        "For which k does y = x^3 - 3x + k have three real roots?",
+        "What is special about the curve at k = 2?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-monotone-cubic",
+    "engine": "functions",
+    "title": "A cubic that never turns",
+    "summary": "When b > 0 the S untwists into a single climb.",
+    "subject": "math",
+    "gradeBands": ["university"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": 2, "h": -1, "k": 4, "probeX": -1 },
+    "lesson": {
+      "objective": "Verify that y = (x + 1)^3 + 2(x + 1) + 4 is increasing everywhere and has one real root.",
+      "theory": "The slope of y = a(x - h)^3 + b(x - h) + k is 3a(x - h)^2 + b. With a = 1 and b = 2 it never drops below 2, so the curve climbs everywhere and crosses the axis exactly once, near x = -0.2. The positive linear term has ironed out the wiggles.",
+      "steps": [
+        "Set kind 1, a = 1, b = 2, h = -1, k = 4.",
+        "Probe several x values and confirm every slope is positive.",
+        "Probe near x = -0.2 to bracket the single root.",
+        "Set b = -3 and compare the slope readings."
+      ],
+      "questions": [
+        "What is the smallest slope this curve reaches, and where?",
+        "How does the sign of b control the number of turning points?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-vertex-formula",
+    "engine": "functions",
+    "title": "Where the b term hides the vertex",
+    "summary": "Derive x = h - b/(2a) and check it numerically.",
+    "subject": "math",
+    "gradeBands": ["university"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 2, "b": 3, "h": 1, "k": -2, "probeX": 0.3 },
+    "lesson": {
+      "objective": "Derive and verify the vertex location for the full vertex form with a linear term.",
+      "theory": "For y = a(x - h)^2 + b(x - h) + k the slope is 2a(x - h) + b, which vanishes at x = h - b/(2a); the vertex height works out to k - b^2/(4a). With a = 2, b = 3, h = 1, k = -2 the formula puts the vertex at (0.25, -3.125) and the roots at x = -1 and x = 1.5. The probe arbitrates.",
+      "steps": [
+        "Set a = 2, b = 3, h = 1, k = -2.",
+        "Compute h - b/(2a) and k - b^2/(4a) by hand.",
+        "Probe x = 0.3 and confirm the height is near -3.125 with slope near 0.",
+        "Probe x = -1 and x = 1.5 to confirm the roots."
+      ],
+      "questions": [
+        "Why is the vertex not at x = h when b is not zero?",
+        "What does the formula give for a = 2, b = 3, h = 1, k = -2?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-tangent-through-point",
+    "engine": "functions",
+    "title": "Tangents through a fixed point",
+    "summary": "Which tangent lines of y = x^3 - 3x pass through (0, -2)?",
+    "subject": "math",
+    "gradeBands": ["university"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Find the points on a cubic whose tangent lines pass through a specified off-curve point.",
+      "theory": "The tangent to y = x^3 - 3x at x = t has slope 3t^2 - 3 and meets the y-axis at -2t^3. Passing through (0, -2) forces t = 1, the tangent at the local minimum (1, -2). The probe supplies slopes and heights to test candidate points.",
+      "steps": [
+        "Set kind 1, a = 1, b = -3, h = 0, k = 0.",
+        "Probe x = 1 and confirm the height -2 and slope 0.",
+        "Probe x = -1 and check the tangent there misses (0, -2).",
+        "Test one more candidate and justify the answer t = 1."
+      ],
+      "questions": [
+        "Why is the tangent at the local minimum the answer?",
+        "Which point of the curve has its tangent passing through (0, -2)?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-sine-frequency",
+    "engine": "functions",
+    "title": "Read the frequency off the roots",
+    "summary": "Measure zero spacing of y = sin(2x - 1) and recover b and h.",
+    "subject": "math",
+    "gradeBands": ["university"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 2, "h": 0.5, "k": 0, "probeX": 0.5 },
+    "lesson": {
+      "objective": "Recover a sine's parameters from measured root spacing and phase.",
+      "theory": "The curve y = sin(2(x - 0.5)) crosses zero where 2(x - 0.5) is a multiple of pi, so roots sit at x = 0.5 + n times pi/2, spaced about 1.57 apart. The spacing gives b = 2pi divided by the spacing, and one root gives h. Measurement plus algebra beats guessing.",
+      "steps": [
+        "Set kind 2, a = 1, b = 2, h = 0.5, k = 0.",
+        "Probe successive roots and record their spacing.",
+        "Compute b from the spacing and compare with the slider.",
+        "Use one root's location to confirm h = 0.5."
+      ],
+      "questions": [
+        "What zero spacing does b = 2 produce?",
+        "How does a single root location pin down h?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-invert-compare",
+    "engine": "functions",
+    "title": "Inverting x^2 and x^3",
+    "summary": "Two preimages for y = 9, one for y = 8.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 3 },
+    "lesson": {
+      "objective": "Contrast the invertibility of the parabola and the cubic through probe searches.",
+      "theory": "On y = x^2 the height 9 is reached at x = 3 and x = -3, so the parabola is not one-to-one. On y = x^3 the height 8 is reached only at x = 2, so the cubic inverts cleanly on the whole line. The probe turns the question into a search.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = 0.",
+        "Probe until you find both x values with height 9.",
+        "Switch to kind 1 and search for x with height 8.",
+        "Explain why one search finds two answers and the other one."
+      ],
+      "questions": [
+        "Why does y = x^2 hit 9 twice?",
+        "What property of y = x^3 makes the inverse unique?"
+      ]
+    }
+  },
+  {
+    "id": "functions-compare-para-cubic-b",
+    "engine": "functions",
+    "title": "Parabola against cubic",
+    "summary": "Same origin, different lives away from it.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 2 },
+    "lesson": {
+      "objective": "Compare y = x^2 and y = x^3 at matched probe points.",
+      "theory": "Both curves pass through the origin, but they part company immediately: at x = 2 the parabola reads 4 and the cubic reads 8, and for negative x the cubic dives while the parabola climbs. Switching kind keeps every other dial fixed, so the difference is purely the family.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = 0 and probe x = 2 and x = -2.",
+        "Switch to kind 1 and probe the same points.",
+        "Probe x = 0.5 on both and compare the small-x behavior."
+      ],
+      "questions": [
+        "At which probe points do the two curves agree?",
+        "How do the two families differ for negative x?"
+      ]
+    }
+  },
+  {
+    "id": "functions-compare-apex-sine-b",
+    "engine": "functions",
+    "title": "Two peaks, height one",
+    "summary": "A downward parabola and a sine, both peaking at 1.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": -1, "b": 0, "h": 0, "k": 1, "probeX": 0 },
+    "lesson": {
+      "objective": "Compare where and how y = -x^2 + 1 and y = sin x reach their maxima.",
+      "theory": "The parabola peaks at (0, 1) and never again; the sine peaks at 1 near x = 1.6 and repeats the peak every 6.28 units. Both cap at height 1, but only one family is periodic. The probe finds each maximum and its slope of zero.",
+      "steps": [
+        "Set kind 0, a = -1, b = 0, h = 0, k = 1 and probe x = 0 for the peak.",
+        "Switch to kind 2, a = 1, b = 1, h = 0, k = 0 and probe near x = 1.6.",
+        "Confirm both maxima reach height 1 with slope 0."
+      ],
+      "questions": [
+        "Where does each curve reach its maximum?",
+        "Which family repeats the peak, and how often?"
+      ]
+    }
+  },
+  {
+    "id": "functions-compare-cubic-sine-b",
+    "engine": "functions",
+    "title": "Escaping versus returning",
+    "summary": "y = x^3 and y = sin x, both odd, one unbounded.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 2 },
+    "lesson": {
+      "objective": "Contrast the long-run behavior of y = x^3 and y = sin x.",
+      "theory": "Both are odd — each point at x mirrors to -x — yet at x = 2 the cubic stands at 8 while the sine sits at 0.909. The cubic leaves the window and never returns; the sine stays inside its band forever. Small-x agreement hides the divergence.",
+      "steps": [
+        "Set kind 1, a = 1, b = 0, h = 0, k = 0 and probe x = 0.5 and x = 2.",
+        "Switch to kind 2, a = 1, b = 1, h = 0, k = 0 and probe the same points.",
+        "Probe x = 8 on both and record the heights."
+      ],
+      "questions": [
+        "Which family is bounded, and within what band?",
+        "Why do both curves agree near the origin?"
+      ]
+    }
+  },
+  {
+    "id": "functions-compare-tangent-line-b",
+    "engine": "functions",
+    "title": "The tangent at x = -1",
+    "summary": "y = x^2 and its touching line y = -2x - 1.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": -1 },
+    "lesson": {
+      "objective": "Verify that y = -2x - 1 matches y = x^2 in value and slope at one point only.",
+      "theory": "At x = -1 both curves read 1 and both slopes read -2: the line is tangent there. Everywhere else they part — at x = 0 the parabola is at 0 and the line at -1. A tangent is a local agreement, not an identity.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = 0 and probe x = -1 for height and slope.",
+        "Switch to a = 0, b = -2, h = 0, k = -1 and probe x = -1 again.",
+        "Probe x = 0 on both and note the split."
+      ],
+      "questions": [
+        "At which point do value and slope agree?",
+        "Why does the line fall below the parabola away from the touch point?"
+      ]
+    }
+  },
+  {
+    "id": "functions-compare-small-x-b",
+    "engine": "functions",
+    "title": "Sine and its tangent at zero",
+    "summary": "y = sin x hugs y = x near the origin.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 1, "h": 0, "k": 0, "probeX": 0.5 },
+    "lesson": {
+      "objective": "Measure how far y = sin x drifts from its tangent line y = x.",
+      "theory": "At the origin the sine and the line share height 0 and slope 1. At x = 0.5 the sine reads 0.479 against the line's 0.5, and by x = 1 the gap widens to 0.16. Small-x agreement is real but decays quickly.",
+      "steps": [
+        "Set kind 2, a = 1, b = 1, h = 0, k = 0 and probe x = 0.5 and x = 1.",
+        "Switch to a = 0, b = 1, h = 0, k = 0 and probe the same points.",
+        "Compute the gap at each probe."
+      ],
+      "questions": [
+        "At which probe did the two curves differ by more than 0.1?",
+        "Where does the agreement break down entirely?"
+      ]
+    }
+  },
+  {
+    "id": "functions-compare-roots-b",
+    "engine": "functions",
+    "title": "Two roots versus three",
+    "summary": "y = x^2 - 1 against y = x^3 - x.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": -1, "probeX": 1 },
+    "lesson": {
+      "objective": "Compare the root sets of y = x^2 - 1 and y = x^3 - x.",
+      "theory": "The parabola crosses at -1 and 1; the cubic factors as x(x - 1)(x + 1) and adds a crossing at the origin. Both share the pair, but the extra factor changes the count. Probing each candidate confirms the sets.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = -1 and probe x = -1, 0, 1.",
+        "Switch to kind 1, a = 1, b = -1, h = 0, k = 0 and probe the same three points.",
+        "Count the roots of each."
+      ],
+      "questions": [
+        "Which roots do the two curves share?",
+        "What factoring gives the cubic its extra root?"
+      ]
+    }
+  },
+  {
+    "id": "functions-compare-triple-shift-b",
+    "engine": "functions",
+    "title": "One shift, three families",
+    "summary": "a = 1, h = 3, k = -2 drawn three ways.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 3, "k": -2, "probeX": 3 },
+    "lesson": {
+      "objective": "Trace how one parameter triple behaves across all three curve families.",
+      "theory": "At x = 3 all three curves pass through height -2, but the parabola and cubic arrive with slope 0 while the sine crosses steeply with slope 1. Away from the anchor the families diverge completely: bowl, S-curve, and wave. The shared (h, k) is a meeting point, not a shape.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 3, k = -2 and probe x = 3.",
+        "Switch to kind 1 and probe x = 3 again.",
+        "Switch to kind 2, a = 1, b = 1, h = 3, k = -2 and probe x = 3 a third time.",
+        "Compare the three slopes."
+      ],
+      "questions": [
+        "Which families level off at the shared point?",
+        "What does each family do far to the right?"
+      ]
+    }
+  },
+  {
+    "id": "functions-intersect-para-line-b",
+    "engine": "functions",
+    "title": "Hunting x^2 and x + 2",
+    "summary": "Two crossings, found by probe.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 2 },
+    "lesson": {
+      "objective": "Find where y = x^2 and y = x + 2 cross by probing both curves.",
+      "theory": "Setting x^2 = x + 2 gives x = -1 and x = 2, both at height 1 and 4 respectively. The panel draws one curve at a time, so each candidate is checked by switching parameter sets and comparing probe heights. Agreement at the same x is the intersection.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = 0 and probe x = -1 and x = 2.",
+        "Switch to a = 0, b = 1, h = 0, k = 2 and probe the same points.",
+        "Confirm the heights match at both."
+      ],
+      "questions": [
+        "At which x values do the curves meet?",
+        "What height do they share at each meeting?"
+      ]
+    }
+  },
+  {
+    "id": "functions-intersect-tangent-b",
+    "engine": "functions",
+    "title": "One touch, not two",
+    "summary": "x^2 meets 2x - 1 at a single point.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Show that y = x^2 and y = 2x - 1 intersect exactly once.",
+      "theory": "Solving x^2 = 2x - 1 gives (x - 1)^2 = 0: a double solution, one touching point at x = 1 where both curves stand at height 1 with slope 2. The line is the tangent there. Nearby probes confirm the parabola sits above the line on both sides.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = 0 and probe x = 1 for height and slope.",
+        "Switch to a = 0, b = 2, h = 0, k = -1 and probe x = 1.",
+        "Probe x = 0.5 and x = 1.5 on both and confirm the parabola is above."
+      ],
+      "questions": [
+        "Why is there one intersection instead of two?",
+        "What does the matching slope at x = 1 signify?"
+      ]
+    }
+  },
+  {
+    "id": "functions-intersect-para-sine-b",
+    "engine": "functions",
+    "title": "A parabola under a wave",
+    "summary": "0.5x^2 meets sin x three times.",
+    "subject": "math",
+    "gradeBands": ["university"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 0.5, "b": 0, "h": 0, "k": 0, "probeX": 1.4 },
+    "lesson": {
+      "objective": "Locate all intersections of y = 0.5x^2 and y = sin x.",
+      "theory": "Both curves pass through the origin, where the sine crosses steeply over the flat parabola. Near x = 1.4 the rising parabola overtakes the falling wave, and symmetry gives a mirror crossing near x = -1.41. Beyond about 1.42 the parabola stays above 1, the sine's ceiling, so no further meetings exist.",
+      "steps": [
+        "Set kind 0, a = 0.5, b = 0, h = 0, k = 0 and probe x = 0.",
+        "Switch to kind 2, a = 1, b = 1, h = 0, k = 0 and probe x = 0.",
+        "Probe x = 1.4 and x = 1.5 on both curves to bracket the crossing.",
+        "Repeat the bracket near x = -1.4."
+      ],
+      "questions": [
+        "How many intersections are there in the window?",
+        "Why can there be none beyond about 1.42?"
+      ]
+    }
+  },
+  {
+    "id": "functions-intersect-sine-sine-b",
+    "engine": "functions",
+    "title": "Two waves, many meetings",
+    "summary": "sin x against sin 2x across the window.",
+    "subject": "math",
+    "gradeBands": ["university"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 1, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Find where y = sin x and y = sin 2x agree within the window.",
+      "theory": "The identity sin A = sin B splits into A = B or A = pi - B, giving crossings at 0, about ±1.05, ±3.14, ±5.24, ±6.28, and ±7.33 — thirteen in all. The doubling frequency makes the waves braid tightly. A systematic probe walk finds them without algebra.",
+      "steps": [
+        "Set kind 2, a = 1, b = 1, h = 0, k = 0 and probe x = 0.",
+        "Switch to b = 2 and probe x = 0 to confirm the shared point.",
+        "Walk the probe in 0.5 steps on both curves and log every x where the heights match.",
+        "Count the meetings found."
+      ],
+      "questions": [
+        "How many intersections did you find?",
+        "Why does the faster wave create more meetings?"
+      ]
+    }
+  },
+  {
+    "id": "functions-intersect-cubic-line-b",
+    "engine": "functions",
+    "title": "A cubic and its chord",
+    "summary": "x^3 - 3x meets -2x three times.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Find the three crossings of y = x^3 - 3x and y = -2x.",
+      "theory": "Setting x^3 - 3x = -2x gives x^3 - x = 0, so the curves meet at x = -1, 0, and 1. The cubic passes through (-1, 2), (0, 0), and (1, -2), and the line hits all three. Probing each confirms value agreement.",
+      "steps": [
+        "Set kind 1, a = 1, b = -3, h = 0, k = 0 and probe x = -1, 0, 1.",
+        "Switch to kind 0, a = 0, b = -2, h = 0, k = 0 and probe the same points.",
+        "Confirm all three heights agree."
+      ],
+      "questions": [
+        "Where do the curves cross?",
+        "Which crossing is also a root of both curves?"
+      ]
+    }
+  },
+  {
+    "id": "functions-intersect-para-para-b",
+    "engine": "functions",
+    "title": "Bowl against dome",
+    "summary": "x^2 meets -x^2 + 2 at height 1.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Locate the two crossings of y = x^2 and y = -x^2 + 2.",
+      "theory": "Setting x^2 = -x^2 + 2 gives x = -1 and x = 1, both at height 1. An upward and a downward parabola with the same axis must cross symmetrically. The probes confirm the shared height.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = 0 and probe x = -1 and x = 1.",
+        "Switch to a = -1, b = 0, h = 0, k = 2 and probe the same points.",
+        "Confirm both heights read 1."
+      ],
+      "questions": [
+        "Why are the crossings symmetric about the y-axis?",
+        "What height do the curves share?"
+      ]
+    }
+  },
+  {
+    "id": "functions-intersect-sine-line-b",
+    "engine": "functions",
+    "title": "Wave against a gentle line",
+    "summary": "sin x meets 0.3x three times.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 1, "h": 0, "k": 0, "probeX": 2.3 },
+    "lesson": {
+      "objective": "Find the crossings of y = sin x and y = 0.3x.",
+      "theory": "Both pass through the origin, where the wave's slope 1 beats the line's 0.3. The line overtakes the falling wave near x = 2.3, and odd symmetry gives a mirror near x = -2.3. Beyond the wave's first arch the line stays on top.",
+      "steps": [
+        "Set kind 2, a = 1, b = 1, h = 0, k = 0 and probe x = 0.",
+        "Switch to kind 0, a = 0, b = 0.3, h = 0, k = 0 and probe x = 0.",
+        "Probe x = 2.2 and x = 2.4 on both to bracket the positive crossing.",
+        "Repeat near x = -2.3."
+      ],
+      "questions": [
+        "How many crossings are there in the window?",
+        "Roughly where is the positive one?"
+      ]
+    }
+  },
+  {
+    "id": "functions-intersect-cubic-para-b",
+    "engine": "functions",
+    "title": "x^3 meets x^2",
+    "summary": "Two meetings, one of them a touch.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Locate the intersections of y = x^3 and y = x^2.",
+      "theory": "Setting x^3 = x^2 gives x^2(x - 1) = 0: a tangential meeting at x = 0, where both slopes read 0, and a clean crossing at x = 1, where the slopes differ. The negative half has no meetings since the cubic dives while the parabola climbs.",
+      "steps": [
+        "Set kind 1, a = 1, b = 0, h = 0, k = 0 and probe x = 0 and x = 1 for height and slope.",
+        "Switch to kind 0, a = 1, b = 0, h = 0, k = 0 and probe the same points.",
+        "Probe x = -1 on both and confirm they disagree."
+      ],
+      "questions": [
+        "Which intersection is a touch rather than a crossing?",
+        "Why do the curves never meet for negative x?"
+      ]
+    }
+  },
+  {
+    "id": "functions-slope-sign-para-b",
+    "engine": "functions",
+    "title": "A sign chart for x^2 - 4",
+    "summary": "Downhill left of zero, uphill right.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": -4, "probeX": 2 },
+    "lesson": {
+      "objective": "Build the slope sign chart of y = x^2 - 4 from probe readings.",
+      "theory": "The slope 2x is negative for x below zero and positive above, so the curve falls to the vertex and rises after. Probing -3, -1, 1, and 3 gives slopes -6, -2, 2, and 6. The sign flip at the vertex is the whole chart.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = -4.",
+        "Probe x = -3 and x = -1 and record the slopes.",
+        "Probe x = 1 and x = 3 and record the slopes.",
+        "Write the sign on either side of x = 0."
+      ],
+      "questions": [
+        "Where does the slope change sign?",
+        "What does each sign say the curve is doing?"
+      ]
+    }
+  },
+  {
+    "id": "functions-slope-sign-cubic-b",
+    "engine": "functions",
+    "title": "A three-region chart",
+    "summary": "Slope signs across the wiggly cubic.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 0, "k": 0, "probeX": 2 },
+    "lesson": {
+      "objective": "Chart the slope signs of y = x^3 - 3x across the window.",
+      "theory": "The slope 3x^2 - 3 is positive outside -1 and 1 and negative between them, so the curve rises, falls, and rises again. Probes at -2, -0.5, 0.5, and 2 give 9, -2.25, -2.25, and 9. The two zeros of the slope are the turning points.",
+      "steps": [
+        "Set kind 1, a = 1, b = -3, h = 0, k = 0.",
+        "Probe x = -2 and x = 2 and record the slopes.",
+        "Probe x = -0.5 and x = 0.5 and record the slopes.",
+        "Write the sign pattern across the three regions."
+      ],
+      "questions": [
+        "Between which x values is the curve falling?",
+        "What happens at the boundaries of the falling region?"
+      ]
+    }
+  },
+  {
+    "id": "functions-slope-sign-sine-b",
+    "engine": "functions",
+    "title": "Reading the wave's direction",
+    "summary": "Slope signs along one period of sine.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 1, "h": 0, "k": 0, "probeX": 1.6 },
+    "lesson": {
+      "objective": "Chart where y = sin x rises and falls within the window.",
+      "theory": "The slope cos x is positive between about -1.57 and 1.57 and negative outside that band, so the wave climbs through the origin and falls on both flanks. Probes at -3.1, 0, and 3.1 give slopes -1, 1, and -1. The pattern repeats every period.",
+      "steps": [
+        "Set kind 2, a = 1, b = 1, h = 0, k = 0.",
+        "Probe x = -3.1, x = 0, and x = 3.1 and record the slopes.",
+        "Probe x = 1.6 and confirm the slope is near zero at the peak.",
+        "Write the rising interval."
+      ],
+      "questions": [
+        "On which interval is the wave climbing?",
+        "What happens to the slope at each peak and trough?"
+      ]
+    }
+  },
+  {
+    "id": "functions-slope-sign-downpara-b",
+    "engine": "functions",
+    "title": "Downhill after the dome",
+    "summary": "Slope signs for -x^2 + 4.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": -1, "b": 0, "h": 0, "k": 4, "probeX": 2 },
+    "lesson": {
+      "objective": "Chart the slope signs of y = -x^2 + 4 around its peak.",
+      "theory": "The slope -2x is positive left of zero and negative right of it, the mirror of the upward parabola's chart. The curve climbs to the peak at (0, 4) and falls after. Probes at -2 and 2 give slopes 4 and -4.",
+      "steps": [
+        "Set kind 0, a = -1, b = 0, h = 0, k = 4.",
+        "Probe x = -2 and x = 2 and record the slopes.",
+        "Probe x = 0 and confirm slope 0 at the peak.",
+        "Write the rising and falling intervals."
+      ],
+      "questions": [
+        "Where does this curve rise, and where does it fall?",
+        "How does the chart differ from y = x^2 - 4's?"
+      ]
+    }
+  },
+  {
+    "id": "functions-slope-sign-monotone-b",
+    "engine": "functions",
+    "title": "Positive everywhere",
+    "summary": "The slope chart of x^3 + x never dips.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": 1, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Show that y = x^3 + x rises at every probe point.",
+      "theory": "Its slope 3x^2 + 1 is at least 1 everywhere, so the sign chart is positive across the whole window and the curve never turns. The positive linear term has removed the flat spot the parent cubic has at the origin. One family member, one region.",
+      "steps": [
+        "Set kind 1, a = 1, b = 1, h = 0, k = 0.",
+        "Probe x = -2, x = 0, and x = 2 and record the slopes.",
+        "Probe x = -0.5 and x = 0.5 for the smallest values.",
+        "Confirm every slope is positive."
+      ],
+      "questions": [
+        "What is the smallest slope on this curve, and where?",
+        "How does the chart differ from y = x^3 - 3x's?"
+      ]
+    }
+  },
+  {
+    "id": "functions-slope-sign-bracket-b",
+    "engine": "functions",
+    "title": "Bracketing a vertex by sign",
+    "summary": "Squeeze the slope flip on (x + 1)^2 - 3.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": -1, "k": -3, "probeX": -1 },
+    "lesson": {
+      "objective": "Locate the vertex of y = (x + 1)^2 - 3 by narrowing the slope's sign change.",
+      "theory": "The slope 2(x + 1) is negative left of -1 and positive right of it, so a bisection on the sign pins the vertex. Probes at -3 and 1 give slopes -4 and 4; halving the interval refines the flip point. Three rounds land within 0.1.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = -1, k = -3.",
+        "Probe x = -3 and x = 1 and record the slopes.",
+        "Halve the bracket twice, probing the midpoint each time.",
+        "State the vertex within 0.1."
+      ],
+      "questions": [
+        "Where does the slope flip sign?",
+        "How many probes did the bracketing need?"
+      ]
+    }
+  },
+  {
+    "id": "functions-slope-sign-sine-quarters-b",
+    "engine": "functions",
+    "title": "Slope zeros at the quarters",
+    "summary": "Where the sine flattens: ±1.6 and ±4.7.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 1, "h": 0, "k": 0, "probeX": 4.7 },
+    "lesson": {
+      "objective": "Find every slope-zero point of y = sin x within the window.",
+      "theory": "The slope cos x vanishes at about ±1.57 and ±4.71, the peaks and troughs. At each the height is at an extreme: +1 at the peaks near -1.57 and 4.71... and -1 at the troughs near 1.57 and -4.71. Probing each candidate confirms slope 0 and the sign of the height.",
+      "steps": [
+        "Set kind 2, a = 1, b = 1, h = 0, k = 0.",
+        "Probe x = 1.6 and x = -1.6 and record height and slope.",
+        "Probe x = 4.7 and x = -4.7 and record both.",
+        "Sort the four points into peaks and troughs."
+      ],
+      "questions": [
+        "At which x values does the slope vanish in the window?",
+        "Which of them are peaks and which troughs?"
+      ]
+    }
+  },
+  {
+    "id": "functions-asym-horizontal-b",
+    "engine": "functions",
+    "title": "Hunting a horizontal asymptote",
+    "summary": "Probe x^3 - x + 1 far out and watch it run.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -1, "h": 0, "k": 1, "probeX": 8 },
+    "lesson": {
+      "objective": "Test whether y = x^3 - x + 1 approaches any limiting height.",
+      "theory": "At x = 4 the curve stands at 61, at 6 at 211, and at 8 at 505 — always climbing, never settling. On the negative side it runs to -8 and beyond. No horizontal line is being approached: this family has no horizontal asymptote.",
+      "steps": [
+        "Set kind 1, a = 1, b = -1, h = 0, k = 1.",
+        "Probe x = 4, x = 6, and x = 8 and record the heights.",
+        "Probe x = -4, -6, and -8 and record.",
+        "Decide whether any flat line is being approached."
+      ],
+      "questions": [
+        "What does the curve do as x grows past 8?",
+        "Is there a height it approaches but never reaches?"
+      ]
+    }
+  },
+  {
+    "id": "functions-asym-flat-b",
+    "engine": "functions",
+    "title": "A slow escape",
+    "summary": "0.05x^3 grows gently and still never settles.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 0.05, "b": 0, "h": 0, "k": 0, "probeX": 8 },
+    "lesson": {
+      "objective": "Check whether a nearly flat cubic acquires an asymptote.",
+      "theory": "The curve y = 0.05x^3 reaches only 25.6 at x = 8, gentle enough to look settled. But the heights keep growing with no ceiling: 3.2 at 4, 10.8 at 6, 25.6 at 8. Smallness is not a limit — the escape is just slower.",
+      "steps": [
+        "Set kind 1, a = 0.05, b = 0, h = 0, k = 0.",
+        "Probe x = 4, x = 6, and x = 8 and record the heights.",
+        "Compare the growth with y = x^3 at the same points.",
+        "Decide whether a limiting height exists."
+      ],
+      "questions": [
+        "Does the small coefficient create an asymptote?",
+        "How do the two cubics' heights at x = 8 compare?"
+      ]
+    }
+  },
+  {
+    "id": "functions-asym-bounded-b",
+    "engine": "functions",
+    "title": "Bounded, but no asymptote",
+    "summary": "The sine stays in its band forever.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 1, "h": 0, "k": 0, "probeX": 8 },
+    "lesson": {
+      "objective": "Contrast the sine's boundedness with a genuine asymptote.",
+      "theory": "Probing y = sin x at 4, 6, and 8 gives heights inside the band from -1 to 1 forever. The curve never approaches a single limiting height — it oscillates — so it is bounded without having an asymptote. The cubic escapes; the sine circles.",
+      "steps": [
+        "Set kind 2, a = 1, b = 1, h = 0, k = 0.",
+        "Probe x = 4, x = 6, and x = 8 and record the heights.",
+        "Confirm every height lies between -1 and 1.",
+        "Compare with the cubic's far-field heights."
+      ],
+      "questions": [
+        "Is a bounded curve the same as one with an asymptote?",
+        "What does the sine do that the cubic cannot?"
+      ]
+    }
+  },
+  {
+    "id": "functions-asym-vertical-b",
+    "engine": "functions",
+    "title": "No walls anywhere",
+    "summary": "Vertical asymptotes cannot exist in this family.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": 2, "h": 0, "k": -1, "probeX": 8 },
+    "lesson": {
+      "objective": "Verify that every cubic in this family has a finite height at every x.",
+      "theory": "A vertical asymptote needs the curve to blow up at some finite x, which polynomials cannot do: every input has a finite output. Probing y = x^3 + 2x - 1 at a spread of x values, including near zero, returns modest numbers throughout. The family is wall-free.",
+      "steps": [
+        "Set kind 1, a = 1, b = 2, h = 0, k = -1.",
+        "Probe x = -8, x = -1, x = 0, x = 1, and x = 8.",
+        "Confirm every height is finite and moderate.",
+        "State why no vertical asymptote can occur here."
+      ],
+      "questions": [
+        "Did any probe return a huge or undefined height?",
+        "What kind of function would be needed for a vertical asymptote?"
+      ]
+    }
+  },
+  {
+    "id": "functions-asym-endline-b",
+    "engine": "functions",
+    "title": "Steeper and steeper",
+    "summary": "The cubic's slope grows without a target line.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 0, "k": 0, "probeX": 8 },
+    "lesson": {
+      "objective": "Show that y = x^3 - 3x approaches no fixed straight line at the edges.",
+      "theory": "The slopes at x = 2, 4, 6, 8 read 9, 45, 105, and 189, so the curve mimics a line that keeps getting steeper — no single line captures it. A true slant asymptote would settle on one slope. The cubic's escape has no target.",
+      "steps": [
+        "Set kind 1, a = 1, b = -3, h = 0, k = 0.",
+        "Probe x = 2, 4, 6, and 8 and record the slopes.",
+        "Check whether the slope approaches any fixed value.",
+        "Conclude whether a slant asymptote exists."
+      ],
+      "questions": [
+        "Do the slopes settle toward a number?",
+        "What would a slant asymptote require instead?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-amp-half-b",
+    "engine": "functions",
+    "title": "Half-height waves",
+    "summary": "y = 0.5 sin x in a narrow band.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 0.5, "b": 1, "h": 0, "k": 0, "probeX": 1.6 },
+    "lesson": {
+      "objective": "Read the amplitude of y = 0.5 sin x from its peaks and troughs.",
+      "theory": "Halving a squeezes the wave into the band from -0.5 to 0.5 about the midline 0. The peak near x = 1.6 reads 0.5 and the trough near -1.6 reads -0.5. Amplitude is half the band's height.",
+      "steps": [
+        "Set kind 2, a = 0.5, b = 1, h = 0, k = 0.",
+        "Probe x = 1.6 and x = -1.6 and record the heights.",
+        "Compute half the distance between them.",
+        "Compare with the amplitude parameter."
+      ],
+      "questions": [
+        "What band does this wave occupy?",
+        "How does the probe's peak height relate to a?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-period-long-b",
+    "engine": "functions",
+    "title": "One lazy wave",
+    "summary": "y = sin(0.5x) barely finishes a cycle.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 0.5, "h": 0, "k": 0, "probeX": 3.1 },
+    "lesson": {
+      "objective": "Measure the long period of y = sin(0.5x).",
+      "theory": "Halving b doubles the period to 4pi, about 12.57 units, so the window shows barely one arch. The zero crossings sit at 0 and about ±6.28, at the window's edge. The midpoint of the arch, near x = 3.1, reaches the full height 1.",
+      "steps": [
+        "Set kind 2, a = 1, b = 0.5, h = 0, k = 0.",
+        "Probe x = 3.1 and confirm the height is near 1.",
+        "Probe x = 6.3 and confirm the return to near 0.",
+        "Estimate the period from the crossings."
+      ],
+      "questions": [
+        "How far apart are the zero crossings?",
+        "What period does b = 0.5 produce?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-amp-neg-b",
+    "engine": "functions",
+    "title": "Flipped waves",
+    "summary": "y = -2 sin x turns the band upside down.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": -2, "b": 1, "h": 0, "k": 0, "probeX": -1.6 },
+    "lesson": {
+      "objective": "Show that a negative a reflects the sine wave vertically.",
+      "theory": "The curve y = -2 sin x peaks at +2 near x = -1.6 where the parent had its trough, and troughs at -2 near x = 1.6. The band is still 4 units tall; only its orientation flipped. Amplitude stays |a| = 2.",
+      "steps": [
+        "Set kind 2, a = -2, b = 1, h = 0, k = 0.",
+        "Probe x = -1.6 and x = 1.6 and record the heights.",
+        "Compare with the parent wave's heights at the same points.",
+        "State the band and its orientation."
+      ],
+      "questions": [
+        "Where are the peaks of y = -2 sin x?",
+        "What did the negative a change, and what did it leave alone?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-period-neg-b",
+    "engine": "functions",
+    "title": "Backward waves",
+    "summary": "y = sin(-x) mirrors the parent left-right.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": -1, "h": 0, "k": 0, "probeX": 1.6 },
+    "lesson": {
+      "objective": "Show that a negative b runs the sine wave in mirror image.",
+      "theory": "The curve y = sin(-x) equals -sin x, so its height at 1.6 is -1 where the parent reads +1, and vice versa at -1.6. The period is unchanged at 2pi; only the direction of travel flipped. Reflection and reversal coincide for odd functions.",
+      "steps": [
+        "Set kind 2, a = 1, b = -1, h = 0, k = 0.",
+        "Probe x = 1.6 and x = -1.6 and record the heights.",
+        "Compare with the parent wave at the same points.",
+        "Confirm the period is unchanged."
+      ],
+      "questions": [
+        "How do the heights at x and -x relate?",
+        "What did the negative b change?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-combo-tall-slow-b",
+    "engine": "functions",
+    "title": "Tall and slow",
+    "summary": "y = 3 sin(0.5x): one three-unit arch.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 3, "b": 0.5, "h": 0, "k": 0, "probeX": 1.6 },
+    "lesson": {
+      "objective": "Read both transformations off y = 3 sin(0.5x).",
+      "theory": "The amplitude 3 triples the band to run from -3 to 3, while b = 0.5 stretches the period to about 12.57. The window holds a single three-unit arch peaking near x = 3.1. Two parameters, two independent effects.",
+      "steps": [
+        "Set kind 2, a = 3, b = 0.5, h = 0, k = 0.",
+        "Probe x = 3.1 and confirm the peak height 3.",
+        "Probe x = 6.3 and confirm the return toward 0.",
+        "State the band and the period."
+      ],
+      "questions": [
+        "Which parameter set the height, and which the width?",
+        "How many full cycles fit in the window?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-midline-down-b",
+    "engine": "functions",
+    "title": "A sunken wave",
+    "summary": "y = 2 sin x - 2 rides midline -2.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 2, "b": 1, "h": 0, "k": -2, "probeX": 1.6 },
+    "lesson": {
+      "objective": "Locate the band of y = 2 sin x - 2.",
+      "theory": "The wave swings 2 units either side of the midline -2, filling the band from -4 to 0. Its peak near x = 1.6 touches 0 and its trough near -1.6 touches -4. The shift moved everything down without touching the swing.",
+      "steps": [
+        "Set kind 2, a = 2, b = 1, h = 0, k = -2.",
+        "Probe x = 1.6 and x = -1.6 and record the heights.",
+        "Compute the midline from the two extremes.",
+        "State the band."
+      ],
+      "questions": [
+        "What are the top and bottom of this wave?",
+        "Which parameter placed the midline?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-period-count-b",
+    "engine": "functions",
+    "title": "Counting the peaks",
+    "summary": "How many humps does sin 3x fit in?",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 3, "h": 0, "k": 0, "probeX": 0.5 },
+    "lesson": {
+      "objective": "Count the peaks of y = sin 3x within the window and relate the count to the period.",
+      "theory": "With period 2pi/3, about 2.09, the window fits roughly 7.6 cycles, and the peaks sit about 2.09 apart starting near x = 0.52. Walking the probe peak to peak turns the algebra into a count. Faster waves mean more meetings with the axis too.",
+      "steps": [
+        "Set kind 2, a = 1, b = 3, h = 0, k = 0.",
+        "Probe near x = 0.5 and confirm a peak of height 1.",
+        "Walk right in steps of about 2.1, probing each candidate peak.",
+        "Count all peaks found in the window."
+      ],
+      "questions": [
+        "How many peaks did you find?",
+        "How does the peak spacing relate to b = 3?"
+      ]
+    }
+  },
+  {
+    "id": "functions-probe-eval-b",
+    "engine": "functions",
+    "title": "Reading values off x^2 - 2x - 3",
+    "summary": "The probe as a function evaluator.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": -2, "h": 0, "k": -3, "probeX": 3 },
+    "lesson": {
+      "objective": "Evaluate y = x^2 - 2x - 3 at several inputs using the probe.",
+      "theory": "The panel computes the curve's height at probeX directly, so the probe is a table generator. At 0 it reads -3, at 3 it reads 0, and at -1 it reads 0 — the last two being the roots. Each reading checks the algebra.",
+      "steps": [
+        "Set kind 0, a = 1, b = -2, h = 0, k = -3.",
+        "Probe x = 0 and record the height.",
+        "Probe x = 3 and x = -1 and record both.",
+        "Check the readings against hand substitution."
+      ],
+      "questions": [
+        "What is f(0) for this curve?",
+        "Which probes landed on roots?"
+      ]
+    }
+  },
+  {
+    "id": "functions-probe-inverse-b",
+    "engine": "functions",
+    "title": "Solving y = 10 by probing",
+    "summary": "Find both inputs of x^2 + 1 that give 10.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 1, "probeX": 3 },
+    "lesson": {
+      "objective": "Find every x with (x)^2 + 1 = 10 using the probe.",
+      "theory": "The equation x^2 + 1 = 10 rearranges to x^2 = 9, so both x = 3 and x = -3 work. Probing near each confirms the height 10, and symmetry guarantees the pair. A curve can hit the same height twice.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = 1.",
+        "Probe x = 3 and record the height.",
+        "Probe x = -3 and record the height.",
+        "Confirm no other input in the window gives 10."
+      ],
+      "questions": [
+        "Which two inputs give height 10?",
+        "Why does the answer come as a symmetric pair?"
+      ]
+    }
+  },
+  {
+    "id": "functions-probe-slope-read-b",
+    "engine": "functions",
+    "title": "Height and tilt at x = 1.5",
+    "summary": "Two readouts, one probe point.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 1.5 },
+    "lesson": {
+      "objective": "Read the value and slope of y = x^3 at x = 1.5.",
+      "theory": "The cubic stands at 1.5^3 = 3.375 and its slope 3x^2 reads 6.75 there. The two numbers describe the point and the direction: where the curve is and how steeply it leaves. Both come free from one probe placement.",
+      "steps": [
+        "Set kind 1, a = 1, b = 0, h = 0, k = 0 and probeX = 1.5.",
+        "Record probeY and slope.",
+        "Check both against 1.5^3 and 3(1.5)^2.",
+        "Probe x = -1.5 and compare the pair."
+      ],
+      "questions": [
+        "What height and slope does the probe report at 1.5?",
+        "How do the readings at -1.5 relate to them?"
+      ]
+    }
+  },
+  {
+    "id": "functions-probe-sine-table-b",
+    "engine": "functions",
+    "title": "A table from the wave",
+    "summary": "Five probes build a sine table.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 1, "h": 0, "k": 0, "probeX": 0.8 },
+    "lesson": {
+      "objective": "Generate a five-row table for y = sin x between 0 and 3.1.",
+      "theory": "Probing 0, 0.8, 1.6, 2.4, and 3.1 gives heights 0, 0.72, 1.00, 0.67, and 0.04 — a rising arch that peaks and starts down. The table is the raw material for hand plotting. Uneven spacing is fine when it tracks the feature.",
+      "steps": [
+        "Set kind 2, a = 1, b = 1, h = 0, k = 0.",
+        "Probe x = 0, 0.8, 1.6, 2.4, and 3.1 in turn.",
+        "Record the five heights as a table.",
+        "Mark where the table stops rising."
+      ],
+      "questions": [
+        "Between which probes does the height peak?",
+        "What does the 3.1 reading tell you about the next stretch?"
+      ]
+    }
+  },
+  {
+    "id": "functions-probe-max-read-b",
+    "engine": "functions",
+    "title": "Finding the top",
+    "summary": "Maximize -(x - 1)^2 + 4 by probe.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": -1, "b": 0, "h": 1, "k": 4, "probeX": 1 },
+    "lesson": {
+      "objective": "Find the maximum of y = -(x - 1)^2 + 4 and the x where it occurs.",
+      "theory": "The dome peaks at (1, 4), where the slope reads 0. Probing either side shows the height falling and the slope flipping sign. The vertex form hands over the answer; the probe confirms it.",
+      "steps": [
+        "Set kind 0, a = -1, b = 0, h = 1, k = 4 and probe x = 1.",
+        "Record the height and slope.",
+        "Probe x = 0 and x = 2 and confirm both read 3.",
+        "Probe x = -1 and x = 3 to confirm the roots."
+      ],
+      "questions": [
+        "Where is the maximum, and what is its height?",
+        "Which probes landed on roots?"
+      ]
+    }
+  },
+  {
+    "id": "functions-probe-min-sine-b",
+    "engine": "functions",
+    "title": "Bottoming out the wave",
+    "summary": "Find sine's minimum by probing.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 1, "h": 0, "k": 0, "probeX": -1.6 },
+    "lesson": {
+      "objective": "Locate the minimum of y = sin x within the window by probing.",
+      "theory": "The trough sits near x = -1.6 with height -1 and slope 0. Probing either side shows the height rising away from it and the slope flipping from positive to negative. The maximum mirrors it near +1.6.",
+      "steps": [
+        "Set kind 2, a = 1, b = 1, h = 0, k = 0 and probe x = -1.6.",
+        "Record height and slope.",
+        "Probe x = -1.2 and x = -2 and confirm the height rises on both sides.",
+        "Probe near x = 1.6 for the maximum."
+      ],
+      "questions": [
+        "Where is the minimum, and what height does it reach?",
+        "How does the slope's sign identify a trough?"
+      ]
+    }
+  },
+  {
+    "id": "functions-plot-para-table-b",
+    "engine": "functions",
+    "title": "Plot (x - 2)^2 - 3 by hand",
+    "summary": "Five probes, five points, one sketch.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" },
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A14" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 2, "k": -3, "probeX": 2 },
+    "lesson": {
+      "objective": "Build a table for y = (x - 2)^2 - 3 and sketch it on paper before comparing.",
+      "theory": "Probing x = 0 through 4 gives heights 1, -2, -3, -2, 1 — a symmetric V with its bottom at (2, -3). Hand-plotting the five points and connecting them smoothly previews the drawn curve. The symmetry of the table is the check.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 2, k = -3.",
+        "Probe x = 0, 1, 2, 3, and 4 and record the heights.",
+        "Plot the five points on paper and connect them.",
+        "Compare your sketch with the panel's curve."
+      ],
+      "questions": [
+        "Which table entries are equal, and why?",
+        "Where would a sixth probe sharpen your sketch?"
+      ]
+    }
+  },
+  {
+    "id": "functions-plot-cubic-table-b",
+    "engine": "functions",
+    "title": "Plot x^3 - 3x by hand",
+    "summary": "Five points trace the S.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 0, "k": 0, "probeX": 0 },
+    "lesson": {
+      "objective": "Tabulate and sketch y = x^3 - 3x from five probes.",
+      "theory": "At x = -2, -1, 0, 1, 2 the heights read -2, 2, 0, -2, 2: a zigzag that hints at the hill and valley. Connecting the points smoothly shows the S-shape with crossings near -1.73, 0, and 1.73. The even symmetry of the table's outer entries is the odd function's signature.",
+      "steps": [
+        "Set kind 1, a = 1, b = -3, h = 0, k = 0.",
+        "Probe x = -2, -1, 0, 1, and 2 and record the heights.",
+        "Sketch the curve through the five points.",
+        "Add the roots near ±1.73 from the panel."
+      ],
+      "questions": [
+        "Which pairs of table entries are negatives of each other?",
+        "Where does your sketch cross the axis?"
+      ]
+    }
+  },
+  {
+    "id": "functions-plot-sine-table-b",
+    "engine": "functions",
+    "title": "Plot sin x by hand",
+    "summary": "Five landmarks sketch one wave.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 1, "h": 0, "k": 0, "probeX": 0 },
+    "lesson": {
+      "objective": "Sketch one arch of y = sin x from a five-point table.",
+      "theory": "Probing 0, 1.6, 3.1, 4.7, and 6.3 gives 0, 1, 0, -1, 0 — the quarter-period landmarks. Connecting them smoothly reproduces the wave's skeleton. The equal spacing of the landmarks is why they anchor the sketch so well.",
+      "steps": [
+        "Set kind 2, a = 1, b = 1, h = 0, k = 0.",
+        "Probe x = 0, 1.6, 3.1, 4.7, and 6.3 and record the heights.",
+        "Sketch the curve through the five points.",
+        "Compare your sketch with the panel."
+      ],
+      "questions": [
+        "What happens at each quarter period?",
+        "Where would the wave be at x = 7.9?"
+      ]
+    }
+  },
+  {
+    "id": "functions-plot-sampling-b",
+    "engine": "functions",
+    "title": "Sampling near the peak",
+    "summary": "Dense probes where the curve bends.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" },
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A14" }
+    ],
+    "params": { "kind": 0, "a": -1, "b": 0, "h": -1, "k": 5, "probeX": -1 },
+    "lesson": {
+      "objective": "Choose probe positions that capture the peak of y = -(x + 1)^2 + 5.",
+      "theory": "The dome peaks at (-1, 5), so points at -3, -2, -1, 0, and 1 — heights 1, 4, 5, 4, 1 — capture the bend. Evenly spread samples far from the bend would flatten the dome in a sketch. Sampling density belongs where the curve turns.",
+      "steps": [
+        "Set kind 0, a = -1, b = 0, h = -1, k = 5.",
+        "Probe x = -3, -2, -1, 0, and 1 and record the heights.",
+        "Sketch from the five points.",
+        "Add one more probe you think improves the sketch and justify it."
+      ],
+      "questions": [
+        "Why is the peak the critical point to sample?",
+        "Which region of your sketch is least trustworthy?"
+      ]
+    }
+  },
+  {
+    "id": "functions-plot-line-table-b",
+    "engine": "functions",
+    "title": "Two points are enough",
+    "summary": "Tabulating and sketching y = 2x + 1.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A10" }
+    ],
+    "params": { "kind": 0, "a": 0, "b": 2, "h": 0, "k": 1, "probeX": 1 },
+    "lesson": {
+      "objective": "Tabulate y = 2x + 1 and recognize that a line needs only two points.",
+      "theory": "Probing -2 through 2 gives -3, -1, 1, 3, 5, rising by 2 each step — the slope made visible. Any two of the points fix the whole line; the rest are confirmation. The constant difference in the table is the signature of linearity.",
+      "steps": [
+        "Set kind 0, a = 0, b = 2, h = 0, k = 1.",
+        "Probe x = -2, -1, 0, 1, and 2 and record the heights.",
+        "Check the constant step of 2 between rows.",
+        "Sketch the line from just two of the points."
+      ],
+      "questions": [
+        "What stays constant across the table?",
+        "Why do two points determine the whole line?"
+      ]
+    }
+  },
+  {
+    "id": "functions-compare-tour-b",
+    "engine": "functions",
+    "title": "A tour of three families",
+    "summary": "a = 1, h = 1, k = -1 drawn parabola, cubic, sine.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 1, "k": -1, "probeX": 1 },
+    "lesson": {
+      "objective": "Compare y = (x - 1)^2 - 1, y = (x - 1)^3 - 1, and sin(x - 1) - 1 point by point.",
+      "theory": "All three pass through (1, -1), where the parabola and cubic have slope 0 and the sine has slope 1. At x = 0 the heights read 0, -2, and -1.09; at x = 2 they read 0, 0, and -0.91. One shared anchor, three different shapes around it.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 1, k = -1 and probe x = 0, 1, 2.",
+        "Switch to kind 1 and probe the same three points.",
+        "Switch to kind 2, a = 1, b = 1, h = 1, k = -1 and probe again.",
+        "Tabulate the three heights at each x."
+      ],
+      "questions": [
+        "At which x do all three curves agree?",
+        "Which family climbs fastest immediately right of x = 1?"
+      ]
+    }
+  },
+  {
+    "id": "functions-compare-matchdesc-b",
+    "engine": "functions",
+    "title": "Curve from a description",
+    "summary": "Climbing, one hill, one valley, three roots.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Match the description 'climbs forever, one hill, one valley, three roots' to a parameter set.",
+      "theory": "Only a cubic with a negative b produces the hill-and-valley profile while still escaping at both ends: y = x^3 - 3x turns at about ±1 and crosses at 0 and about ±1.73. Parabolas lack the third root; sines never escape. The b slider is the hill-and-valley control.",
+      "steps": [
+        "Set kind 1, a = 1, b = -3, h = 0, k = 0.",
+        "Probe near x = 1 and x = -1 for the turning points.",
+        "Probe near x = 1.7 for the outer root.",
+        "Check that no parabola or sine satisfies all four clauses."
+      ],
+      "questions": [
+        "Which family and parameters fit the description?",
+        "Which clause rules out the other two families?"
+      ]
+    }
+  },
+  {
+    "id": "functions-compare-bounded-b",
+    "engine": "functions",
+    "title": "Which family is bounded?",
+    "summary": "Probe all three far out and see who stays home.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 1, "h": 0, "k": 0, "probeX": 8 },
+    "lesson": {
+      "objective": "Determine which of the three families stays within a fixed band at the window's edge.",
+      "theory": "At x = 8 the parabola with a = 1 stands at 64 and the cubic at 512, while the sine reads 0.99. Only the sine is bounded, and its band is from -1 to 1. Boundedness is a family property, not a parameter choice.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = 0 and probe x = 8.",
+        "Switch to kind 1 and probe x = 8.",
+        "Switch to kind 2, a = 1, b = 1 and probe x = 8.",
+        "Rank the three heights."
+      ],
+      "questions": [
+        "Which family stayed bounded?",
+        "Could a different parameter choice make a parabola bounded?"
+      ]
+    }
+  },
+  {
+    "id": "functions-compare-turning-b",
+    "engine": "functions",
+    "title": "Counting turning points",
+    "summary": "How many bends can each family own?",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 2 },
+    "lesson": {
+      "objective": "Establish the maximum number of turning points available to each family.",
+      "theory": "A parabola has at most one turn, a cubic at most two, and a sine wave as many as its frequency allows in the window. The probe's slope-zero points count the turns. Family choice, not the sliders, sets the budget.",
+      "steps": [
+        "Probe y = x^2 for slope zeros and count them.",
+        "Switch to kind 1, a = 1, b = -3 and count slope zeros.",
+        "Switch to kind 2, a = 1, b = 3 and count slope zeros.",
+        "State each family's maximum."
+      ],
+      "questions": [
+        "Which family offered the most turning points here?",
+        "Why can a cubic never manage three turns?"
+      ]
+    }
+  },
+  {
+    "id": "functions-compare-fitpoints-b",
+    "engine": "functions",
+    "title": "Which family fits the three points?",
+    "summary": "(-1, 0), (3, 0), and (1, -4) on trial.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 1, "k": -4, "probeX": 1 },
+    "lesson": {
+      "objective": "Test which curve family can pass through (-1, 0), (3, 0), and (1, -4).",
+      "theory": "The parabola y = (x - 1)^2 - 4 hits all three: the roots -1 and 3 sit two units either side of the vertex (1, -4). The cubic y = (x - 1)^3 - 4 misses badly at x = -1, and no sine can dive to -4 with a = 1. Three conditions pick one family and one set of parameters.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 1, k = -4 and probe x = -1, 1, 3.",
+        "Switch to kind 1, a = 1, b = 0, h = 1, k = -4 and probe x = -1.",
+        "Switch to kind 2, a = 1, b = 1, h = 1, k = -4 and probe x = 1.",
+        "Rule out the two failing families."
+      ],
+      "questions": [
+        "Which family passed all three checks?",
+        "What did the cubic read at x = -1?"
+      ]
+    }
+  },
+  {
+    "id": "functions-intersect-lines-para-b",
+    "engine": "functions",
+    "title": "Three horizontals, three verdicts",
+    "summary": "x^2 against y = 1, y = 0, and y = -1.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Produce the full count of intersections between y = x^2 and three horizontal lines.",
+      "theory": "The line y = 1 cuts the parabola twice at x = -1 and 1; the line y = 0 touches once at the vertex; the line y = -1 misses entirely. Two, one, zero: the trichotomy in one family. The vertex's height decides which case applies.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = 0 and probe x = -1 and 1.",
+        "Switch to k = 1 and probe the same points to confirm two meetings.",
+        "Reset to k = 0 and probe x = 0: one tangent.",
+        "Switch to k = -1 and probe around: none."
+      ],
+      "questions": [
+        "How many meetings did each horizontal produce?",
+        "Which line height gives exactly one meeting, and why?"
+      ]
+    }
+  },
+  {
+    "id": "functions-intersect-para-sine-full-b",
+    "engine": "functions",
+    "title": "The complete meeting list",
+    "summary": "All intersections of 0.5x^2 and sin x.",
+    "subject": "math",
+    "gradeBands": ["university"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 0.5, "b": 0, "h": 0, "k": 0, "probeX": 1.4 },
+    "lesson": {
+      "objective": "Verify that y = 0.5x^2 and y = sin x meet at exactly three points in the window.",
+      "theory": "The crossings sit at x = 0 and about ±1.41, where the parabola's climb overtakes the wave. Beyond ±1.42 the parabola exceeds 1, the sine's hard ceiling, so further meetings are impossible — an argument, not just an observation. Symmetry pairs the two outer crossings.",
+      "steps": [
+        "Probe both curves at x = 0 to confirm the shared crossing.",
+        "Bracket the positive crossing between x = 1.4 and 1.5 on both curves.",
+        "Bracket the negative crossing near x = -1.4.",
+        "Probe x = 1.6 and x = -1.6 to confirm the parabola stays above thereafter."
+      ],
+      "questions": [
+        "List all three intersections.",
+        "What argument rules out any further crossings?"
+      ]
+    }
+  },
+  {
+    "id": "functions-intersect-sinesweep-b",
+    "engine": "functions",
+    "title": "Braided waves",
+    "summary": "Every meeting of sin x and sin 2x.",
+    "subject": "math",
+    "gradeBands": ["university"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 2, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Tabulate all thirteen crossings of y = sin x and y = sin 2x in the window.",
+      "theory": "The identity sin A = sin B splits into A = B and A = pi - B, yielding crossings at 0, about ±1.05, ±3.14, ±5.24, ±6.28, and ±7.33. The doubled frequency braids the waves so tightly that thirteen meetings fit. A systematic walk in half-unit steps finds them all.",
+      "steps": [
+        "Set kind 2, a = 1, b = 1, h = 0, k = 0.",
+        "Switch to b = 2 and probe x = 0 on both to confirm the shared point.",
+        "Walk both probes from -8 to 8 in 0.5 steps, logging every x with matching heights.",
+        "Refine each logged meeting to one decimal and count the list."
+      ],
+      "questions": [
+        "How many meetings did the walk find?",
+        "Which pair of meetings sits closest together?"
+      ]
+    }
+  },
+  {
+    "id": "functions-intersect-vertex-b",
+    "engine": "functions",
+    "title": "A tangent at the vertex",
+    "summary": "(x - 2)^2 - 4 meets y = -4 once.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 2, "k": -4, "probeX": 2 },
+    "lesson": {
+      "objective": "Show that y = (x - 2)^2 - 4 touches the horizontal line y = -4 exactly once.",
+      "theory": "The parabola's minimum equals -4, so the horizontal line at that height meets it only at the vertex, tangentially. Any lower line misses; any higher line cuts twice. The vertex height is the boundary between the cases.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 2, k = -4 and probe x = 2.",
+        "Switch to a = 0, b = 0, h = 0, k = -4 and probe x = 2.",
+        "Probe x = 1 and x = 3 on the parabola to confirm it rises away.",
+        "State why the meeting is unique."
+      ],
+      "questions": [
+        "Where is the single meeting?",
+        "What would k = -4.5 do to the count?"
+      ]
+    }
+  },
+  {
+    "id": "functions-intersect-parabolas-b",
+    "engine": "functions",
+    "title": "Parallel parabolas never meet",
+    "summary": "Two verdicts from one family.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Contrast two parabola pairs: one that never meets, one that meets twice.",
+      "theory": "The curves y = x^2 and y = x^2 + 2 differ by a constant, so they are vertical translates and never cross — probing both anywhere shows the gap of 2. But y = x^2 and y = 2x^2 - x cross at x = 0 and x = 1. Same family, different relative geometry.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = 0 and probe x = 0 and x = 1.",
+        "Switch to a = 1, b = 0, h = 0, k = 2 and probe the same points: no matches.",
+        "Switch to a = 2, b = -1, h = 0, k = 0 and probe x = 0 and x = 1: both match.",
+        "Count the meetings in each pair."
+      ],
+      "questions": [
+        "Why can vertically shifted copies of one parabola never cross?",
+        "What made the second pair cross twice?"
+      ]
+    }
+  },
+  {
+    "id": "functions-intersect-symmetry-b",
+    "engine": "functions",
+    "title": "Mirrored intersection sets",
+    "summary": "x^2 against x + 2 and against -x + 2.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 2 },
+    "lesson": {
+      "objective": "Check that mirrored lines intersect the parabola in mirrored places.",
+      "theory": "The line y = x + 2 meets y = x^2 at x = -1 and 2; the reflected line y = -x + 2 meets it at x = -2 and 1. Reflection through the y-axis maps each meeting to its partner. The probe verifies the pairing numerically.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = 0.",
+        "Probe against a = 0, b = 1, k = 2 at x = -1 and x = 2.",
+        "Probe against a = 0, b = -1, k = 2 at x = -2 and x = 1.",
+        "Confirm the two sets are mirror images."
+      ],
+      "questions": [
+        "How does each meeting map under the reflection?",
+        "What does the parabola's own symmetry guarantee here?"
+      ]
+    }
+  },
+  {
+    "id": "functions-intersect-estimate-first-b",
+    "engine": "functions",
+    "title": "Estimate, then probe",
+    "summary": "0.25x^2 - 1 against x - 1.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 0.25, "b": 0, "h": 0, "k": -1, "probeX": 2 },
+    "lesson": {
+      "objective": "Solve 0.25x^2 - 1 = x - 1 algebraically, then verify each root by probe.",
+      "theory": "Rearranging gives 0.25x^2 - x = 0, so x = 0 and x = 4, both curves standing at -1 and 3. Estimating before probing turns the panel into a checker instead of an oracle. Both meetings sit comfortably in the window.",
+      "steps": [
+        "Rearrange by hand to 0.25x^2 - x = 0 and solve.",
+        "Set kind 0, a = 0.25, b = 0, h = 0, k = -1 and probe x = 0 and x = 4.",
+        "Switch to a = 0, b = 1, h = 0, k = -1 and probe the same points.",
+        "Confirm all four heights agree in pairs."
+      ],
+      "questions": [
+        "Which x values solve the equation?",
+        "What height do both curves share at each root?"
+      ]
+    }
+  },
+  {
+    "id": "functions-slope-chart-cubic-b",
+    "engine": "functions",
+    "title": "A full slope table",
+    "summary": "Seven probes chart x^3 - 3x's moods.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 0, "k": 0, "probeX": 2 },
+    "lesson": {
+      "objective": "Tabulate the slope of y = x^3 - 3x at seven points and read its structure.",
+      "theory": "Probing -2, -1, -0.5, 0, 0.5, 1, 2 gives slopes 9, 0, -2.25, -3, -2.25, 0, 9. The two zeros mark the turning points, the deepest negative sits at the inflection, and the symmetry about zero reflects the curve's oddness. One table tells the whole story.",
+      "steps": [
+        "Set kind 1, a = 1, b = -3, h = 0, k = 0.",
+        "Probe the seven listed x values and record each slope.",
+        "Mark where the slope is zero and where it is most negative.",
+        "Relate the zeros to the turning points."
+      ],
+      "questions": [
+        "At which probes did the slope vanish?",
+        "Why is the most negative slope at x = 0?"
+      ]
+    }
+  },
+  {
+    "id": "functions-slope-increasing-b",
+    "engine": "functions",
+    "title": "Rise exactly where slope is positive",
+    "summary": "Match the chart of x^2 - 4 to its motion.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": -4, "probeX": 3 },
+    "lesson": {
+      "objective": "Verify that y = x^2 - 4 rises precisely where its slope reads positive.",
+      "theory": "The curve falls to the vertex at (0, -4) and then climbs; the slope's sign flips at exactly that boundary. Height readings at -2, 0, and 2 read 0, -4, and 0. Sign and motion are two views of one fact.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = -4.",
+        "Probe x = -2, 0, 2 and record height and slope.",
+        "Check the heights fall then rise.",
+        "Confirm the slope's sign flip sits at the height minimum."
+      ],
+      "questions": [
+        "On which interval does the curve rise?",
+        "How do the two readouts agree at x = 0?"
+      ]
+    }
+  },
+  {
+    "id": "functions-slope-parabola-sym-b",
+    "engine": "functions",
+    "title": "Opposite slopes, mirrored points",
+    "summary": "Slope antisymmetry on x^2 - 4.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": -4, "probeX": 2 },
+    "lesson": {
+      "objective": "Verify that slopes at x and -x on y = x^2 - 4 are exact opposites.",
+      "theory": "The slope 2x flips sign when x does, so the readings at -1 and 1 are -2 and 2, and at -2 and 2 they are -4 and 4. The height is shared, the tilt is mirrored. Antisymmetry of the slope is the parabola's even symmetry seen in motion.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = -4.",
+        "Probe x = -1 and x = 1 and compare slopes.",
+        "Probe x = -2 and x = 2 and compare slopes.",
+        "Confirm each pair of heights matches while slopes negate."
+      ],
+      "questions": [
+        "What is the relation between the slopes at x and -x?",
+        "How does the slope formula 2x predict it?"
+      ]
+    }
+  },
+  {
+    "id": "functions-slope-monotone-vs-b",
+    "engine": "functions",
+    "title": "Two charts, one grid",
+    "summary": "x^3 + 2x against x^3 - 3x.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": 2, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Compare the slope charts of y = x^3 + 2x and y = x^3 - 3x on one probe grid.",
+      "theory": "With b = 2 the slope never drops below 2, so the chart is positive everywhere; with b = -3 it dips to -3 between the turning points. Same a, opposite character. The b slider alone decides whether the cubic wanders.",
+      "steps": [
+        "Set kind 1, a = 1, b = 2, h = 0, k = 0 and probe x = -1, 0, 1.",
+        "Switch to b = -3 and probe the same points.",
+        "Note the minimum slope each curve reaches.",
+        "State which curve has turning points."
+      ],
+      "questions": [
+        "What is the smallest slope each curve reaches?",
+        "Which b value produces a wobble?"
+      ]
+    }
+  },
+  {
+    "id": "functions-slope-steepest-b",
+    "engine": "functions",
+    "title": "Where is it steepest?",
+    "summary": "Slope growth across the window on y = x^2.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 8 },
+    "lesson": {
+      "objective": "Find where y = x^2 is steepest inside the visible window.",
+      "theory": "Probing x = 0, 2, 4, 6, 8 gives slopes 0, 4, 8, 12, 16: the tilt grows linearly with distance from the vertex. The steepest visible point is therefore the window's edge at x = 8. 'Steepest' is always relative to where you stop looking.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = 0.",
+        "Probe x = 0, 2, 4, 6, and 8 and record the slopes.",
+        "Identify the steepest probe.",
+        "Explain the pattern in the slope readings."
+      ],
+      "questions": [
+        "Which probe was steepest?",
+        "What would the slope at x = 100 be?"
+      ]
+    }
+  },
+  {
+    "id": "functions-asym-farfield-b",
+    "engine": "functions",
+    "title": "Far-field table",
+    "summary": "x^3 - 3x logged at 2, 4, 6, 8.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 0, "k": 0, "probeX": 8 },
+    "lesson": {
+      "objective": "Record the heights and slopes of y = x^3 - 3x at increasing distances.",
+      "theory": "The heights read 2, 52, 198, 488 at x = 2, 4, 6, 8, and the slopes read 9, 45, 105, 189. Both columns explode: the -3x term becomes irrelevant next to x^3. Distance from the origin dominates the far field.",
+      "steps": [
+        "Set kind 1, a = 1, b = -3, h = 0, k = 0.",
+        "Probe x = 2, 4, 6, and 8 and record height and slope.",
+        "Compare each height with x^3 at the same point.",
+        "Note which term the gap between them exposes."
+      ],
+      "questions": [
+        "How close is each height to pure x^3?",
+        "What happens to the -3x term's importance as x grows?"
+      ]
+    }
+  },
+  {
+    "id": "functions-asym-adoubling-b",
+    "engine": "functions",
+    "title": "Doubling the escape",
+    "summary": "2x^3 - 3x against x^3 - 3x far out.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 2, "b": -3, "h": 0, "k": 0, "probeX": 8 },
+    "lesson": {
+      "objective": "Measure how doubling a changes the cubic's far-field heights and slopes.",
+      "theory": "At x = 4 the doubled curve stands at 116 against 52, and its slope reads 93 against 45: the cubic term's contribution doubles while the linear term stays fixed. The further out you probe, the closer to exactly double. The coefficient is the escape speed.",
+      "steps": [
+        "Set kind 1, a = 2, b = -3, h = 0, k = 0 and probe x = 4 and x = 8.",
+        "Switch to a = 1 and probe the same points.",
+        "Compute the ratio of heights at each x.",
+        "Explain why the ratio approaches 2."
+      ],
+      "questions": [
+        "What were the two heights at x = 8?",
+        "Why does the fixed b matter less far out?"
+      ]
+    }
+  },
+  {
+    "id": "functions-asym-comeback-b",
+    "engine": "functions",
+    "title": "Lifted out of reach",
+    "summary": "x^3 - 3x + 6 never comes back.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 0, "k": 6, "probeX": 8 },
+    "lesson": {
+      "objective": "Show that y = x^3 - 3x + 6 has no roots and never returns to the axis.",
+      "theory": "The lift of 6 raises the valley at x = 1 to height 4 and the hill at x = -1 to 8, so the whole curve clears the axis. Left of the window it still dives to negative heights eventually — the cubic term wins in the end. Within reach of the probes, though, it never comes back.",
+      "steps": [
+        "Set kind 1, a = 1, b = -3, h = 0, k = 6.",
+        "Probe x = 1 and x = -1 and record the heights.",
+        "Sweep several x values looking for a height of 0.",
+        "Compare with the k = 0 version's three roots."
+      ],
+      "questions": [
+        "How many roots does this curve have in the window?",
+        "What did the k = 6 lift do to the old wiggles?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-period-measure-b",
+    "engine": "functions",
+    "title": "Measuring three periods",
+    "summary": "Zero spacing at b = 1, 2, 3.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 2, "h": 0, "k": 0, "probeX": 0.8 },
+    "lesson": {
+      "objective": "Measure the zero-crossing spacing of y = sin(bx) for three b values.",
+      "theory": "The crossings of sin(bx) sit 2pi/b apart: about 6.28 for b = 1, 3.14 for b = 2, and 2.09 for b = 3. Probing successive crossings and subtracting turns the formula into measurements. Tripling b triples the wave count in the window.",
+      "steps": [
+        "Set kind 2, a = 1, b = 1, h = 0, k = 0; probe successive crossings and record the spacing.",
+        "Switch to b = 2 and repeat.",
+        "Switch to b = 3 and repeat.",
+        "Check each spacing against 2pi/b."
+      ],
+      "questions": [
+        "What spacing did b = 2 produce?",
+        "How does the spacing change from b = 2 to b = 3?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-amp-measure-b",
+    "engine": "functions",
+    "title": "Measuring three amplitudes",
+    "summary": "Peak-to-trough at a = 1, 2, 3.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 2, "b": 1, "h": 0, "k": 0, "probeX": 1.6 },
+    "lesson": {
+      "objective": "Measure the peak-to-trough span of y = a sin x for three a values.",
+      "theory": "Probing near x = 1.6 and x = -1.6 gives the peak and trough, and half their difference is the amplitude: 1, 2, and 3 for the three settings. The band is always symmetric about the midline. The parameter is readable straight off the extremes.",
+      "steps": [
+        "Set kind 2, a = 1, b = 1, h = 0, k = 0; probe x = 1.6 and x = -1.6.",
+        "Repeat with a = 2.",
+        "Repeat with a = 3.",
+        "Compute half the span for each and compare with a."
+      ],
+      "questions": [
+        "What span did a = 2 produce?",
+        "How is the amplitude recovered from the two probes?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-negb-b",
+    "engine": "functions",
+    "title": "Running time backwards",
+    "summary": "sin(-x) traced with the probe.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": -1, "h": 0, "k": 0, "probeX": 1.6 },
+    "lesson": {
+      "objective": "Trace y = sin(-x) and identify it as the parent's mirror image.",
+      "theory": "At x = 1.6 the flipped wave reads -1 where the parent reads +1, and the roles swap at x = -1.6. The period stays 2pi because only the sign of the argument changed. A negative b reflects the wave through the y-axis.",
+      "steps": [
+        "Set kind 2, a = 1, b = -1, h = 0, k = 0 and probe x = 1.6 and x = -1.6.",
+        "Switch to b = 1 and probe the same points.",
+        "Match each flipped reading to the parent's opposite.",
+        "State the transformation."
+      ],
+      "questions": [
+        "How does each reading relate to the parent's?",
+        "Does the sign of b change the period?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-describe-b",
+    "engine": "functions",
+    "title": "Tall, slow, lifted",
+    "summary": "Verify y = 2 sin(0.5x) + 1 against its description.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 2, "b": 0.5, "h": 0, "k": 1, "probeX": 1.6 },
+    "lesson": {
+      "objective": "Check y = 2 sin(0.5x) + 1 against the description 'amplitude 2, period about 12.6, midline 1'.",
+      "theory": "The peak near x = 3.1 reads 3 and the trough near x = -3.1 reads -1, giving midline 1 and amplitude 2. The zero crossings sit about 6.28 apart, half the period of 12.57. Three probes verify all three claims.",
+      "steps": [
+        "Set kind 2, a = 2, b = 0.5, h = 0, k = 1.",
+        "Probe x = 3.1 and x = -3.1 and record the heights.",
+        "Confirm the midline sits at 1 and the swing at 2.",
+        "Probe the crossings near x = 0 and x = 6.3 for the period."
+      ],
+      "questions": [
+        "What band does the wave fill?",
+        "Which parameter controlled the period here?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-phase-b",
+    "engine": "functions",
+    "title": "Sliding the wave sideways",
+    "summary": "sin(x - 1.6) moves the peak right.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 1, "h": 1.6, "k": 0, "probeX": 3.2 },
+    "lesson": {
+      "objective": "Show that h shifts the sine wave horizontally without touching its shape.",
+      "theory": "The parent peaks near x = 1.6; the shifted curve y = sin(x - 1.6) peaks at x = 1.6 + 1.57, about 3.2, where the probe reads nearly 1. The band and period are untouched. Phase is the wave's starting position, not its size.",
+      "steps": [
+        "Set kind 2, a = 1, b = 1, h = 1.6, k = 0 and probe x = 3.2.",
+        "Switch to h = 0 and probe x = 1.6 for the parent's peak.",
+        "Compare the two peak positions.",
+        "Confirm both waves share the same band."
+      ],
+      "questions": [
+        "Where did the peak move?",
+        "What stayed fixed under the shift?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-flipshift-b",
+    "engine": "functions",
+    "title": "Flipped and lifted",
+    "summary": "-sin x + 1 fills the band from 0 to 2.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": -1, "b": 1, "h": 0, "k": 1, "probeX": -1.6 },
+    "lesson": {
+      "objective": "Read the band of y = -sin x + 1 off its extremes.",
+      "theory": "The reflection turns the parent's trough into a peak: at x = -1.6 the curve reads 2, and at x = 1.6 it reads 0. The band runs from 0 to 2 with midline 1. Reflection and shift compose without interfering.",
+      "steps": [
+        "Set kind 2, a = -1, b = 1, h = 0, k = 1.",
+        "Probe x = -1.6 and x = 1.6 and record the heights.",
+        "State the band and midline.",
+        "Compare with the parent's band."
+      ],
+      "questions": [
+        "What are the top and bottom of this wave?",
+        "Which parameter flipped it, and which lifted it?"
+      ]
+    }
+  },
+  {
+    "id": "functions-sine-build-b",
+    "engine": "functions",
+    "title": "Build to spec",
+    "summary": "Amplitude 3, period pi: y = 3 sin 2x.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 3, "b": 2, "h": 0, "k": 0, "probeX": 0.8 },
+    "lesson": {
+      "objective": "Construct a sine wave with amplitude 3 and period pi, then verify both.",
+      "theory": "Amplitude 3 means a = 3; period pi means 2pi/b = pi, so b = 2. The build is y = 3 sin 2x, peaking at height 3 near x = 0.8. The probe checks the spec before any claim of success.",
+      "steps": [
+        "Set kind 2, a = 3, b = 2, h = 0, k = 0.",
+        "Probe x = 0.8 and confirm the height is near 3.",
+        "Probe near x = 2.4 for the trough at -3.",
+        "Probe successive crossings to confirm the period pi."
+      ],
+      "questions": [
+        "Which b gave period pi?",
+        "What did the peak probe read?"
+      ]
+    }
+  },
+  {
+    "id": "functions-probe-table-cubic-b",
+    "engine": "functions",
+    "title": "Value and tilt, tabulated",
+    "summary": "A five-row table of heights and slopes for x^3 - 3x.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 0, "k": 0, "probeX": 2 },
+    "lesson": {
+      "objective": "Build a two-column table of values and slopes for y = x^3 - 3x.",
+      "theory": "At x = -2, -1, 0, 1, 2 the heights read -2, 2, 0, -2, 2 and the slopes 9, 0, -3, 0, 9. Value says where the curve is; tilt says where it is going. Together the two columns capture the whole behavior of the S.",
+      "steps": [
+        "Set kind 1, a = 1, b = -3, h = 0, k = 0.",
+        "Probe x = -2, -1, 0, 1, and 2 and record height and slope.",
+        "Fill a two-column table.",
+        "Mark the rows where the slope is zero."
+      ],
+      "questions": [
+        "Which rows show turning points?",
+        "What do the heights and slopes each tell you?"
+      ]
+    }
+  },
+  {
+    "id": "functions-probe-inverse-two-b",
+    "engine": "functions",
+    "title": "One answer or two",
+    "summary": "Solving x^2 = 4 and x^3 = 8 by probe.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 3 },
+    "lesson": {
+      "objective": "Compare the number of solutions to x^2 = 4 and x^3 = 8.",
+      "theory": "The parabola reaches height 4 at x = 2 and x = -2, so the equation has two solutions; the cubic reaches height 8 only at x = 2, so it has one. Invertibility differs by family, and the probe makes the difference countable.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = 0 and find every x with height 4.",
+        "Probe x = 2 and x = -2 to confirm.",
+        "Switch to kind 1, a = 1 and search for every x with height 8.",
+        "Count the solutions in each case."
+      ],
+      "questions": [
+        "How many solutions did each equation have?",
+        "What property of the cubic makes its answer unique?"
+      ]
+    }
+  },
+  {
+    "id": "functions-probe-slope-growth-b",
+    "engine": "functions",
+    "title": "Slopes on a straight schedule",
+    "summary": "The slope of x^2 grows by four every two units.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 4 },
+    "lesson": {
+      "objective": "Record the slope of y = x^2 at evenly spaced inputs.",
+      "theory": "Probing x = 0, 2, 4, 6, 8 gives slopes 0, 4, 8, 12, 16: a constant step of 4 for every two units of x, because the slope equals 2x. The schedule in the slope column is as regular as a straight line, even though the curve is not.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = 0.",
+        "Probe x = 0, 2, 4, 6, and 8 and record the slopes.",
+        "Compute the step between consecutive rows.",
+        "Relate the pattern to the slope formula 2x."
+      ],
+      "questions": [
+        "What step did the slopes take?",
+        "How does the height's step behave by comparison?"
+      ]
+    }
+  },
+  {
+    "id": "functions-probe-extrema-b",
+    "engine": "functions",
+    "title": "A shallow dome",
+    "summary": "Extrema of -(x - 1)^2 / 2 + 2.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": -0.5, "b": 0, "h": 1, "k": 2, "probeX": 1 },
+    "lesson": {
+      "objective": "Find the maximum and the roots of y = -0.5(x - 1)^2 + 2.",
+      "theory": "The dome peaks at (1, 2) and crosses the axis where 0.5(x - 1)^2 = 2, that is x = -1 and x = 3. The half coefficient makes it twice as wide as a unit parabola of the same height. Probing the vertex and each root confirms the reading.",
+      "steps": [
+        "Set kind 0, a = -0.5, b = 0, h = 1, k = 2 and probe x = 1.",
+        "Probe x = -1 and x = 3 and confirm height 0.",
+        "Probe x = 0 and x = 2 and confirm height 1.5.",
+        "State the width of the dome from the root spacing."
+      ],
+      "questions": [
+        "Where is the maximum and how high?",
+        "How do the roots' spacing describe the dome's width?"
+      ]
+    }
+  },
+  {
+    "id": "functions-plot-vertex-offgrid-b",
+    "engine": "functions",
+    "title": "A vertex between grid lines",
+    "summary": "Nine probes sketch (x - 1.5)^2 - 2.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" },
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A14" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 1.5, "k": -2, "probeX": 1.5 },
+    "lesson": {
+      "objective": "Sketch y = (x - 1.5)^2 - 2 from a nine-point table.",
+      "theory": "Probing x = -0.5 to 3.5 in half steps gives 2, 0.25, -1, -1.75, -2, -1.75, -1, 0.25, 2 — symmetric about the vertex at (1.5, -2). The midpoint column, at -2, is the lowest, and the two end columns match. The symmetry is the check on the sketch.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 1.5, k = -2.",
+        "Probe x = -0.5, 0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5 and record the heights.",
+        "Plot the nine points and connect them.",
+        "Check the table's symmetry about x = 1.5."
+      ],
+      "questions": [
+        "Which two columns match, and why?",
+        "Where is the minimum of your sketch?"
+      ]
+    }
+  },
+  {
+    "id": "functions-plot-threeroots-b",
+    "engine": "functions",
+    "title": "Sketching three roots",
+    "summary": "Plot x^3 - 3x and mark all three crossings.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 0, "k": 0, "probeX": 1.7 },
+    "lesson": {
+      "objective": "Sketch y = x^3 - 3x and mark its three axis crossings.",
+      "theory": "The five grid probes give -2, 2, 0, -2, 2 at x = -2 through 2, which sketch as a zigzag dipping below at the ends. Probing near x = ±1.73 reveals the two outer crossings that the coarse grid hid. Sampling density decides what a sketch can show.",
+      "steps": [
+        "Set kind 1, a = 1, b = -3, h = 0, k = 0.",
+        "Probe x = -2, -1, 0, 1, 2 and record the heights.",
+        "Sketch the curve through those points.",
+        "Probe x = 1.7 and x = -1.7 and add the outer roots."
+      ],
+      "questions": [
+        "Where are the three roots?",
+        "Which roots did the coarse grid miss?"
+      ]
+    }
+  },
+  {
+    "id": "functions-plot-halfwave-b",
+    "engine": "functions",
+    "title": "One arch, five points",
+    "summary": "Sketching the first half-period of sine.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A14" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 1, "h": 0, "k": 0, "probeX": 0.8 },
+    "lesson": {
+      "objective": "Sketch the rising half of one sine arch from a five-point table.",
+      "theory": "Probing 0, 0.8, 1.6, 2.4, and 3.1 gives 0, 0.72, 1.00, 0.67, 0.04 — a rise to the peak at 1.6 and a fall back toward zero. The arch's symmetry about x = 1.6 lets the sketch extend to the full period.",
+      "steps": [
+        "Set kind 2, a = 1, b = 1, h = 0, k = 0.",
+        "Probe x = 0, 0.8, 1.6, 2.4, and 3.1 and record the heights.",
+        "Sketch the arch.",
+        "Extend the sketch by symmetry to x = 6.3."
+      ],
+      "questions": [
+        "Which probe marks the arch's peak?",
+        "How does symmetry extend the sketch?"
+      ]
+    }
+  },
+  {
+    "id": "functions-plot-verify-b",
+    "engine": "functions",
+    "title": "Sketch, then check unseen points",
+    "summary": "Hand-plot 0.5(x + 1)^2 - 3 and test two new inputs.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" },
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A14" }
+    ],
+    "params": { "kind": 0, "a": 0.5, "b": 0, "h": -1, "k": -3, "probeX": 2 },
+    "lesson": {
+      "objective": "Validate a hand-drawn curve against probe readings the sketch never saw.",
+      "theory": "Five probes from x = -3 to 1 give -1, -2.5, -3, -2.5, -1, a shallow bowl centered at (-1, -3). Probing the untouched inputs x = 2 and x = -4 should both read 1.5; a mismatch localizes the error in your sketch.",
+      "steps": [
+        "Set kind 0, a = 0.5, b = 0, h = -1, k = -3.",
+        "Probe x = -3, -2, -1, 0, 1 and record the heights.",
+        "Sketch the curve from those points only.",
+        "Probe x = 2 and x = -4 and compare with your sketch's predictions."
+      ],
+      "questions": [
+        "What did the unseen probes read?",
+        "Where was your sketch least accurate, and why?"
+      ]
+    }
+  },
+  {
+    "id": "functions-plot-density-b",
+    "engine": "functions",
+    "title": "Five points or nine",
+    "summary": "The same parabola sampled at two densities.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" },
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A14" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 2, "k": -4, "probeX": 2 },
+    "lesson": {
+      "objective": "Compare sketches of y = (x - 2)^2 - 4 drawn from five and from nine probes.",
+      "theory": "Five samples at x = 0 to 4 give 0, -3, -4, -3, 0, a flat-bottomed shape that misstates the curve's true curvature. Adding the half-step samples gives -3.75 and -1.75 columns, showing the bowl's bend. Sampling near the vertex is what separates a sketch from a guess.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 2, k = -4.",
+        "Probe x = 0, 1, 2, 3, 4 and sketch from those five points.",
+        "Add probes at 0.5, 1.5, 2.5, 3.5 and redraw.",
+        "Compare the two sketches against the panel."
+      ],
+      "questions": [
+        "Which sketch was closer, and where?",
+        "Where should extra samples always be placed?"
+      ]
+    }
+  },
+  {
+    "id": "functions-compare-slope-origin-b",
+    "engine": "functions",
+    "title": "Three tangents at the origin",
+    "summary": "Same point, three different slopes.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 0 },
+    "lesson": {
+      "objective": "Compare the slopes the three families carry at the origin.",
+      "theory": "The parabola y = x^2 and the cubic y = x^3 both pass through the origin with slope 0, so they level off there; the sine y = sin x passes through with slope 1, climbing steeply. One point, three tangents — and the difference in slope is what separates a flat inflection from a true start.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = 0 and probe x = 0.",
+        "Switch to kind 1 and probe x = 0.",
+        "Switch to kind 2, a = 1, b = 1 and probe x = 0.",
+        "Compare the three slope readings."
+      ],
+      "questions": [
+        "Which two families share a slope of 0 at the origin?",
+        "What does a slope of 1 at a point tell you?"
+      ]
+    }
+  },
+  {
+    "id": "functions-intersect-cubic-cubic-b",
+    "engine": "functions",
+    "title": "Two cubic verdicts",
+    "summary": "A vertical lift never meets; a rescaled one meets three times.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Contrast a vertically shifted cubic with a rescaled one for intersections.",
+      "theory": "The curves y = x^3 - 3x and y = x^3 - 3x + 2 differ by a constant and never meet. But y = x^3 - 3x and y = 0.5x^3 - 1.5x meet where 0.5x^3 - 1.5x = 0, giving x = 0 and about ±1.73. A lift separates; a rescale intersects.",
+      "steps": [
+        "Set kind 1, a = 1, b = -3, h = 0, k = 0 and probe x = 0 and x = 2.",
+        "Switch to k = 2 and probe the same points: the gap stays 2.",
+        "Switch to a = 0.5, b = -1.5, k = 0 and probe x = 0, 1.7, and -1.7.",
+        "Count the meetings in each comparison."
+      ],
+      "questions": [
+        "Why do the lifted pair never meet?",
+        "Where did the rescaled pair meet?"
+      ]
+    }
+  },
+  {
+    "id": "functions-slope-sine-zero-spacing-b",
+    "engine": "functions",
+    "title": "Flat points of a double wave",
+    "summary": "Slope zeros of sin 2x come 1.57 apart.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 2, "h": 0, "k": 0, "probeX": 0.8 },
+    "lesson": {
+      "objective": "Find the flat points of y = sin 2x and measure their spacing.",
+      "theory": "Probing near 0.8, 2.4, 3.9, and 5.5 finds the slope at zero at each, alternating peak and trough: heights 1, -1, 1, -1. The spacing is about 1.57, half the period. Doubling b doubles the flat points per cycle.",
+      "steps": [
+        "Set kind 2, a = 1, b = 2, h = 0, k = 0.",
+        "Probe x = 0.8, 2.4, 3.9, and 5.5 and record height and slope.",
+        "Classify each as peak or trough.",
+        "Compute the spacing between consecutive flat points."
+      ],
+      "questions": [
+        "How many flat points did you find per period?",
+        "What spacing did you measure?"
+      ]
+    }
+  },
+  {
+    "id": "functions-probe-read-negx-b",
+    "engine": "functions",
+    "title": "Odd functions at negative inputs",
+    "summary": "y = x^3 at x = -2 gives -8 with slope 12.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": -2 },
+    "lesson": {
+      "objective": "Use the probe to verify the odd symmetry of y = x^3.",
+      "theory": "At x = -2 the height reads -8 and the slope 12; at x = 2 the height reads 8 and the slope also 12. The heights negate while the slopes match, which is exactly odd symmetry: the curve rotates 180 degrees about the origin. The slope's evenness is the tell.",
+      "steps": [
+        "Set kind 1, a = 1, b = 0, h = 0, k = 0 and probe x = -2.",
+        "Probe x = 2 and compare.",
+        "Probe x = -1.5 and x = 1.5 as a second pair.",
+        "State the symmetry rule the pairs follow."
+      ],
+      "questions": [
+        "How do the heights at x and -x relate?",
+        "How do the slopes at x and -x relate?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-any-intersections-b",
+    "engine": "functions",
+    "title": "Find your own intersections",
+    "summary": "Any two parameter sets, a complete meeting list.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Choose two curves and produce a complete list of their intersections.",
+      "theory": "Intersection hunting is a protocol: pick the pair, decide the sampling grid, compare heights at each x, then refine each candidate. The family mix changes everything — two parabolas can cross twice, twice, or never, while a parabola and a sine can meet three times. Your pair is your choice; the completeness is not.",
+      "steps": [
+        "Choose two parameter sets and write down their formulas.",
+        "Predict the number of intersections and where.",
+        "Sweep probeX in 0.25 steps comparing both curves' heights.",
+        "Refine each candidate to 0.1 and list the final answers."
+      ],
+      "questions": [
+        "How many intersections did you find, and did the count match your prediction?",
+        "Which part of the sweep settled each meeting?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-tangents-point-b",
+    "engine": "functions",
+    "title": "Tangents from an external point",
+    "summary": "Two lines through (0, -1) touch y = x^2.",
+    "subject": "math",
+    "gradeBands": ["university"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Find the lines through (0, -1) that touch y = x^2 without crossing it.",
+      "theory": "A tangent at x = t to y = x^2 has slope 2t and meets the y-axis at -t^2, so passing through (0, -1) forces t = ±1. The two lines are y = 2x - 1 and y = -2x - 1, touching at (1, 1) and (-1, 1). From a point below the curve, exactly two tangents exist.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = 0 and probe x = 1 for height and slope.",
+        "Switch to a = 0, b = 2, h = 0, k = -1 and probe x = 0 and x = 1.",
+        "Repeat with b = -2 to find the second tangent.",
+        "Confirm neither line crosses the parabola: check the parabola stays above."
+      ],
+      "questions": [
+        "Which two lines are tangent, and where do they touch?",
+        "How many tangents can you draw from a point below this parabola?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-slope-map-b",
+    "engine": "functions",
+    "title": "Map a curve of your own",
+    "summary": "A complete increasing-decreasing chart for a cubic you choose.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Produce a complete increasing-decreasing map for a cubic of your choosing.",
+      "theory": "Pick a cubic with two turning points, then partition the axis into rising and falling regions using the slope. Bracketing each zero of the slope refines the boundaries. A different cubic gives a different map, and some give only one region — both are valid answers.",
+      "steps": [
+        "Choose a cubic with a negative b and write down its formula.",
+        "Find two x values where the slope changes sign.",
+        "Refine each boundary to within 0.1 by bisection.",
+        "Write the final rising and falling intervals."
+      ],
+      "questions": [
+        "Which intervals are rising, and which falling?",
+        "How many turning points did your cubic have, and why?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-asym-verdict-b",
+    "engine": "functions",
+    "title": "The asymptote verdict",
+    "summary": "Settle whether any cubic here can approach a line.",
+    "subject": "math",
+    "gradeBands": ["university"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 8 },
+    "lesson": {
+      "objective": "Argue from probing whether any nonzero-a cubic in this family has a horizontal asymptote.",
+      "theory": "A horizontal asymptote requires the height to settle at one value as x grows. Probe several cubic parameter sets far out: each keeps climbing or diving without settling. The only degenerate case is a = 0 with b = 0, where the curve is the constant y = k and trivially stays on its own height. The general verdict is no.",
+      "steps": [
+        "Set kind 1, a = 1, b = 0, h = 0, k = 0 and probe x = 4, 6, 8.",
+        "Repeat with a = 0.2 and a = 2, and with several k values.",
+        "Set a = 0 and b = 0 and examine the constant case.",
+        "Write a verdict with the evidence."
+      ],
+      "questions": [
+        "Did any non-constant cubic settle on a height?",
+        "How does the constant case differ in kind from the others?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-sine-design-b",
+    "engine": "functions",
+    "title": "Design a wave to spec",
+    "summary": "Amplitude 2, period pi, midline -1, peak near 0.8.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 2, "b": 2, "h": 0, "k": -1, "probeX": 0.8 },
+    "lesson": {
+      "objective": "Build a sine wave meeting four specifications and verify each one.",
+      "theory": "Amplitude 2 fixes a = 2; period pi fixes b = 2; midline -1 fixes k = -1; and the first peak lands at pi/4, about 0.79, when h = 0. The wave y = 2 sin 2x - 1 satisfies all four. Small shifts of h keep the peak near 0.8, so several designs pass.",
+      "steps": [
+        "Write down the parameter each specification forces.",
+        "Set kind 2, a = 2, b = 2, h = 0, k = -1.",
+        "Probe x = 0.8 and confirm the peak is near 2.",
+        "Probe x = 0.8 + 1.57 for the trough near -4, and the crossings for the midline.",
+        "Try h = 0.1 and check whether it still satisfies the peak requirement."
+      ],
+      "questions": [
+        "Which parameter set did you choose, and which alternatives work?",
+        "How tight is the tolerance on the peak position?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-plot-partner-b",
+    "engine": "functions",
+    "title": "Table exchange",
+    "summary": "You build the table, your partner builds the graph.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A14" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 0, "k": 0, "probeX": 0 },
+    "lesson": {
+      "objective": "Exchange probe tables and reconstruct each other's curves.",
+      "theory": "A table of well-chosen heights determines a curve only if the sampling was dense enough near the turning points. Hand the table over without the formula: the partner sketches, and both compare against the panel. The exercise exposes where a table under-describes its curve.",
+      "steps": [
+        "Choose a curve and record eight probe heights without revealing the formula.",
+        "Hand the table to your partner and have them sketch it.",
+        "Reveal the formula and compare all three sketches.",
+        "Identify any interval where the table was too sparse."
+      ],
+      "questions": [
+        "Where was your table too sparse?",
+        "What extra probe would have fixed it?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-growth-rank-b",
+    "engine": "functions",
+    "title": "Rank the escapes",
+    "summary": "Who is tallest at the far edge of the window?",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 3, "b": 0, "h": 0, "k": 0, "probeX": 8 },
+    "lesson": {
+      "objective": "Rank the three families by height at the window's edge for coefficients you choose.",
+      "theory": "With a = 3 the cubic reaches 1536 at x = 8 while the parabola reaches 192 and the sine stays under 3. Higher powers dominate further out, so the ranking survives changes of coefficient that keep the powers distinct. The ranking is the finding; the numbers are evidence.",
+      "steps": [
+        "Choose a leading coefficient for each family.",
+        "Probe x = 8 on the cubic, the parabola, and the sine.",
+        "Rank the three heights.",
+        "Change the coefficients and check whether the ranking held."
+      ],
+      "questions": [
+        "Which family won, and at what height?",
+        "Does the ranking depend on the coefficients you chose?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-preimage-count-b",
+    "engine": "functions",
+    "title": "How many inputs, one height",
+    "summary": "Count the preimages of a chosen y for a parabola you design.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 3 },
+    "lesson": {
+      "objective": "Design a parabola and a height, then count every input that reaches it.",
+      "theory": "A horizontal line through a parabola crosses twice, touches once, or misses, depending on where it sits relative to the vertex. Choosing the height relative to the vertex decides which case you get, and the count is verifiable by probing. Several height choices give different counts from one curve.",
+      "steps": [
+        "Choose a parabola and note its vertex height.",
+        "Pick a height above the vertex and count the inputs that reach it.",
+        "Try a height equal to the vertex height and count again.",
+        "Try a height below it.",
+        "Record the three counts."
+      ],
+      "questions": [
+        "How many inputs gave each of your three heights?",
+        "Which rule links the vertex height to the count?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-even-hunt-b",
+    "engine": "functions",
+    "title": "Hunting even symmetry",
+    "summary": "Which parameter sets mirror perfectly about the y-axis?",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 2, "probeX": 2 },
+    "lesson": {
+      "objective": "Find every family member whose graph is symmetric about the y-axis.",
+      "theory": "Even symmetry requires f(-x) = f(x). For the parabola family that means h = 0 and b = 0, leaving y = ax^2 + k; for the cubic family only the constant case qualifies, since ax^3 + bx is odd; and for the sine family only b = 0 gives a constant. The probe pairs confirm each verdict.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = 2 and probe x = 2 and x = -2.",
+        "Try h = 1 and b = 1 in the same family and re-probe.",
+        "Switch to kind 1 with a = 1, b = 1 and probe x = 2 and x = -2.",
+        "Switch to kind 2 and test whether any sine setting is even."
+      ],
+      "questions": [
+        "Which settings gave even symmetry?",
+        "Why is y = x^3 + x not even, even though its two terms both pass through the origin?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-rootcount-sweep-b",
+    "engine": "functions",
+    "title": "Where the roots vanish",
+    "summary": "Sweep k for y = x^3 - 2x + k and bracket the transitions.",
+    "subject": "math",
+    "gradeBands": ["university"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -2, "h": 0, "k": 1, "probeX": 0.5 },
+    "lesson": {
+      "objective": "Bracket the values of k at which y = x^3 - 2x + k changes its number of real roots.",
+      "theory": "The turning points sit near x = ±0.82 with heights k - 1.09 and k + 1.09, so three roots exist while |k| is below about 1.09 and only one above. The slider's 0.1 step brackets the transition between k = 1.0 and k = 1.1, where a double root briefly appears.",
+      "steps": [
+        "Set kind 1, a = 1, b = -2, h = 0, k = 0 and count the roots.",
+        "Set k = 1 and count again.",
+        "Set k = 1.1 and count again.",
+        "Repeat on the negative side and bracket both transitions."
+      ],
+      "questions": [
+        "Between which two values of k does the root count change?",
+        "What happens to the curve at the transition value?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-probe-strategy-b",
+    "engine": "functions",
+    "title": "Fewest probes to the vertex",
+    "summary": "Pin a parabola's vertex down within 0.1 efficiently.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 1.3, "k": -2, "probeX": 1.3 },
+    "lesson": {
+      "objective": "Locate the vertex of a hidden parabola to within 0.1 using as few probes as you can.",
+      "theory": "The vertex sits where the slope vanishes, so probing the slope gives a sign test: probe two points, and if the slopes differ in sign, bisect between them. Each round halves the interval, so four or five probes suffice for 0.1 accuracy on a bracket of width 8. Several strategies reach the same precision at different cost.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 1.3, k = -2.",
+        "Probe the slope at x = -4 and x = 4 to bracket the vertex.",
+        "Bisect on the sign of the slope, recording each probe.",
+        "Stop when the bracket is narrower than 0.2 and state the vertex."
+      ],
+      "questions": [
+        "How many probes did you need?",
+        "Why does the slope's sign give a reliable bisection test?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-fit-three-points-b",
+    "engine": "functions",
+    "title": "Three points, three families",
+    "summary": "Test which families can pass through a chosen triple.",
+    "subject": "math",
+    "gradeBands": ["university"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 1, "k": -4, "probeX": 1 },
+    "lesson": {
+      "objective": "Choose three points and determine which families can pass through all of them.",
+      "theory": "Three distinct x values pin a unique quadratic, so the parabola family always fits. A line fits only when the three points are collinear. A sine can fit some triples but not all, since its shape carries only a few degrees of freedom. The probe turns each family's attempt into a check.",
+      "steps": [
+        "Choose three points with distinct x values and record them.",
+        "Solve for the parabola through them and check it with the probe.",
+        "Test whether the points are collinear.",
+        "Try to fit the sine family and report whether it can."
+      ],
+      "questions": [
+        "Which families could pass through your three points?",
+        "What made the sine family succeed or fail?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-intersect-trichotomy-b",
+    "engine": "functions",
+    "title": "Build all three verdicts",
+    "summary": "Zero, one, and two intersections from a parabola and a line.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A12" }
+    ],
+    "params": { "kind": 0, "a": 1, "b": 0, "h": 0, "k": 0, "probeX": 1 },
+    "lesson": {
+      "objective": "Produce a line-and-parabola pair for each of zero, one, and two intersections.",
+      "theory": "A line above the parabola's vertex misses it, a line at the vertex height touches it once, and a line below cuts it twice. For y = x^2 that means the levels -1, 0, and 1. Building all three cases from one curve is the smallest complete demonstration of the trichotomy.",
+      "steps": [
+        "Set kind 0, a = 1, b = 0, h = 0, k = 0 and note the vertex at (0, 0).",
+        "Build a line above the vertex, for example y = 1, and confirm zero meetings.",
+        "Build a line at the vertex height, y = 0, and confirm one.",
+        "Build a line below the vertex, y = -1, and confirm two.",
+        "Record the meeting points for the two-crossing case."
+      ],
+      "questions": [
+        "Which line height gave one intersection, and why?",
+        "Where were the two crossings for the lowest line?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-bounded-classify-b",
+    "engine": "functions",
+    "title": "Bounded or unbounded",
+    "summary": "Classify the whole parameter space by end behavior.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "in-cbse", "topic": "functions-and-graphing", "code": "MTH-XI-Ch2" }
+    ],
+    "params": { "kind": 2, "a": 1, "b": 1, "h": 0, "k": 0, "probeX": 8 },
+    "lesson": {
+      "objective": "Sort the three families' parameter settings into bounded and unbounded.",
+      "theory": "A sine with a nonzero amplitude is bounded, no matter its b, h, or k; a sine with b = 0 is a constant, also bounded. Any parabola or cubic with a nonzero a is unbounded, while a = 0 leaves a line or a constant. The classification follows from which terms can grow.",
+      "steps": [
+        "Probe a sine at x = 8 and confirm it stays in its band.",
+        "Set b = 0 and confirm the constant case.",
+        "Probe a parabola and a cubic at x = 8 and confirm they escape.",
+        "Set a = 0 in the parabola family and classify the result."
+      ],
+      "questions": [
+        "Which family is always bounded, and under what condition?",
+        "What does a = 0 leave in the polynomial families?"
+      ]
+    }
+  },
+  {
+    "id": "functions-open-plot-audit-b",
+    "engine": "functions",
+    "title": "Audit your own sketch",
+    "summary": "Plot from nine probes, then hunt the largest error.",
+    "subject": "math",
+    "gradeBands": ["9-10", "11-12"],
+    "topics": ["functions-and-graphing"],
+    "curriculum": [
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A9" },
+      { "standard": "uk-gcse", "topic": "functions-and-graphing", "code": "A14" }
+    ],
+    "params": { "kind": 1, "a": 1, "b": -3, "h": 0, "k": 1, "probeX": 0 },
+    "lesson": {
+      "objective": "Hand-plot y = x^3 - 3x + 1 from nine probes, then find where your sketch errs most.",
+      "theory": "The lifted cubic has one root near -1.53, one near 0.35, and one near 1.18. A sketch built from nine evenly spaced probes usually flattens the steep flanks near the turning points at ±1. Probing the curve afterward exposes the worst error, usually just outside a turning point where curvature is highest.",
+      "steps": [
+        "Set kind 1, a = 1, b = -3, h = 0, k = 1.",
+        "Probe x = -2 to 2 in 0.5 steps and sketch the curve from those points.",
+        "Probe six further x values the sketch did not use.",
+        "Find the largest discrepancy between your sketch and the probe readings."
+      ],
+      "questions": [
+        "Where was the sketch's largest error, and what caused it?",
+        "Which extra probes would have improved it most?"
+      ]
+    }
+  }
+]

@@ -1,0 +1,4735 @@
+[
+  {
+    "id": "orbits-three-seeded-rings",
+    "engine": "orbits",
+    "title": "Three rings already in circular orbit",
+    "summary": "The scene starts with three bodies on circular orbits at 10, 21 and 29 units.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-orbits",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "us-ngss",
+        "topic": "gravity-orbits",
+        "code": "HS-PS2-4"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "trailLength": 300,
+      "launchSpeed": 0.29,
+      "launchAngle": 0
+    },
+    "lesson": {
+      "objective": "Each seeded body holds a constant distance from the center because it was given the circular speed for its own radius.",
+      "theory": "A circular orbit needs the pull GMm/r² to supply the centripetal force, which requires v = √(GM/r). Here GM is the product of the central mass and the gravity setting, and each seeded body is placed at the circular speed for its radius, so the body at radius 10 moves at about 0.32 units/s while the one at radius 29 moves at about 0.18 units/s. The bodies do not pull on each other, so nothing disturbs the rings.",
+      "steps": [
+        "Run for 30 s with nothing changed and watch the three trails bend at constant distance.",
+        "Before launching, read the readout: probeDistance stays near 10 and probeSpeed near 0.32 for the innermost body.",
+        "Press Launch with the preset 0.29 units/s at 0° and confirm the probe also holds radius 12.",
+        "Double the central mass to 2 and reset: every body now needs a faster speed for the same radius."
+      ],
+      "questions": [
+        "Why is the outer body slower even though it feels the same gravity setting?",
+        "What launch speed would the body at radius 29 need to keep a circular path?",
+        "What does the probeDistance readout show about whether an orbit is circular?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-circular-launch-029",
+    "engine": "orbits",
+    "title": "Circular orbit from the launch pad",
+    "summary": "A tangential launch at 0.29 units/s keeps the probe on a circle of radius 12.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "gravity-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      },
+      {
+        "standard": "vn-gdpt",
+        "topic": "gravity-and-orbits",
+        "code": "Vật lí 10 · Bài 32"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 0,
+      "trailLength": 300
+    },
+    "lesson": {
+      "objective": "A probe launched tangentially at 0.29 units/s from radius 12 keeps a circular path of radius 12.",
+      "theory": "The launch pad sits 12 units from the center and fires along the tangent, so gravity is the only radial force. With GM = 1 (central mass 1 × gravity 1) the circular speed at that radius is √(1/12) ≈ 0.29 units/s, which is the preset. A circular orbit is the borderline between falling in and climbing away, so the orbital energy is negative, about −0.04, and the eccentricity readout stays near 0.01.",
+      "steps": [
+        "Press Launch once with 0.29 units/s at 0°.",
+        "Watch the trail bend at constant curvature and read probeDistance: it stays near 12.",
+        "Read probeEccentricity after 100 s: it sits between 0.01 and 0.02.",
+        "Read probeEnergy: it stays near −0.04 for the whole lap."
+      ],
+      "questions": [
+        "What launch speed would bend the trail into an ellipse instead of a circle?",
+        "How long is one revolution in simulated seconds, given T = 2π√(r³/GM)?",
+        "Why does the energy readout not change while the probe circles?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-circular-heavier-center-041",
+    "engine": "orbits",
+    "title": "A heavier center needs a faster launch",
+    "summary": "Doubling the central mass to 2 raises the circular speed at radius 12 to about 0.41 units/s.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 2,
+      "gravity": 1,
+      "launchSpeed": 0.41,
+      "launchAngle": 0,
+      "trailLength": 300
+    },
+    "lesson": {
+      "objective": "Doubling the central mass multiplies the circular speed at radius 12 by √2, from 0.29 to about 0.41 units/s.",
+      "theory": "Circular speed scales as √(GM), so a field twice as strong needs a launch speed 1.41 times as large. The 0.41 units/s preset gives an eccentricity near 0.015 and orbital energy about −0.08, twice as negative as the mass-1 circle. The period also shortens by √2, from about 260 s to about 185 s.",
+      "steps": [
+        "Press Launch with the preset 0.41 units/s at 0° and watch the trail hold radius 12.",
+        "Read probeEnergy: it sits near −0.08, twice the mass-1 value.",
+        "Reset, set centralMass to 1 and launch at 0.41: the probe now climbs into an ellipse.",
+        "Set the speed back to 0.29 with mass 2 and launch: the probe now swings inward."
+      ],
+      "questions": [
+        "Why does the same 0.41 units/s produce different orbits for central mass 1 and central mass 2?",
+        "How does the period of this orbit compare with the mass-1 circular orbit?",
+        "What central mass would make 0.29 units/s exactly circular at radius 12?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-circular-lighter-center-020",
+    "engine": "orbits",
+    "title": "A lighter center needs a slower launch",
+    "summary": "With central mass 0.5 the circular speed at radius 12 drops to about 0.20 units/s.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 0.5,
+      "gravity": 1,
+      "launchSpeed": 0.2,
+      "launchAngle": 0,
+      "trailLength": 300
+    },
+    "lesson": {
+      "objective": "Halving the central mass multiplies the circular speed at radius 12 by √0.5, down to about 0.20 units/s.",
+      "theory": "With GM = 0.5 the circular speed at the pad is √(0.5/12) ≈ 0.204 units/s, so the 0.20 units/s preset is close to perfect and the eccentricity stays near 0.03. Escape from radius 12 now needs only √(2·0.5/12) ≈ 0.29 units/s, so the same speed that circled a heavier center is near the escape threshold here. The period stretches to about 370 s.",
+      "steps": [
+        "Press Launch with 0.20 units/s at 0°.",
+        "Confirm probeDistance stays near 12 and probeEccentricity near 0.03.",
+        "Raise launchSpeed to 0.29 and launch a second probe: it now escapes.",
+        "Lower centralMass to 0.1 and launch again: even 0.20 units/s is far above the new circular speed."
+      ],
+      "questions": [
+        "Why does a weaker field turn 0.29 units/s from a circular speed into an escape speed?",
+        "How does the period here compare with the 261 s period of the mass-1 circle?",
+        "What speed would be circular if the central mass were 0.1?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-gravity-setting-doubles-speed",
+    "engine": "orbits",
+    "title": "Doubling the gravity setting",
+    "summary": "Gravity 2 with central mass 1 behaves exactly like mass 2 with gravity 1.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "gravity-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      },
+      {
+        "standard": "us-ngss",
+        "topic": "gravity-orbits",
+        "code": "HS-PS2-4"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 2,
+      "launchSpeed": 0.41,
+      "launchAngle": 0,
+      "trailLength": 300
+    },
+    "lesson": {
+      "objective": "Only the product of central mass and gravity enters the orbit, so (mass 1, gravity 2) and (mass 2, gravity 1) give identical paths.",
+      "theory": "The simulation multiplies the gravity setting by the central mass to get GM, and every orbit quantity — circular speed, escape speed, energy, period — depends on GM alone. Both settings give GM = 2, so both need 0.41 units/s for a circle at radius 12 and both show probeEnergy near −0.08. Mass 1 with gravity 2 and mass 2 with gravity 1 are indistinguishable in the readouts.",
+      "steps": [
+        "Launch at the preset 0.41 units/s with gravity 2 and note the eccentricity, about 0.015.",
+        "Record probeEnergy and the time for one revolution.",
+        "Set centralMass to 2 and gravity to 1, keeping launchSpeed 0.41, and launch again.",
+        "Compare the two trails and both sets of readouts."
+      ],
+      "questions": [
+        "Which readout would change if the simulation multiplied gravity by mass differently?",
+        "What other (mass, gravity) pairs give GM = 2?",
+        "Does the gravity setting affect anything that the central mass does not?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-circular-mass-three-050",
+    "engine": "orbits",
+    "title": "A round-number circular speed",
+    "summary": "Central mass 3 makes the circular speed at radius 12 exactly 0.5 units/s.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 3,
+      "gravity": 1,
+      "launchSpeed": 0.5,
+      "launchAngle": 0,
+      "trailLength": 300
+    },
+    "lesson": {
+      "objective": "A central mass of 3 puts the circular speed at radius 12 at √(3/12) = 0.5 units/s exactly.",
+      "theory": "GM = 3 gives v_circ = √(3/12) = 0.5 units/s and escape speed √(6/12) ≈ 0.71 units/s. The measured eccentricity of the preset launch is about 0.006, the cleanest circle in the family, and the period is 2π√(12³/3) ≈ 150 s. The orbital energy reads about −0.12.",
+      "steps": [
+        "Press Launch with 0.5 units/s at 0° and confirm probeDistance stays at 12.",
+        "Read probeEccentricity: it stays below 0.01 for several revolutions.",
+        "Time one revolution at time warp 2 and compare with the predicted 150 s.",
+        "Launch a second probe at 0.6 units/s and note how its apocentre grows."
+      ],
+      "questions": [
+        "What central mass would make 1.0 units/s the circular speed at radius 12?",
+        "Why is the period 150 s rather than 261 s as in the mass-1 case?",
+        "How far above 0.5 units/s can the launch go before the orbit stops closing?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-inclination-45-circular",
+    "engine": "orbits",
+    "title": "Elevation 45° tilts the plane",
+    "summary": "The same 0.29 units/s launch at 45° elevation gives the same circle in a tipped plane.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "projectile-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "projectile-motion",
+        "code": "3.4.1.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 2,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 45,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "Raising the launch elevation to 45° tilts the orbital plane without changing the orbit's shape.",
+      "theory": "The pad always fires perpendicular to the line to the center, and elevation only rotates the launch direction within that perpendicular set, so the launch speed stays 0.29 units/s and the orbit stays circular. Because the speed is unchanged, the eccentricity readout shows the same 0.015 as the 0° launch, while the trail now runs in a plane tipped 45° from the reference plane.",
+      "steps": [
+        "Press Launch at 45° elevation and watch the trail climb out of the reference plane.",
+        "Read probeEccentricity: it matches the 0° value of about 0.015.",
+        "Read probeDistance: it still stays at 12.",
+        "Reset and launch at 0°, then compare the two trails from the same viewpoint."
+      ],
+      "questions": [
+        "Why does elevation not change the eccentricity here?",
+        "Which launch direction would produce a truly polar orbit?",
+        "What would elevation 45° do to a launch at 0.40 units/s, which is not circular?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-inclination-90-plane-swap",
+    "engine": "orbits",
+    "title": "Elevation 90° stands the orbit upright",
+    "summary": "At 90° the probe circles in the vertical plane instead of the horizontal one.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 2,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 90,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "At 90° elevation the probe still holds radius 12, but its orbit plane stands perpendicular to the 0° orbit plane.",
+      "theory": "The velocity at launch is always perpendicular to the radius, so the 0.29 units/s launch stays circular whatever the elevation; only the plane rotates. At 90° the trail runs in the vertical plane through the launch pad, and the eccentricity stays near 0.015 exactly as at 0°. Orbit shape is set by speed alone; elevation is purely a matter of orientation.",
+      "steps": [
+        "Press Launch at 90° elevation and follow the trail upward through the vertical plane.",
+        "Confirm probeDistance stays at 12 and probeEccentricity near 0.015.",
+        "Reset and launch at 0°, then rotate the camera to see the two planes cross at the pad.",
+        "Set elevation to 30° and launch a third probe to place its plane between the two."
+      ],
+      "questions": [
+        "What distinguishes the two orbits if their readouts are identical?",
+        "Why is there no launch elevation that sends the probe straight at the center?",
+        "How would you build two orbits that intersect twice per revolution?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-ellipse-above-circular-034",
+    "engine": "orbits",
+    "title": "An ellipse from a fast launch",
+    "summary": "Launching at 0.34 units/s makes the pad the pericentre of an ellipse reaching about 27 units.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      },
+      {
+        "standard": "us-ngss",
+        "topic": "energy",
+        "code": "HS-PS3-2"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.34,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "A launch at 0.34 units/s, above the 0.29 circular speed but below the 0.41 escape speed, produces an ellipse with the pad at its pericentre.",
+      "theory": "Above the circular speed the probe outruns the circular pace at its radius, so the launch point is the closest point of the orbit. For a tangential launch the eccentricity is |rv²/GM − 1|, which gives |12·0.34² − 1| ≈ 0.39, matching the readout. The specific energy is ½v² − GM/r ≈ −0.025, still negative, so the probe returns to radius 12 every lap after climbing to an apocentre near 27 units.",
+      "steps": [
+        "Press Launch at 0.34 units/s and let the probe climb outward.",
+        "Watch probeDistance rise from 12 toward 27 and fall back each lap.",
+        "Read probeEccentricity: it holds near 0.39.",
+        "Set launchSpeed to 0.36, launch a second probe, and compare apocentres."
+      ],
+      "questions": [
+        "Why is the launch point the pericentre rather than the apocentre here?",
+        "How does the probe's speed at the apocentre compare with 0.34 units/s?",
+        "What launch speed would double the apocentre distance?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-ellipse-below-circular-020",
+    "engine": "orbits",
+    "title": "An ellipse from a slow launch",
+    "summary": "Launching at 0.20 units/s makes the pad the apocentre of an ellipse diving to about 4 units.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.2,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "A launch at 0.20 units/s, below the 0.29 circular speed, turns the pad into the apocentre of an ellipse whose pericentre sits near 4 units.",
+      "theory": "Slower than the circular pace, the probe cannot hold radius 12 and gravity pulls it inward, so the launch point is the farthest point of the orbit. The eccentricity formula |rv²/GM − 1| gives |12·0.04 − 1| ≈ 0.52 and the specific energy is about −0.063, so the probe sweeps down to roughly 4 units from the center and back out to 12 each lap.",
+      "steps": [
+        "Press Launch at 0.20 units/s and watch probeDistance fall from 12 toward 4.",
+        "Read probeEccentricity: it holds near 0.52.",
+        "Note the speed readout as the probe passes the pericentre: it is well above 0.2.",
+        "Raise launchSpeed to 0.25 and launch again: the dive becomes shallower."
+      ],
+      "questions": [
+        "Why is the probe fastest at the point farthest from the launch pad?",
+        "How does the energy of this orbit compare with the circular 0.29 units/s orbit?",
+        "What happens if the launch speed is lowered all the way to 0.05 units/s?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-escape-045",
+    "engine": "orbits",
+    "title": "Escaping at 0.45 units/s",
+    "summary": "Above the 0.41 escape speed the probe energy turns positive and the probe leaves.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "us-ngss",
+        "topic": "energy",
+        "code": "HS-PS3-2"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.45,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "At 0.45 units/s the probe's specific orbital energy is positive, about +0.018, so it leaves the field permanently.",
+      "theory": "Escape speed at radius 12 with GM = 1 is √(2GM/r) ≈ 0.41 units/s, where the specific energy ½v² − GM/r crosses zero. At 0.45 units/s the energy reads +0.018 and the eccentricity readout exceeds 1, the signature of a hyperbolic path. The probe slows as it climbs but never stops: its speed at any distance stays above the local escape speed.",
+      "steps": [
+        "Press Launch at 0.45 units/s and watch the trail straighten as the probe recedes.",
+        "Read probeEnergy right after launch: it shows about +0.018.",
+        "Watch probeSpeed fall as the probe climbs and never reverse.",
+        "Raise launchSpeed to 0.6 and launch again: the probe leaves faster but follows the same kind of path."
+      ],
+      "questions": [
+        "How does the probe's speed far from the center relate to its launch energy?",
+        "Why does the eccentricity readout exceed 1 on this orbit?",
+        "What launch speed would leave the probe with exactly zero energy?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-escape-threshold-041",
+    "engine": "orbits",
+    "title": "The escape threshold at 0.41 units/s",
+    "summary": "A launch of 0.41 units/s sits just above escape speed, with energy a hair above zero.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.41,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "A launch of 0.41 units/s is barely above the 0.408 units/s escape speed, so the probe energy reads just above zero and the path is nearly parabolic.",
+      "theory": "Setting ½v² = GM/r at radius 12 gives v_esc = √(2/12) ≈ 0.408 units/s. At 0.41 units/s the energy is about +0.001 and the eccentricity readout sits just above 1.0, the near-parabolic case. The probe takes a long time to leave because almost all of its launch speed is spent climbing out of the well.",
+      "steps": [
+        "Press Launch at 0.41 units/s and watch how slowly the probe recedes.",
+        "Read probeEnergy: it shows a small positive number, about +0.001.",
+        "Read probeEccentricity: it sits just above 1.0.",
+        "Launch again at 0.40 units/s and confirm the energy flips negative and the probe returns."
+      ],
+      "questions": [
+        "Why does a near-parabolic probe take much longer to leave than a fast one?",
+        "What would the energy read at exactly 0.408 units/s?",
+        "How does doubling the central mass change this threshold speed?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-just-below-escape-040",
+    "engine": "orbits",
+    "title": "Bound, but barely",
+    "summary": "At 0.40 units/s the probe is bound with energy −0.003 and drifts very far out before returning.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "energy",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.4,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "A launch of 0.40 units/s keeps the probe bound with a tiny negative energy of about −0.003, producing an eccentricity near 0.92.",
+      "theory": "The threshold is 0.408 units/s, so 0.40 still leaves the energy negative, but only just: ε = ½·0.4² − 1/12 ≈ −0.003. The semi-major axis is −GM/2ε ≈ 150 units, so the probe climbs for a very long simulated time before turning back, and the readout eccentricity near 0.92 marks a highly stretched ellipse with the pad at its pericentre.",
+      "steps": [
+        "Press Launch at 0.40 units/s and follow probeDistance as it grows past 30, 60, 100.",
+        "Read probeEnergy: about −0.003, negative but close to zero.",
+        "Read probeEccentricity: about 0.92.",
+        "Launch a second probe at 0.41 and watch one return and one never come back."
+      ],
+      "questions": [
+        "Why does a tiny change from 0.40 to 0.41 decide between returning and escaping?",
+        "How is the large apocentre distance related to the small negative energy?",
+        "How would you shorten the wait for the probe to come back?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-ellipse-widening-036",
+    "engine": "orbits",
+    "title": "Stretching the ellipse to 0.36",
+    "summary": "Each extra hundredth of launch speed above 0.29 widens the ellipse noticeably.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.36,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "Launching at 0.36 units/s gives an eccentricity near 0.56 and an apocentre near 42 units, well beyond the 0.34 ellipse.",
+      "theory": "For a tangential launch the eccentricity is |rv²/GM − 1|, so 12·0.36² − 1 ≈ 0.56, and the specific energy ½v² − GM/r ≈ −0.018 sets the semi-major axis at 27 units and the apocentre near 42. The probe spends most of its lap far from the center, moving slowly, because the orbit is nearly at rest at the apocentre.",
+      "steps": [
+        "Press Launch at 0.36 units/s and watch the probe coast outward.",
+        "Track probeDistance to its maximum, about 42, and note how long it lingers there.",
+        "Read probeEccentricity: about 0.56.",
+        "Launch a second probe at 0.34 and a third at 0.38 to see the ladder of apocentres."
+      ],
+      "questions": [
+        "Why does the probe move slowest near the apocentre?",
+        "How does the eccentricity formula |rv²/GM − 1| predict these readouts?",
+        "What speed marks the point where the ellipse no longer closes?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-ellipse-stretching-038",
+    "engine": "orbits",
+    "title": "A long ellipse at 0.38",
+    "summary": "At 0.38 units/s the eccentricity nears 0.74 and the probe recedes past 100 units.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      },
+      {
+        "standard": "us-ngss",
+        "topic": "energy",
+        "code": "HS-PS3-2"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.38,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "Launching at 0.38 units/s gives an eccentricity near 0.74 and a semi-major axis near 90 units, so the probe travels far beyond the scene before returning.",
+      "theory": "The specific energy is ½·0.38² − 1/12 ≈ −0.011, which sets a semi-major axis a = −GM/(2ε) ≈ 45 units and an apocentre a(1 + e) ≈ 78 units. The formula e = |rv²/GM − 1| gives 0.73, matching the readout, and the probe spends most of the lap drifting slowly outward.",
+      "steps": [
+        "Press Launch at 0.38 units/s and follow probeDistance upward for several minutes.",
+        "Read probeEccentricity: about 0.74.",
+        "Note the probeSpeed at the far end of the lap: it drops well below 0.1.",
+        "Launch a companion probe at 0.40 to compare the shape of two near-threshold ellipses."
+      ],
+      "questions": [
+        "Why does the speed at the apocentre fall below 0.1 units/s?",
+        "How close is this orbit to being unbound, and which readout shows it?",
+        "What fraction of the lap does the probe spend beyond radius 40?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-heavy-center-bound-075",
+    "engine": "orbits",
+    "title": "A wide ellipse around a mass-4 center",
+    "summary": "With GM = 4 the 0.75 units/s launch sits between the 0.58 circular and 0.82 escape speeds.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 4,
+      "gravity": 1,
+      "launchSpeed": 0.75,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "With GM = 4 a launch at 0.75 units/s stays bound, producing an eccentricity near 0.69 and an apocentre far beyond the pad.",
+      "theory": "The circular speed at radius 12 is √(4/12) ≈ 0.58 units/s and escape needs √(8/12) ≈ 0.82 units/s, so 0.75 is a fast but still bound launch. The specific energy is ½·0.75² − 4/12 ≈ −0.052 and the eccentricity formula |12·0.75²/4 − 1| ≈ 0.69 gives a long ellipse whose apocentre lies around 65 units.",
+      "steps": [
+        "Press Launch at 0.75 units/s and watch the probe swing far out and return.",
+        "Read probeEnergy: about −0.05, negative but much closer to zero than a circular orbit of the same field.",
+        "Read probeEccentricity: about 0.69.",
+        "Launch a companion at 0.82 and confirm it does not return."
+      ],
+      "questions": [
+        "Why does a heavier center allow a faster launch to remain bound?",
+        "How do the circular and escape speeds scale between GM = 1 and GM = 4?",
+        "Which launch speed would give this field a circular orbit?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-heavy-center-escape-085",
+    "engine": "orbits",
+    "title": "Escaping a mass-4 center at 0.85",
+    "summary": "The escape speed for GM = 4 is 0.82 units/s, so 0.85 leaves for good.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      },
+      {
+        "standard": "us-ngss",
+        "topic": "energy",
+        "code": "HS-PS3-2"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 4,
+      "gravity": 1,
+      "launchSpeed": 0.85,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "A launch of 0.85 units/s exceeds the 0.817 units/s escape speed of the GM = 4 field, so the probe energy reads +0.028 and the probe never returns.",
+      "theory": "Escape speed scales as √(2GM/r), so the mass-4 center needs √(8/12) ≈ 0.817 units/s at radius 12. The launch energy is ½·0.85² − 4/12 ≈ +0.028, positive, and the eccentricity readout rises above 1. The probe decelerates as it climbs but retains speed all the way out.",
+      "steps": [
+        "Press Launch at 0.85 units/s and watch probeDistance grow without a turning point.",
+        "Read probeEnergy just after launch: about +0.028.",
+        "Launch a companion at 0.80 and confirm it returns.",
+        "Repeat both launches with centralMass 2 to see the same speeds behave differently."
+      ],
+      "questions": [
+        "How much faster than escape speed is 0.85 in this field?",
+        "Why does the same 0.80 units/s launch stay bound here but escape in a weaker field?",
+        "What does a positive energy readout guarantee about the probe's future?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-heavy-center-plunge-030",
+    "engine": "orbits",
+    "title": "Too slow for a heavy center",
+    "summary": "Launching at 0.30 units/s into a GM = 4 field drops the probe to about 2 units from the center.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "vn-gdpt",
+        "topic": "gravity-and-orbits",
+        "code": "Vật lí 10 · Bài 32"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 4,
+      "gravity": 1,
+      "launchSpeed": 0.3,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "Launching at 0.30 units/s into a field whose circular speed is 0.58 units/s sends the probe diving to about 2 units from the center.",
+      "theory": "The launch is tangential but far below the circular pace, so the pad becomes the apocentre and gravity accelerates the probe inward. The eccentricity formula |rv²/GM − 1| gives |12·0.09/4 − 1| ≈ 0.73, and the probe's speed grows as it falls, peaking near the pericentre about 2 units out — well inside the central mass's visual radius, thanks to the simulation's softened force law.",
+      "steps": [
+        "Press Launch at 0.30 units/s and watch probeDistance fall from 12 toward 2.",
+        "Read probeSpeed near the pericentre: it spikes well above the launch speed.",
+        "Read probeEccentricity: about 0.73.",
+        "Raise launchSpeed to 0.5 and launch again: the dive is shallower."
+      ],
+      "questions": [
+        "Why does the probe speed up most where it is closest to the center?",
+        "What launch speed would keep this probe at radius 12?",
+        "How does the pericentre distance change as the launch speed approaches 0.58?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-mass-six-circle-071",
+    "engine": "orbits",
+    "title": "Circular at central mass 6",
+    "summary": "GM = 6 makes the circular speed at radius 12 almost exactly 0.71 units/s.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 6,
+      "gravity": 1,
+      "launchSpeed": 0.71,
+      "launchAngle": 0,
+      "trailLength": 300
+    },
+    "lesson": {
+      "objective": "With GM = 6 the circular speed at radius 12 is √(0.5) ≈ 0.707 units/s, so the 0.71 preset traces a circle.",
+      "theory": "The measured eccentricity stays near 0.01 and the energy near −0.25, the most deeply bound circle in this series because the same radius orbits a stronger field. Escape needs √(12/12) = 1.0 units/s exactly, a round number worth noting. The period shortens to 2π√(12³/6) ≈ 107 s.",
+      "steps": [
+        "Press Launch at 0.71 units/s and confirm probeDistance holds at 12.",
+        "Read probeEnergy: about −0.25.",
+        "Time one revolution at time warp 2 and compare with the predicted 107 s.",
+        "Launch a companion at 1.0 units/s to see the exact parabolic threshold."
+      ],
+      "questions": [
+        "Why is the energy of this circle more negative than the mass-1 circle at the same radius?",
+        "What does an escape speed of exactly 1.0 units/s tell you about GM = 6 at radius 12?",
+        "How would the period change if the mass were 12 instead?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-mass-ten-circle-091",
+    "engine": "orbits",
+    "title": "A fast circle around central mass 10",
+    "summary": "GM = 10 raises the circular speed at radius 12 to 0.91 units/s and shortens the period to 83 s.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 10,
+      "gravity": 1,
+      "launchSpeed": 0.91,
+      "launchAngle": 0,
+      "timeScale": 2,
+      "trailLength": 300
+    },
+    "lesson": {
+      "objective": "With GM = 10 the circular speed at radius 12 is √(10/12) ≈ 0.91 units/s and the period drops to about 83 s.",
+      "theory": "Speeds scale as √GM and periods as 1/√GM, so the mass-10 circle runs at 0.91 units/s and completes a lap in 2π√(12³/10) ≈ 83 s instead of 261 s. The preset launch shows an eccentricity near 0.003 and an energy of about −0.42. Escape from this field needs √(20/12) ≈ 1.29 units/s.",
+      "steps": [
+        "Press Launch at 0.91 units/s with time warp 2 and watch several laps in a minute.",
+        "Read probeEccentricity: near 0.003.",
+        "Read probeSpeed: it stays near 0.91 throughout.",
+        "Set timeScale to 0.5 and confirm the orbit shape is unchanged, only slower."
+      ],
+      "questions": [
+        "Why does a stronger field shorten the period at fixed radius?",
+        "How does 0.91 units/s compare with the escape speed of this field?",
+        "What launch speed would put this probe on a near-parabolic path?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-mass-eight-near-parabolic-115",
+    "engine": "orbits",
+    "title": "Almost parabolic around central mass 8",
+    "summary": "At GM = 8 the launch of 1.15 units/s is just under the 1.155 escape speed.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 8,
+      "gravity": 1,
+      "launchSpeed": 1.15,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "A launch of 1.15 units/s in the GM = 8 field sits just below the √(16/12) ≈ 1.155 units/s escape speed, giving an eccentricity near 0.99.",
+      "theory": "The specific energy is ½·1.15² − 8/12 ≈ −0.005, barely negative, so the ellipse is nearly parabolic with the pad at its pericentre. The eccentricity formula |12·1.15²/8 − 1| ≈ 0.99 matches the readout, and the probe climbs far past the scene boundary before gravity reels it back.",
+      "steps": [
+        "Press Launch at 1.15 units/s and follow probeDistance as it grows past 60.",
+        "Read probeEnergy: a small negative number, about −0.005.",
+        "Read probeEccentricity: about 0.99.",
+        "Raise launchSpeed to 1.2 and launch a companion that never returns."
+      ],
+      "questions": [
+        "Why is 1.15 the practical ceiling for bound launches in this field?",
+        "How does the apocentre of a near-parabolic ellipse depend on its energy?",
+        "What would the eccentricity readout show for an exactly parabolic probe?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-mass-ten-escape-130",
+    "engine": "orbits",
+    "title": "Escaping the heaviest center",
+    "summary": "GM = 10 needs 1.29 units/s to escape, so the 1.3 preset leaves with energy +0.013.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "us-ngss",
+        "topic": "energy",
+        "code": "HS-PS3-2"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 10,
+      "gravity": 1,
+      "launchSpeed": 1.3,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "A launch of 1.3 units/s exceeds the 1.29 units/s escape speed of the GM = 10 field, so the probe departs with energy about +0.013.",
+      "theory": "The escape speed at radius 12 is √(20/12) ≈ 1.291 units/s, the highest in the central-mass range of this simulation. The launch energy ½·1.3² − 10/12 ≈ +0.013 is barely positive, so the probe climbs slowly at first, and the eccentricity readout just above 1 marks a near-parabolic departure.",
+      "steps": [
+        "Press Launch at 1.3 units/s and watch how long the probe lingers near the pad before leaving.",
+        "Read probeEnergy: about +0.013.",
+        "Launch a companion at 1.0 units/s and confirm it stays bound.",
+        "Lower centralMass to 4 and repeat both launches to see the thresholds move."
+      ],
+      "questions": [
+        "Why does the strongest field need the fastest escape launch?",
+        "How do the circular and escape speeds of GM = 10 compare with GM = 1 at the same radius?",
+        "What would a launch at exactly 1.291 units/s produce?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-gravity-and-mass-product",
+    "engine": "orbits",
+    "title": "Mass 2 at gravity 1.5",
+    "summary": "Any (mass, gravity) pair with product 3 shares the same orbits, including the 0.5 units/s circle.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 2,
+      "gravity": 1.5,
+      "launchSpeed": 0.5,
+      "launchAngle": 0,
+      "trailLength": 300
+    },
+    "lesson": {
+      "objective": "A central mass of 2 with gravity 1.5 gives GM = 3, the same field as mass 3 with gravity 1, so 0.5 units/s is circular here too.",
+      "theory": "Every orbit quantity depends on GM alone: the circular speed is √(GM/r), the escape speed √(2GM/r), and the period 2π√(r³/GM). The preset gives an eccentricity near 0.006 and an energy near −0.12, identical to the mass-3 run. The infinite family of (mass, gravity) pairs with product 3 is one physical field.",
+      "steps": [
+        "Launch at 0.5 units/s with mass 2 and gravity 1.5 and record the eccentricity.",
+        "Set centralMass to 3 and gravity to 1, keeping the launch speed, and launch again.",
+        "Compare both sets of readouts: eccentricity, energy and distance.",
+        "Try mass 1.5 with gravity 2 and launch a third probe at the same speed."
+      ],
+      "questions": [
+        "Which two (mass, gravity) pairs from the sliders give GM = 1, matching the original 0.29 circle?",
+        "Is there any readout that distinguishes mass 2 gravity 1.5 from mass 3 gravity 1?",
+        "Why does the simulation fold G into the units instead of showing it as a slider?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-slow-motion-02",
+    "engine": "orbits",
+    "title": "Slow motion at warp 0.2",
+    "summary": "Time warp 0.2 stretches the clock fivefold without touching the orbit.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 0,
+      "timeScale": 0.2,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "Time warp 0.2 stretches the clock by a factor of five while the orbit itself keeps the same shape, speed and period.",
+      "theory": "The time warp multiplies simulated time per wall-clock second, so a full 261 s revolution now takes about 1300 s of real time but the trajectory is identical. The readouts — speed 0.29, distance 12, energy −0.041 — change not at all. Slow motion trades patience for precision when timing events.",
+      "steps": [
+        "Press Launch at 0.29 units/s and watch how slowly the trail grows.",
+        "Read probeDistance over a minute: it stays at 12.",
+        "Set timeScale to 1 and launch a fresh probe; compare the trails.",
+        "Return to 0.2 and time the probe's passage between two grid lines."
+      ],
+      "questions": [
+        "Which readouts change when the time warp changes, and which do not?",
+        "How long would a full revolution take in wall-clock time at warp 0.2?",
+        "When is slow motion the right tool for measuring an orbit?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-time-warp-5-same-orbit",
+    "engine": "orbits",
+    "title": "Fast forward at warp 5",
+    "summary": "Time warp 5 compresses a 261 s revolution into about 52 s of real time.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 0,
+      "timeScale": 5,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "Time warp 5 compresses the same 0.29 units/s circle into one fifth of the wall-clock time, without altering the orbit.",
+      "theory": "The warp multiplies the simulated time advanced per step, so the probe's simulated speed stays 0.29 units/s while five times as much simulated time passes per real second. The period of 2π√(12³/1) ≈ 261 s of simulated time becomes about 52 s of real time. Any distortion seen at high warp is a display artifact, not a change in the physics.",
+      "steps": [
+        "Press Launch at 0.29 units/s at warp 5 and count revolutions per minute.",
+        "Read probeSpeed: it still shows 0.29, because the readout is in simulated units.",
+        "Drop the warp to 1 and verify the trail traces the same circle.",
+        "Raise the warp to 5 again and confirm the eccentricity readout is unchanged."
+      ],
+      "questions": [
+        "Why does the speed readout not increase when the warp is raised?",
+        "How many simulated seconds pass in one real minute at warp 5?",
+        "What measurement becomes unreliable at very high warp, and why?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-kepler-rings-four-bodies",
+    "engine": "orbits",
+    "title": "Kepler's third law in four rings",
+    "summary": "Four seeded bodies at 10, 21, 29 and 39 units show the T² ∝ r³ law directly.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "gravity-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      },
+      {
+        "standard": "us-ngss",
+        "topic": "gravity-orbits",
+        "code": "HS-ESS1-4"
+      }
+    ],
+    "params": {
+      "bodyCount": 4,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 0,
+      "timeScale": 2,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "The four seeded rings obey T² ∝ r³: the body at radius 29 takes about five times as long as the one at radius 10.",
+      "theory": "A circular orbit has period T = 2π√(r³/GM), so the ratio of periods is the 3/2 power of the ratio of radii. The seeded radii are about 10, 21, 29 and 39 units with GM = 1, predicting periods near 200, 610, 1000 and 1540 s — the outermost takes about 7.7 times as long as the innermost. Because the bodies ignore each other, each ring keeps its own period indefinitely.",
+      "steps": [
+        "Run at time warp 2 and time one revolution of the innermost body.",
+        "While the body at radius 29 completes one lap, count how many laps the innermost makes: about five.",
+        "Check the ratio (29.4/10.0)^1.5 ≈ 5.0 against the count.",
+        "Repeat for the body at radius 39 and confirm the predicted factor of 7.7."
+      ],
+      "questions": [
+        "What period would a fifth ring at radius 58 show?",
+        "Why does doubling the central mass divide every period by the same factor?",
+        "How would mutual gravity between the bodies change this law?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-kepler-with-heavy-center",
+    "engine": "orbits",
+    "title": "Kepler's law around central mass 10",
+    "summary": "The same radius ratios give the same period ratios in a ten-times stronger field.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 4,
+      "centralMass": 10,
+      "gravity": 1,
+      "launchSpeed": 0.91,
+      "launchAngle": 0,
+      "timeScale": 5,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "With GM = 10 all four rings run √10 times faster, but the period ratios between rings stay 3.0, 5.0 and 7.7.",
+      "theory": "The period T = 2π√(r³/GM) scales as 1/√GM, so the 200 s inner period drops to about 63 s and the 1540 s outer period to about 490 s. Ratios between rings depend only on the radii, so the 3/2-power law survives the change of field. Speeds scale the other way: the innermost body now moves at about 1.03 units/s.",
+      "steps": [
+        "Run at time warp 5 and time one lap of the innermost body: about 63 s of simulated time.",
+        "Time the body at radius 29 and check the ratio near 5.0.",
+        "Reset with centralMass 1 and repeat one ratio to confirm it is unchanged.",
+        "Read the speeds of the innermost and outermost bodies and compare with √(GM/r)."
+      ],
+      "questions": [
+        "Which changes when GM grows: the period ratios, the absolute periods, or both?",
+        "How fast would a body at radius 10 move if the mass were 40?",
+        "Why is the 3/2-power law independent of the central mass?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-eight-rings-speed-ladder",
+    "engine": "orbits",
+    "title": "Eight rings, one speed law",
+    "summary": "Eight seeded bodies from radius 10 to 76 show speeds falling as 1/√r.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "gravity-orbits",
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "us-ngss",
+        "topic": "gravity-orbits",
+        "code": "HS-ESS1-4"
+      },
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "bodyCount": 8,
+      "centralMass": 10,
+      "gravity": 1,
+      "launchSpeed": 0.91,
+      "launchAngle": 0,
+      "timeScale": 5,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "Eight seeded bodies at radii from 10 to 76 units move at speeds from about 1.03 down to 0.37 units/s, following v = √(GM/r).",
+      "theory": "The seeded bodies are each launched at the circular speed for their radius, √(10/r) with GM = 10, so the speed ladder falls as 1/√r rather than linearly. The periods climb as r^{3/2}, from about 63 s at radius 10 to about 1300 s at radius 76, which is why time warp 5 is needed to see the outer rings move at all. Each body keeps its own ring because the simulation applies only the central pull.",
+      "steps": [
+        "Run at time warp 5 and watch the eight rings settle.",
+        "Note the innermost body completing several laps while the outermost barely advances.",
+        "Estimate the period of the ring at radius 48 and check it against 2π√(48³/10) ≈ 670 s.",
+        "Double the central mass to 20, reset, and watch every ring speed up by the same factor √2."
+      ],
+      "questions": [
+        "Why does the outermost ring need more than 20 times the innermost period?",
+        "How would the speed ladder change if the bodies attracted each other?",
+        "What is the point of the time warp for an observation like this?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-short-trail-fragments",
+    "engine": "orbits",
+    "title": "What a 60-point trail shows",
+    "summary": "A short trail records half a second of motion — a fragment that must not be mistaken for the orbit.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "functions-and-graphing",
+      "gravity-and-orbits",
+      "projectile-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-myp",
+        "topic": "projectile-motion",
+        "code": "Sciences related concept: movement"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 2,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 0,
+      "trailLength": 60
+    },
+    "lesson": {
+      "objective": "A 60-point trail covers about 0.5 s of the probe's motion, so circularity must be judged from the readouts, not from the trail.",
+      "theory": "The trail is a ring buffer of positions sampled once per 1/120 s of simulated time, so its length in seconds is the point count divided by 120: 60 points span 0.5 s. On the 0.29 units/s circle that is an arc of about 0.14 units, far too short to show closure. The constant probeDistance of 12 is the reliable evidence for a circle.",
+      "steps": [
+        "Press Launch and watch the short arc behind the probe.",
+        "Read probeDistance over a minute: it stays at 12, which is the real evidence for circularity.",
+        "Raise trailLength to 400 and watch the arc grow to about 1 unit.",
+        "Launch at 1.3 units/s and note how much longer the trail arc becomes at high speed."
+      ],
+      "questions": [
+        "How many simulated seconds does a 400-point trail cover?",
+        "Why can a short trail look like a straight line?",
+        "Which readout certifies that an orbit is circular?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-long-trail-and-warp",
+    "engine": "orbits",
+    "title": "Trail length versus time warp",
+    "summary": "The trail spans a fixed slice of simulated time; the warp only changes how fast it is drawn.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "functions-and-graphing",
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      },
+      {
+        "standard": "ib-myp",
+        "topic": "energy",
+        "code": "Sciences related concept: energy"
+      }
+    ],
+    "params": {
+      "bodyCount": 2,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.34,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 5
+    },
+    "lesson": {
+      "objective": "A 400-point trail always spans about 3.3 s of simulated time, and changing the time warp changes the playback rate, not the trail's span.",
+      "theory": "Trail points are pushed once per 1/120 s of simulated time, whatever the warp, so 400 points cover 3.3 s of the probe's motion — an arc of about 1.1 units at 0.34 units/s. Raising the warp from 1 to 5 draws that same arc five times faster but does not lengthen it. The probe's ellipse is therefore pieced together from short arcs plus the distance and eccentricity readouts.",
+      "steps": [
+        "Press Launch at warp 5 and watch how quickly the 400-point arc is drawn.",
+        "Drop the warp to 1 and confirm the arc's length on screen is the same.",
+        "Read probeDistance as it swings between 12 and 27 to reconstruct the ellipse.",
+        "Lower trailLength to 100 and compare the visible arc."
+      ],
+      "questions": [
+        "Why does the trail not lengthen when the warp increases?",
+        "How would you verify an ellipse if the trail can never show a full lap?",
+        "What does the arc's curvature tell you about the probe's acceleration?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-single-body-reference",
+    "engine": "orbits",
+    "title": "One body as a clean reference",
+    "summary": "With a single seeded body the readout describes exactly one orbit with no ambiguity.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "vn-gdpt",
+        "topic": "gravity-and-orbits",
+        "code": "Vật lí 10 · Bài 32"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "With bodyCount 1 and a 0.29 units/s launch, every readout describes a single well-defined orbit: the probe's own.",
+      "theory": "The readout reports the projectile when one exists and otherwise the first body, so extra bodies change which orbit the numbers describe. With one seeded body plus the launched probe, the readout locks onto the probe and shows speed 0.29, distance 12, energy −0.041 and eccentricity near 0.015. A single-body scene is the cleanest setup for any measurement run.",
+      "steps": [
+        "Press Launch and confirm the readout tracks the probe from the first second.",
+        "Record speed, distance, energy and eccentricity at 30 s intervals.",
+        "Raise bodyCount to 3 and launch again: the readout still reports the projectile, not the seeded bodies.",
+        "Reset without launching and note the readout switches to the seeded body at radius 10."
+      ],
+      "questions": [
+        "Which body does the readout follow once several bodies exist?",
+        "Why is a single-body scene preferable for timing a period?",
+        "What changed in the readout when you reset without launching?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-three-launches-accumulating",
+    "engine": "orbits",
+    "title": "Three launches, three orbits",
+    "summary": "Launches accumulate: each press adds a probe whose fate depends on the current launch speed.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "Successive launches at 0.29, 0.36 and 0.45 units/s place three probes on a circle, a wide ellipse and an escape path at the same time.",
+      "theory": "Every press of Launch fires a new probe from the pad with the current settings, and the field treats each independently. The 0.29 probe keeps radius 12 with energy −0.041; the 0.36 probe swings out to an apocentre near 42 with energy −0.018; the 0.45 probe leaves with energy +0.018. Three probes with one energy sign each demonstrate the bound/parabolic/free classification in a single scene.",
+      "steps": [
+        "Launch the first probe at the preset 0.29 units/s and let it settle on its circle.",
+        "Raise launchSpeed to 0.36 and launch a second probe.",
+        "Raise launchSpeed to 0.45 and launch a third.",
+        "Follow all three trails and classify each by its energy readout."
+      ],
+      "questions": [
+        "Which probes are bound, and how do their energy readouts show it?",
+        "Do the probes ever interact, and what does that tell you about the model?",
+        "What would a fourth launch at 0.41 units/s add to the picture?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-near-radial-plunge-005",
+    "engine": "orbits",
+    "title": "A near-radial plunge at 0.05 units/s",
+    "summary": "Almost all of the launch speed removed, the probe falls almost straight in and the eccentricity nears 1.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.05,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "A launch at 0.05 units/s has so little tangential speed that the probe falls nearly radially, with eccentricity near 0.97 and a pericentre deep inside the field.",
+      "theory": "Angular momentum per unit mass is rv = 12·0.05 = 0.6, small compared with the circular value of 3.5, so the orbit is a narrow, nearly degenerate ellipse. The specific energy is ½·0.05² − 1/12 ≈ −0.082, the most deeply bound orbit reachable from this pad, and the eccentricity formula |rv²/GM − 1| ≈ 0.97 confirms the near-radial shape. The softened force law keeps the probe finite at the bottom of its dive.",
+      "steps": [
+        "Press Launch at 0.05 units/s and watch probeDistance collapse from 12 toward the center.",
+        "Read probeSpeed at the deepest point: gravity has accelerated the probe far past 0.05.",
+        "Read probeEccentricity: about 0.97.",
+        "Watch the probe climb back to radius 12 and repeat the dive."
+      ],
+      "questions": [
+        "Why is the probe fastest at the deepest point of its dive?",
+        "How does the small angular momentum show up in the trail's shape?",
+        "What launch speed would make the eccentricity exactly 1?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-inclined-ellipse-45",
+    "engine": "orbits",
+    "title": "An inclined ellipse at 45°",
+    "summary": "Elevation 45° tips the 0.34 ellipse out of the reference plane without changing its size.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "projectile-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "projectile-motion",
+        "code": "3.4.1.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 2,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.34,
+      "launchAngle": 45,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "A 0.34 units/s launch at 45° elevation produces the same 0.39 eccentricity ellipse as the flat launch, merely rotated out of plane.",
+      "theory": "Elevation rotates the launch velocity within the set of directions perpendicular to the radius, so the speed magnitude — and therefore the energy and eccentricity — is unchanged. The elliptical orbit with apocentre near 27 units now runs in a plane tipped 45° from the reference plane, and the seeded body at radius 10 provides a flat reference against which the tilt is visible.",
+      "steps": [
+        "Press Launch at 45° elevation and watch the trail climb above the flat ring of the seeded body.",
+        "Read probeEccentricity: about 0.39, the same as a 0° launch at this speed.",
+        "Track probeDistance between 12 and 27 as in the flat case.",
+        "Reset and launch at 0° to compare the two planes directly."
+      ],
+      "questions": [
+        "Which quantities depend on the elevation, and which on the speed?",
+        "How would you find the tilt angle of an orbit from its trail alone?",
+        "Why does the tilt not affect the period?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-mass-five-circle-065",
+    "engine": "orbits",
+    "title": "Circular at central mass 5",
+    "summary": "GM = 5 puts the circular speed at radius 12 at 0.65 units/s.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 5,
+      "gravity": 1,
+      "launchSpeed": 0.65,
+      "launchAngle": 0,
+      "trailLength": 300
+    },
+    "lesson": {
+      "objective": "With GM = 5 the circular speed at radius 12 is √(5/12) ≈ 0.645 units/s, matched closely by the 0.65 preset.",
+      "theory": "The measured eccentricity stays near 0.02 and the energy near −0.20. Escape from this field needs √(10/12) ≈ 0.91 units/s. The period is 2π√(12³/5) ≈ 117 s, sitting between the mass-3 (150 s) and mass-6 (107 s) circles as the 1/√GM law requires.",
+      "steps": [
+        "Press Launch at 0.65 units/s and confirm probeDistance holds at 12.",
+        "Read probeEnergy: about −0.20.",
+        "Time a revolution at time warp 2 and compare with 117 s.",
+        "Launch a companion at 0.91 units/s, the exact escape speed of this field."
+      ],
+      "questions": [
+        "How do the period and energy of this circle compare with the mass-3 and mass-6 cases?",
+        "What launch speed would send this probe to an apocentre of 24 units?",
+        "Why does the escape speed grow only as √GM while the field strength grows linearly?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-mass-seven-circle-076",
+    "engine": "orbits",
+    "title": "Circular at central mass 7",
+    "summary": "GM = 7 makes 0.76 units/s the circular speed at radius 12.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 7,
+      "gravity": 1,
+      "launchSpeed": 0.76,
+      "launchAngle": 0,
+      "trailLength": 300
+    },
+    "lesson": {
+      "objective": "With GM = 7 the circular speed at radius 12 is √(7/12) ≈ 0.764 units/s, so the 0.76 preset holds a circle.",
+      "theory": "The measured eccentricity stays near 0.008 with energy about −0.29, and escape needs √(14/12) ≈ 1.08 units/s. The period shortens to 2π√(12³/7) ≈ 99 s. Filling in masses 5, 6, 7 and 10 shows the whole ladder: circular speed ∝ √M, period ∝ 1/√M at fixed radius.",
+      "steps": [
+        "Press Launch at 0.76 units/s and verify probeDistance stays at 12.",
+        "Read probeEccentricity: near 0.01.",
+        "Time a lap at time warp 2 and compare with 99 s.",
+        "Switch to centralMass 6 at the same launch speed and note the probe now climbs into an ellipse."
+      ],
+      "questions": [
+        "Why does the same 0.76 units/s become too fast when the mass drops to 6?",
+        "How does the energy of this circle compare with the mass-6 one?",
+        "What speed would be circular for GM = 7 at radius 24, twice as far out?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-half-gravity-quarter-speed",
+    "engine": "orbits",
+    "title": "Mass 4 at gravity 0.5",
+    "summary": "Halving the gravity setting of a mass-4 center reproduces the GM = 2 field.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 4,
+      "gravity": 0.5,
+      "launchSpeed": 0.41,
+      "launchAngle": 0,
+      "trailLength": 300
+    },
+    "lesson": {
+      "objective": "Central mass 4 with gravity 0.5 gives GM = 2, so the 0.41 units/s launch traces the same circle as mass 2 with gravity 1.",
+      "theory": "The field scales with the product GM, and 4 × 0.5 = 2 × 1 = 2, so circular speed, escape speed, energy and period all match. The preset shows an eccentricity near 0.015 and energy about −0.082, identical to the (2, 1) run. The equivalence is a direct consequence of writing the force as GMm/r² and measuring m only in the probe's inertia.",
+      "steps": [
+        "Launch at 0.41 units/s with mass 4 and gravity 0.5 and record the readouts.",
+        "Set centralMass to 2 and gravity to 1 and launch a second probe at the same speed.",
+        "Compare eccentricity, energy and distance between the two runs.",
+        "Try mass 1 at gravity 2 for a third member of the same family."
+      ],
+      "questions": [
+        "List all (mass, gravity) slider pairs that reproduce GM = 2.",
+        "Why is the probe's own mass absent from every orbit equation here?",
+        "Which readout would you watch to detect a difference between the pairs — and why is there none?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-double-gravity-half-mass",
+    "engine": "orbits",
+    "title": "Mass 0.5 at gravity 2",
+    "summary": "The weakest mass with the strongest gravity returns the GM = 1 field and the 0.29 circle.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 0.5,
+      "gravity": 2,
+      "launchSpeed": 0.29,
+      "launchAngle": 0,
+      "trailLength": 300
+    },
+    "lesson": {
+      "objective": "Central mass 0.5 with gravity 2 restores GM = 1, so the original 0.29 units/s circle returns exactly.",
+      "theory": "Because only GM matters, 0.5 × 2 = 1 × 1, and every readout matches the default run: eccentricity near 0.015, energy −0.041, period about 261 s. The escape speed is back to 0.41 units/s. This closes the loop on the mass-gravity equivalence started with GM = 2.",
+      "steps": [
+        "Launch at 0.29 units/s with mass 0.5 and gravity 2 and record the readouts.",
+        "Reset to mass 1 and gravity 1, launch again, and compare.",
+        "Launch a third probe at 0.41 in both settings to confirm the escape threshold also matches.",
+        "Set gravity to 0.5 with mass 0.5 and launch at 0.29: the probe now escapes."
+      ],
+      "questions": [
+        "What is the smallest GM reachable with the sliders, and what is its circular speed at radius 12?",
+        "Why does the (0.5, 0.5) setting turn 0.29 units/s into an escape launch?",
+        "How many distinct GM values can the two sliders produce between them?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-design-your-own-circle",
+    "engine": "orbits",
+    "title": "Design a circular orbit",
+    "summary": "Pick a radius, compute √(GM/r) and verify the circle with the eccentricity readout.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "gravity-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "us-ngss",
+        "topic": "gravity-orbits",
+        "code": "HS-PS2-4"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 2,
+      "gravity": 1,
+      "launchSpeed": 0.41,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "Any launch speed v = √(GM/r) chosen freely by the learner produces a circular orbit, so there are many correct answers, one per central mass.",
+      "theory": "Circular speed depends only on GM and the launch radius of 12: for GM = 2 it is √(2/12) ≈ 0.41 units/s, for GM = 4.5 it would be about 0.61, for GM = 8 about 0.82. Because the pad radius is fixed, the free design choice is the central mass — and each choice of mass dictates its own speed. The eccentricity readout near 0 certifies the design.",
+      "steps": [
+        "Choose a central mass between 0.5 and 10 and compute the circular speed √(GM/12).",
+        "Set launchSpeed to that value with elevation 0 and press Launch.",
+        "Verify the design: probeDistance constant and probeEccentricity below 0.05.",
+        "Repeat with a different mass and confirm the new speed from the formula."
+      ],
+      "questions": [
+        "Which central mass would make the slider maximum launch speed of 1.5 units/s exactly circular — and is it reachable?",
+        "How does the period of your design compare with the 185 s of the mass-2 circle?",
+        "Why is there no single correct answer to this design task?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-bisect-the-escape-speed",
+    "engine": "orbits",
+    "title": "Bisect your way to escape speed",
+    "summary": "Halve the interval 0.35–0.45 until the bound/free boundary is pinned near 0.41.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "energy",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.41,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "A bisection search over launch speeds locates the escape threshold near 0.41 units/s, agreeing with √(2GM/r) ≈ 0.408.",
+      "theory": "The sign of the specific energy ½v² − GM/r separates bound from free probes, and the boundary sits at v = √(2GM/r). Testing 0.38 (bound, energy −0.011) and 0.43 (free, energy +0.009) brackets the threshold, and each new midpoint halves the uncertainty. The energy readout is the decision variable at every step.",
+      "steps": [
+        "Launch at 0.38 and 0.43 and record both energy signs.",
+        "Launch at the midpoint 0.405 and note which side it falls on.",
+        "Keep halving the bracketing interval and watch the energy readout approach zero.",
+        "State your measured threshold and compare it with √(2/12) ≈ 0.408."
+      ],
+      "questions": [
+        "Why is the energy sign a better criterion than watching whether the probe returns?",
+        "How many launches are needed to pin the threshold to 0.01 units/s?",
+        "How would the bracket change if centralMass were 2?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-widest-bound-ellipse",
+    "engine": "orbits",
+    "title": "The widest ellipse that still returns",
+    "summary": "The best bound launch is just under escape speed: 0.40 units/s sends the probe hundreds of units out.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "energy",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      },
+      {
+        "standard": "us-ngss",
+        "topic": "energy",
+        "code": "HS-PS3-2"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.4,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "The launch speed that maximises the apocentre of a returning probe is the largest speed that keeps the energy negative — just under 0.408 units/s.",
+      "theory": "The apocentre grows as the energy approaches zero from below, because a = −GM/(2ε) diverges as ε → 0⁻. At 0.40 units/s the energy is −0.003 and the semi-major axis is about 150 units, giving an apocentre hundreds of units out. Any faster and the energy flips positive and the probe never returns, so the widest ellipse and the escape threshold meet at the same speed.",
+      "steps": [
+        "Launch at 0.40 units/s and watch probeDistance climb for many minutes of simulated time.",
+        "Launch companions at 0.30, 0.35 and 0.38 and rank their apocentres.",
+        "Read each probe's energy and confirm apocentre grows as energy approaches zero.",
+        "Launch at 0.42 and confirm the pattern ends: no return."
+      ],
+      "questions": [
+        "Why does the apocentre diverge as the energy approaches zero from below?",
+        "Which launch in your set spent the longest time away, and why?",
+        "Where exactly does 'widest ellipse' stop being a well-defined question?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-deepest-plunge",
+    "engine": "orbits",
+    "title": "The deepest dive that comes back",
+    "summary": "Slow launches trade distance for speed: 0.10 units/s dives close to the center and returns.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.1,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "Reducing the launch speed shrinks the pericentre: at 0.10 units/s the probe dives to a few units from the center and returns to the pad.",
+      "theory": "Angular momentum per unit mass is rv = 1.2 at 0.10 units/s, a third of the circular value of 3.46, so the ellipse is narrow and deep. The specific energy is ½·0.1² − 1/12 ≈ −0.078, and the eccentricity formula |rv²/GM − 1| ≈ 0.88 marks a path whose pericentre sits close to the center, where the softened force law takes over. Energy conservation makes the probe fastest exactly where it is deepest.",
+      "steps": [
+        "Press Launch at 0.10 units/s and watch the probe dive inward.",
+        "Read probeSpeed at the deepest point and compare with the 0.10 launch speed.",
+        "Read probeEccentricity: about 0.88.",
+        "Repeat at 0.15 and 0.20 and record how the pericentre retreats as speed rises."
+      ],
+      "questions": [
+        "Why does the pericentre shrink as the launch speed drops?",
+        "What sets the lower limit on how deep the probe can dive?",
+        "How does the probe's maximum speed here compare with the escape speed at radius 12?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-same-speed-different-center",
+    "engine": "orbits",
+    "title": "One speed, two fields",
+    "summary": "The same 0.30 units/s launch is a circle at mass 1 and a plunge at mass 4.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy",
+      "gravity-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "vn-gdpt",
+        "topic": "gravity-and-orbits",
+        "code": "Vật lí 10 · Bài 32"
+      },
+      {
+        "standard": "us-ngss",
+        "topic": "gravity-orbits",
+        "code": "HS-PS2-4"
+      }
+    ],
+    "params": {
+      "bodyCount": 2,
+      "centralMass": 4,
+      "gravity": 1,
+      "launchSpeed": 0.3,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "A launch speed has no meaning without the field: 0.30 units/s is circular for GM = 1 but falls to a pericentre near 2 units for GM = 4.",
+      "theory": "What matters is the ratio rv²/GM: it equals 1 for a tangential circular launch, and it equals 12·0.09/4 = 0.27 in the heavy field, far below 1, so the pad becomes the apocentre and the probe dives. The eccentricity readout near 0.73 quantifies the fall. The seeded body at radius 10, launched at the correct 0.63 units/s for GM = 4, shows what the same pad radius requires in the stronger field.",
+      "steps": [
+        "Launch at 0.30 units/s with centralMass 4 and watch the probe dive toward the center.",
+        "Read probeEccentricity: about 0.73.",
+        "Reset to centralMass 1, launch at the same 0.30 and confirm a near-circle.",
+        "Compare the two trails and explain the difference with rv²/GM."
+      ],
+      "questions": [
+        "Why can the same speed be exactly right in one field and badly wrong in another?",
+        "What speed would the heavy field need at radius 12 for a circle?",
+        "How does the seeded body's speed in this scene confirm the √GM law?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-orbit-inside-the-ring",
+    "engine": "orbits",
+    "title": "Thread the orbit inside the innermost ring",
+    "summary": "A 0.20 units/s launch dives from the pad to 4 units and back, passing inside the ring at 10.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.2,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "A 0.20 units/s launch from the pad produces an ellipse whose pericentre near 4 units lies inside the innermost seeded ring at radius 10.",
+      "theory": "The launch point at radius 12 becomes the apocentre, and with eccentricity 0.52 the pericentre sits at about 4 units. The probe therefore crosses the ring of the body at radius 10 twice per lap, once falling and once rising. The crossing points are where the probe's speed differs most from the ring body's 0.32 units/s.",
+      "steps": [
+        "Launch at 0.20 units/s and watch the probe pass inside the ring at 10.",
+        "Read probeDistance at the deepest point: about 4.",
+        "Count the probe's laps against the ring body's slower motion.",
+        "Raise launchSpeed to 0.25 and confirm the dive no longer reaches as deep."
+      ],
+      "questions": [
+        "Why does the probe cross the inner ring exactly twice per lap?",
+        "How deep could a launch from the pad dive while still returning?",
+        "What would the trail show if the probe and the ring body occupied the same point at the same time?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-catch-the-outer-ring",
+    "engine": "orbits",
+    "title": "Reach between two rings",
+    "summary": "A 0.34 units/s launch builds an ellipse linking the ring at 10 to just inside the ring at 29.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.34,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "A 0.34 units/s launch produces an ellipse spanning radius 12 to about 27, threading between the seeded rings at 10, 21 and 29.",
+      "theory": "The semi-major axis of the launch ellipse is a = 19.6 units and the apocentre a(1 + e) ≈ 27, just inside the outermost seeded ring at 29.4. The probe therefore rises past the 21-unit ring twice per lap. Apocentre selection is a design problem: each launch speed maps to one apocentre through the energy.",
+      "steps": [
+        "Launch at 0.34 units/s and watch the probe rise past the ring at 21.",
+        "Read probeDistance at the top of the lap: about 27, short of the ring at 29.",
+        "Raise launchSpeed slightly toward 0.36 to push the apocentre past 40.",
+        "Decide which speed places the apocentre just outside the 29 ring, launch, and verify."
+      ],
+      "questions": [
+        "Which launch speed puts the apocentre closest to the 29-unit ring?",
+        "Why does the probe cross the inner rings rather than joining them?",
+        "What energy would a probe need to exactly match the ring at 21?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-tilt-without-shape-change",
+    "engine": "orbits",
+    "title": "Tilt the plane at 60°",
+    "summary": "Elevation 60° rotates the orbit plane while the eccentricity readout stays at 0.015.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "projectile-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "projectile-motion",
+        "code": "3.4.1.4"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 60,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "Changing the elevation from 0° to 60° leaves the eccentricity, energy and period untouched — only the plane rotates.",
+      "theory": "The launch velocity is always perpendicular to the radius, and elevation rotates it within that perpendicular set, so the launch speed of 0.29 units/s and hence every orbit element stays fixed. The trail now lies in a plane tipped 60° from the reference plane. Comparing 0°, 45° and 60° runs at the same speed isolates orientation from shape.",
+      "steps": [
+        "Launch at 60° elevation and confirm probeEccentricity near 0.015.",
+        "Confirm probeDistance stays at 12 throughout the lap.",
+        "Reset and launch at 0°, then at 45°, keeping the speed fixed.",
+        "Compare the three trails from a viewpoint looking down the launch direction."
+      ],
+      "questions": [
+        "What single property of the launch explains why all three orbits share one eccentricity?",
+        "Which launch elevation would align the orbit with the grid plane?",
+        "How would you build a constellation of orbits sharing one shape but many planes?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-speed-ladder-027-031",
+    "engine": "orbits",
+    "title": "Small errors, visible consequences",
+    "summary": "Launches at 0.27 and 0.31 units/s miss the circle by little — and the readouts show it immediately.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.31,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "A launch 0.02 units/s off the circular speed already produces a visible ellipse: 0.31 gives eccentricity 0.16 and 0.27 gives 0.12.",
+      "theory": "For a tangential launch the eccentricity is |rv²/GM − 1|, which is small but nonzero the moment the speed misses √(GM/r) = 0.289. At 0.31 the probe climbs to an apocentre near 15; at 0.27 it dips to a pericentre near 9.5. The sensitivity is quadratic in the speed error, which is why the circular task is unforgiving.",
+      "steps": [
+        "Launch at 0.31 units/s and watch the probe climb away from radius 12.",
+        "Read probeEccentricity: about 0.16, with the pad as pericentre.",
+        "Set launchSpeed to 0.27, launch again, and watch the probe dip inside radius 12.",
+        "Launch a third probe at exactly 0.29 and compare all three trails."
+      ],
+      "questions": [
+        "Why does an over-speed launch put the pad at the pericentre and an under-speed launch at the apocentre?",
+        "How large a speed error can you tolerate before the orbit visibly fails?",
+        "How does the eccentricity grow if the speed error doubles?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-heavy-fast-ellipse",
+    "engine": "orbits",
+    "title": "A fast ellipse around central mass 6",
+    "summary": "At GM = 6 the 0.85 units/s launch sits well above the 0.71 circular speed and below the 1.0 escape speed.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 6,
+      "gravity": 1,
+      "launchSpeed": 0.85,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "A 0.85 units/s launch in the GM = 6 field gives an eccentricity near 0.45 and an apocentre near 31 units.",
+      "theory": "The circular speed is √(6/12) ≈ 0.71 and escape is 1.0, so 0.85 is a firmly bound but decidedly elliptical launch. The energy is ½·0.85² − 6/12 ≈ −0.14, the eccentricity formula |12·0.85²/6 − 1| ≈ 0.45 matches the readout, and the apocentre reaches about 31 units before the probe falls back to the pad.",
+      "steps": [
+        "Press Launch at 0.85 units/s and follow the probe out to its apocentre.",
+        "Read probeEccentricity: about 0.45.",
+        "Read probeSpeed at the apocentre: well below the launch speed.",
+        "Launch a companion at 1.0 units/s and confirm it escapes exactly at the threshold."
+      ],
+      "questions": [
+        "How does the apocentre of this ellipse compare with the mass-1 ellipse of similar eccentricity?",
+        "Why is the launch speed of 1.0 units/s special in this field?",
+        "What fraction of the lap does the probe spend beyond radius 20?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-weak-field-ellipse-024",
+    "engine": "orbits",
+    "title": "An ellipse in a weak field",
+    "summary": "With GM = 0.5 the 0.24 units/s launch overshoots the 0.20 circular speed and heads for an apocentre near 27 units.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy",
+      "gravity-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "vn-gdpt",
+        "topic": "gravity-and-orbits",
+        "code": "Vật lí 10 · Bài 32"
+      },
+      {
+        "standard": "us-ngss",
+        "topic": "gravity-orbits",
+        "code": "HS-PS2-4"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 0.5,
+      "gravity": 1,
+      "launchSpeed": 0.24,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "In the GM = 0.5 field a launch of 0.24 units/s overshoots the 0.20 circular speed, giving an eccentricity near 0.38 and an apocentre near 27 units.",
+      "theory": "The energy is ½·0.24² − 0.5/12 ≈ −0.013, barely more bound than a wide ellipse, and the eccentricity formula |12·0.24²/0.5 − 1| ≈ 0.38 matches the readout. Escape from this field needs only 0.29 units/s, so the same probe speed reads as modest in a strong field and close to runaway in a weak one.",
+      "steps": [
+        "Press Launch at 0.24 units/s and watch the probe climb past 16 units on its way toward the apocentre.",
+        "Read probeEccentricity: about 0.38.",
+        "Launch a companion at 0.29 and confirm it escapes this weak field.",
+        "Reset to centralMass 2 and launch at 0.24: the probe now dives inward instead."
+      ],
+      "questions": [
+        "Why does the same 0.24 units/s climb in one field and dive in another?",
+        "How does the escape speed of 0.29 units/s bound the useful launch range here?",
+        "What central mass would make 0.24 units/s exactly circular?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-rings-with-slow-warp",
+    "engine": "orbits",
+    "title": "Six slow rings at warp 5",
+    "summary": "A weak field makes even the inner ring take 200 s; time warp 5 makes the ladder watchable.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "gravity-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "us-ngss",
+        "topic": "gravity-orbits",
+        "code": "HS-ESS1-4"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 6,
+      "centralMass": 0.5,
+      "gravity": 1,
+      "launchSpeed": 0.2,
+      "launchAngle": 0,
+      "timeScale": 5,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "Six seeded bodies in the GM = 0.5 field move at 0.23 down to 0.09 units/s, with periods from 283 s to 3730 s — the outer rings are effectively frozen without a time warp.",
+      "theory": "With GM = 0.5 the seeded bodies at radii 10 through 56 units carry speeds √(0.5/r), from 0.229 down to 0.094 units/s, and periods T = 2π√(r³/GM) from 200 s to about 5850 s. The launched probe at 0.20 units/s holds its own circle at radius 12 because that is close to the local circular speed of 0.204. Time warp 5 compresses the inner period to 40 s of real time but leaves the outer rings needing minutes per lap.",
+      "steps": [
+        "Run at warp 5 and watch the innermost ring complete a lap in about 57 s of real time.",
+        "Observe the outermost ring barely advance over several minutes.",
+        "Launch the probe at 0.20 units/s and confirm it keeps radius 12.",
+        "Estimate the period of the ring at radius 39 and check it against 2π√(39.2³/0.5) ≈ 2180 s."
+      ],
+      "questions": [
+        "Why do the outer rings appear almost stationary even at warp 5?",
+        "How would the scene change with central mass 10 at the same warp?",
+        "What does the ratio of outer to inner period here tell you about the 3/2-power law?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-eight-rings-family-b",
+    "engine": "orbits",
+    "title": "Eight rings, one field",
+    "summary": "Eight bodies circle one center at radii from 10 to 76 without altering each other's motion.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "gravity-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      },
+      {
+        "standard": "us-ngss",
+        "topic": "gravity-orbits",
+        "code": "HS-ESS1-4"
+      }
+    ],
+    "params": {
+      "bodyCount": 8,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "Eight seeded bodies share the central field and none of them alters another's orbit, because the simulation applies only the central pull.",
+      "theory": "Each body is launched at the circular speed for its own radius, √(GM/r) with GM = 1, so speeds run from about 0.32 units/s at radius 10 down to about 0.12 at radius 76. With no body-to-body gravity the family is eight independent conics rather than an interacting system. A launched probe passes within 3 units of the innermost ring 13 times in half an hour of simulated time and deflects nothing.",
+      "steps": [
+        "Run for 60 s and watch the eight rings hold their radii.",
+        "Launch the probe at 0.29 units/s and let it pass through the ring system.",
+        "Watch a close pass between the probe and the innermost ring: neither path bends.",
+        "Double the central mass, reset, and confirm every ring speeds up by √2 together."
+      ],
+      "questions": [
+        "Which ring would move first if the bodies attracted each other?",
+        "Why do the ring speeds fall only as 1/√r rather than linearly?",
+        "What would a true N-body version of this scene add to the trails?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-fleet-five-probes-b",
+    "engine": "orbits",
+    "title": "A five-probe fleet",
+    "summary": "Five launches at 0.29, 0.34, 0.38, 0.40 and 0.45 fill one scene with every orbit class.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "energy",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "Five successive launches at 0.29, 0.34, 0.38, 0.40 and 0.45 units/s place probes on a circle, three ellipses of growing eccentricity and an escape path in a single scene.",
+      "theory": "The specific energy ½v² − GM/r climbs from −0.041 at 0.29 units/s through −0.025, −0.011 and −0.003 to +0.018 at 0.45. The eccentricities read 0.015, 0.39, 0.74 and 0.92 before the last probe crosses 1.0 and leaves. One scene then contains the whole bound-to-free sequence, readable straight off five energy values.",
+      "steps": [
+        "Launch the first probe at 0.29 units/s and let it settle.",
+        "Launch companions at 0.34, 0.38 and 0.40, raising the slider between launches.",
+        "Finish with 0.45 and watch it leave.",
+        "Record all five energy and eccentricity readouts and sort the fleet by energy."
+      ],
+      "questions": [
+        "Which two probes have energies closest together, and how do their paths differ?",
+        "Why does the 0.40 probe take so long to return?",
+        "What single number classifies all five trajectories?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-no-mutual-gravity-check-b",
+    "engine": "orbits",
+    "title": "Close passes that deflect nothing",
+    "summary": "The probe crosses the innermost ring 13 times in 30 minutes and its eccentricity never moves.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      }
+    ],
+    "params": {
+      "bodyCount": 6,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "A probe launched at 0.29 units/s holds eccentricity 0.015 through 30 minutes of simulated time despite 13 passes within 3 units of the innermost ring.",
+      "theory": "The closest measured approach to the ring body at radius 10.2 is 0.98 units, yet neither path bends, because the simulation computes only the central force GMm/r². In a mutual-gravity model a 0.98-unit pass between comparable masses would scatter both orbits measurably. The scene is therefore a test of the model's limits as much as of orbital mechanics.",
+      "steps": [
+        "Launch at 0.29 units/s with six rings in place.",
+        "Watch for the passes inside 3 units of the innermost ring.",
+        "Read probeEccentricity after 10 and 30 minutes of simulated time.",
+        "Predict what a mutual-gravity model would do at the 0.98-unit pass, then check the readout disagrees."
+      ],
+      "questions": [
+        "Why is the probe's eccentricity unaffected by the close passes?",
+        "How close would two bodies need to be before a real N-body model showed a deflection?",
+        "What does this tell you about when the central-field approximation is safe?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-crossing-schedule-b",
+    "engine": "orbits",
+    "title": "A crossing schedule for three rings",
+    "summary": "The 0.34 ellipse crosses the innermost ring once and the 21 and 29 rings twice each in 30 minutes.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.34,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "The 0.34 units/s ellipse, with its apocentre at 27.4, crosses the ring at 10 once and the rings at 21 and 29 twice each within 30 minutes of simulated time.",
+      "theory": "A probe whose apocentre lies beyond a ring crosses that ring twice per lap, once climbing and once descending, while a ring outside the apocentre is never crossed. The measured closest approaches are 2.08, 1.42 and 2.22 units to the rings at 10.2, 21.2 and 29.4. The two crossings per lap are separated by roughly half the probe's 545 s period.",
+      "steps": [
+        "Launch at 0.34 units/s and let the probe run at time warp 2.",
+        "Count the crossings of each ring over 30 minutes of simulated time.",
+        "Note the probe's direction at each crossing of the 21-unit ring: once outward, once inward.",
+        "Raise the launch speed to 0.36 and confirm the crossing counts change."
+      ],
+      "questions": [
+        "Why does the innermost ring get crossed only once in this window?",
+        "How does the crossing count change if the apocentre falls just short of a ring?",
+        "What decides whether a crossing is also a close approach?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-nearest-approach-design-b",
+    "engine": "orbits",
+    "title": "Design the closest approach",
+    "summary": "Which launch speed brings the probe nearest the ring at 21? Several speeds compete.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.34,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "No single launch speed is obviously closest to the ring at 21.2 units — 0.34 passes 1.42 units away, 0.325 passes 0.25 units away, and 0.36 manages 1.13 — so the answer is a design choice to be argued from measurements.",
+      "theory": "The approach distance depends on two things: the probe's apocentre, which sets how far out it climbs, and the phase between the probe and the ring body, which sets where they are when the crossing happens. Slower launches have lower apocentres and shorter periods, which changes the phase from lap to lap. Because the sim is deterministic, each speed gives one reproducible answer, and the best one depends on which approach you count.",
+      "steps": [
+        "Launch at 0.34 and record the closest distance to the ring body at 21.",
+        "Reset and launch at 0.325; record the same quantity.",
+        "Try 0.36 and 0.33 and add both to the table.",
+        "Decide which speed wins for your definition of 'closest' and defend it."
+      ],
+      "questions": [
+        "Which definition of closest approach did you use, and why?",
+        "Why does a lower apocentre not automatically mean a closer pass?",
+        "Would the ranking survive if the ring body's starting angle changed?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-fleet-period-clock-b",
+    "engine": "orbits",
+    "title": "Five rings as a period clock",
+    "summary": "Under central mass 3 the five rings tick at 118, 354, 580, 890 and 1218 seconds.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "gravity-orbits",
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "us-ngss",
+        "topic": "gravity-orbits",
+        "code": "HS-ESS1-4"
+      },
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "bodyCount": 5,
+      "centralMass": 3,
+      "gravity": 1,
+      "launchSpeed": 0.5,
+      "launchAngle": 0,
+      "timeScale": 2,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "Five rings under GM = 3 have periods of 118, 354, 580, 890 and 1218 s, and the ratios between them follow the 3/2-power law.",
+      "theory": "The period T = 2π√(r³/GM) with GM = 3 gives 118 s at radius 10.2, 354 s at 21.2, 580 s at 29.4, 890 s at 39.2 and 1218 s at 48.3. The ratio of the outermost to the innermost is (48.3/10.2)^1.5 ≈ 10.3, which the raw numbers confirm. The 0.5 units/s launch adds a sixth clock: the probe's own circle at radius 12, ticking every 150 s.",
+      "steps": [
+        "Run at time warp 2 and time one lap of the innermost ring.",
+        "Time the outermost ring and check the 10.3 ratio.",
+        "Launch the probe at 0.5 units/s and confirm its 150 s period sits between the first two rings.",
+        "Predict the period of a ring at radius 60 and check it against 2π√(60³/3) ≈ 1730 s."
+      ],
+      "questions": [
+        "Why does the probe's period fit between the first two rings?",
+        "How would all five periods change if the mass doubled?",
+        "Which pair of rings has the cleanest period ratio to check by eye?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-two-probes-two-planes-b",
+    "engine": "orbits",
+    "title": "Two probes, two planes",
+    "summary": "Probes at 45° and 90° elevation share a period while their planes cross twice per lap.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 2,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 45,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "Two probes launched at the same 0.29 units/s but elevations 45° and 90° trace circles of the same period in planes that intersect along the launch radius.",
+      "theory": "Elevation rotates the launch direction within the set perpendicular to the radius, so both orbits keep speed 0.29 units/s, radius 12 and the 261 s period. The two planes meet along the line from the center to the pad, so the probes pass near each other only when they reach that line together — a timing problem, not a geometry problem. The two circles' closest possible approach is zero, at the crossing points.",
+      "steps": [
+        "Launch the first probe at 45° elevation.",
+        "Set the elevation to 90° and launch the second.",
+        "Watch both circles and find where their trails cross.",
+        "Time whether the probes ever arrive at the crossing line together."
+      ],
+      "questions": [
+        "Why do the two planes intersect along a line through the pad?",
+        "What would synchronise the two probes at the crossing line?",
+        "Why does the shared period not guarantee shared positions?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-eight-heavy-rings-b",
+    "engine": "orbits",
+    "title": "Eight rings under central mass 2",
+    "summary": "Doubling the mass speeds every ring by √2: 145 s innermost, 2920 s outermost.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 8,
+      "centralMass": 2,
+      "gravity": 1,
+      "launchSpeed": 0.41,
+      "launchAngle": 0,
+      "timeScale": 2,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "With GM = 2 the eight rings run at speeds from 0.46 down to 0.19 units/s, with periods from 145 s at radius 10 to about 2920 s at radius 76.",
+      "theory": "Doubling the central mass multiplies every circular speed by √2 and divides every period by √2, so the mass-1 ladder of 200 to 4130 s becomes 145 to 2920 s. The 0.41 units/s launch is exactly the new circular speed at radius 12, so the probe joins the family as a ninth ring. Ratios between rings are unchanged, because they depend only on the radii.",
+      "steps": [
+        "Run at time warp 2 and time the innermost ring: about 145 s.",
+        "Launch the probe at 0.41 units/s and confirm it holds radius 12.",
+        "Compare the ring speeds against √(2/r).",
+        "Reset with central mass 1 and verify every period grows by √2."
+      ],
+      "questions": [
+        "Why is the 0.41 launch circular here but an ellipse at mass 1?",
+        "Which quantity is unchanged when the mass doubles?",
+        "How long would the outermost ring take at central mass 8?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-weak-eight-rings-b",
+    "engine": "orbits",
+    "title": "Eight slow rings in the weakest field",
+    "summary": "At GM = 0.2 the innermost ring takes 478 s and the outermost about 10,150 s per lap.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "vn-gdpt",
+        "topic": "gravity-and-orbits",
+        "code": "Vật lí 10 · Bài 32"
+      }
+    ],
+    "params": {
+      "bodyCount": 8,
+      "centralMass": 0.2,
+      "gravity": 1,
+      "launchSpeed": 0.13,
+      "launchAngle": 0,
+      "timeScale": 5,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "In the GM = 0.2 field the eight rings move at 0.139 down to 0.049 units/s, with periods from 478 s at radius 10.5 to about 10,150 s at radius 80.",
+      "theory": "Weakening the field stretches every period by 1/√GM: the mass-1 ladder of 200 to 4130 s becomes 478 to 10,150 s at GM = 0.2. The 0.13 units/s launch is close to the local circular speed of 0.129 at radius 12, giving an eccentricity of 0.021. Even at time warp 5 the outermost ring needs over half an hour of real time per lap, which is why the inner rings carry the observation.",
+      "steps": [
+        "Run at time warp 5 and time the innermost ring: about 478 s of simulated time.",
+        "Watch the outer rings barely advance over several minutes.",
+        "Launch the probe at 0.13 units/s and confirm it keeps radius 12.",
+        "Estimate how long the outermost ring would take at warp 1."
+      ],
+      "questions": [
+        "Why does the outermost ring need more than 20 times the innermost period?",
+        "How does the probe's 0.021 eccentricity compare with the mass-1 circle?",
+        "What central mass would bring the outermost ring under 2000 s?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-three-probes-one-speed-b",
+    "engine": "orbits",
+    "title": "Three probes, one speed, three planes",
+    "summary": "Launches at 0°, 45° and 90° elevation must share one 261 s period — measure it.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 0,
+      "timeScale": 2,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "Three probes launched at the same 0.29 units/s in planes tilted 0°, 45° and 90° all take 2π√(12³/1) ≈ 261 s per lap — the claim to check by timing each one.",
+      "theory": "The period of a circular orbit depends on GM and the radius, not on the plane, because the speed and radius are unchanged by the tilt. Each probe's trail lies in its own plane, but the timing evidence should show one period. Any measured difference points at the timing method, not the physics.",
+      "steps": [
+        "Launch the first probe at 0° elevation and time a lap.",
+        "Set the elevation to 45°, launch, and time the second probe.",
+        "Set 90°, launch, and time the third.",
+        "Compare the three measurements and account for any spread."
+      ],
+      "questions": [
+        "Why must the three periods agree to within timing error?",
+        "Which measurement is hardest to take, and why?",
+        "How would you time a lap more precisely than watching the trail?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-fan-of-planes-b",
+    "engine": "orbits",
+    "title": "A fan of four planes",
+    "summary": "Probes at 20°, 40°, 60° and 80° make four circles whose intersections are a design problem.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 4,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 20,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "Four probes launched at 0.29 units/s and elevations 20°, 40°, 60° and 80° build four circular orbits of equal period whose pairwise intersections have no single predicted schedule — working out which pairs pass close, and when, is the investigation.",
+      "theory": "Every probe keeps radius 12 and the 261 s period, so all four return to the launch radius once per lap. Any two planes intersect along the launch radius, so each pair has two meeting points per relative lap; whether the bodies are there simultaneously depends on their phase offsets. The seeded rings, which carry their own small tilts of up to about 14°, add further near-misses to track.",
+      "steps": [
+        "Launch probes at 20°, 40°, 60° and 80°, changing the elevation between launches.",
+        "Identify the intersection line of each pair of planes.",
+        "Watch for close passes and record which pairs produce them.",
+        "Predict one future close pass from the phases you observed."
+      ],
+      "questions": [
+        "Why does every pair of planes share the same intersection line?",
+        "Which pair passes closest, and is that a coincidence of phase?",
+        "How would you design two probes that meet exactly at the crossing line?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-rings-as-clock-b",
+    "engine": "orbits",
+    "title": "Eight rings as a clock",
+    "summary": "Under central mass 10 the rings tick from 63 s to 1307 s and predict every ring crossing.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "gravity-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "us-ngss",
+        "topic": "gravity-orbits",
+        "code": "HS-ESS1-4"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 8,
+      "centralMass": 10,
+      "gravity": 1,
+      "launchSpeed": 0.91,
+      "launchAngle": 0,
+      "timeScale": 5,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "The eight rings under GM = 10 tick with periods from 63 s to 1307 s of simulated time, and that ladder alone predicts when the probe meets each ring.",
+      "theory": "With GM = 10 the seeded bodies run at 1.03 down to 0.37 units/s and the period ladder T = 2π√(r³/GM) spans 63 s to 1307 s. The probe, launched at the 0.91 units/s circular speed for radius 12, laps every 83 s, so it crosses the innermost ring about once per lap-and-a-quarter of relative motion. Because the rings never interact, the clock never drifts.",
+      "steps": [
+        "Run at time warp 5 and confirm the innermost ring laps in about 63 s.",
+        "Launch the probe at 0.91 units/s and count its ring crossings per minute.",
+        "Use the period ladder to predict the next close pass with the ring at 21.",
+        "Check the prediction against the trail."
+      ],
+      "questions": [
+        "Why is the probe's crossing rate with the 21 ring slower than with the 10 ring?",
+        "How far into the future can the ladder predict reliably?",
+        "What would break the clock in a model with mutual gravity?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-seeded-inclinations-b",
+    "engine": "orbits",
+    "title": "Why the rings are not coplanar",
+    "summary": "The four seeded rings tilt 13.7°, −2.7°, 1.5° and −9.9° from the reference plane.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 4,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "The four seeded rings are tilted 13.7°, −2.7°, 1.5° and −9.9° from the reference plane, and deciding why — and whether a launch could join any one of them — is an open question with several valid answers.",
+      "theory": "The spawner gives each body a random inclination of up to ±0.25 rad, so no two rings share a plane even though all keep circular speeds. Each ring stays at its own tilt forever because nothing torques it. A launch at the right elevation could match one ring's plane, but matching which ring requires reading the tilt off the trail, since no readout reports inclination.",
+      "steps": [
+        "Run at time warp 2 and estimate each ring's tilt from its trail.",
+        "Rank the four rings by tilt and check against the values in the summary.",
+        "Choose a launch elevation that you judge matches the innermost ring and launch.",
+        "Compare the probe's trail with that ring's and refine."
+      ],
+      "questions": [
+        "Why does the tilt not decay or precess in this model?",
+        "Which ring was easiest to match, and why?",
+        "What observational evidence would distinguish a 14° tilt from a −14° tilt?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-tilt-30-circle-b",
+    "engine": "orbits",
+    "title": "A circle tipped 30°",
+    "summary": "The 0.29 units/s launch at 30° elevation holds radius 12 in a tilted plane.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 30,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "A launch at 30° elevation keeps the 0.29 units/s circle at radius 12 with eccentricity 0.015, in a plane tipped 30° from the reference plane.",
+      "theory": "The elevation rotates the launch velocity within the directions perpendicular to the radius, so the speed, energy and eccentricity are unchanged from the flat launch. The trail now climbs above and dips below the reference plane, reaching a height of ±12·sin 30° = ±6 units at the extremes. The period stays 261 s.",
+      "steps": [
+        "Launch at 30° elevation and watch the trail leave the reference plane.",
+        "Confirm probeDistance stays at 12 throughout the lap.",
+        "Read the trail's maximum height above the plane and compare with ±6 units.",
+        "Reset to 0° and confirm the flat trail for contrast."
+      ],
+      "questions": [
+        "Why is the maximum height exactly 12·sin 30°?",
+        "Which readouts change with the tilt, and which do not?",
+        "How would you verify the tilt angle from the trail alone?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-tilt-75-circle-b",
+    "engine": "orbits",
+    "title": "A circle tipped 75°",
+    "summary": "At 75° elevation the circle spends most of its lap far above the reference plane.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 2,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 75,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "The 0.29 units/s circle at 75° elevation keeps radius 12 and its 261 s period while spending most of the lap more than 8 units above or below the reference plane.",
+      "theory": "With the orbit plane tipped 75°, the probe's height runs as 12·sin 75°·sin(θ), so it exceeds 8·sin 75° ≈ 8 units for most of the lap and touches ±11.6 at the extremes. The eccentricity stays at 0.015 and the energy at −0.041, identical to every other 0.29 units/s circle. Tilt changes where the probe is, never how it moves.",
+      "steps": [
+        "Launch at 75° elevation and follow the trail up and over.",
+        "Confirm probeDistance stays at 12 and probeEccentricity near 0.015.",
+        "Estimate the fraction of the lap spent above 8 units.",
+        "Launch a second probe at 15° for a nearly flat comparison."
+      ],
+      "questions": [
+        "Why does a steep tilt concentrate the probe far from the reference plane?",
+        "Where are the two crossing points of this orbit with the reference plane?",
+        "How would a 75° and a −75° orbit differ?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-inclined-ellipse-30-b",
+    "engine": "orbits",
+    "title": "An ellipse tipped 30°",
+    "summary": "The 0.34 ellipse keeps its 27-unit apocentre while tipped 30° out of plane.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.34,
+      "launchAngle": 30,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "A 0.34 units/s launch at 30° elevation produces the same 0.39-eccentricity ellipse with its apocentre at 27.4 units, merely rotated 30° out of the reference plane.",
+      "theory": "Elevation changes the direction of the launch velocity but not its magnitude, so the energy −0.025 and the eccentricity 0.39 are unchanged. The apocentre now sits 27.4 units out and about 13.7 units above the reference plane, since the whole ellipse lies in the tilted plane. The probe crosses the reference plane twice per lap, at the nodes.",
+      "steps": [
+        "Launch at 30° elevation with speed 0.34.",
+        "Follow probeDistance out to 27 and back, as in the flat case.",
+        "Estimate the trail's maximum height and compare with 27.4·sin 30°.",
+        "Launch a flat companion at 0° to see both ellipses edge on."
+      ],
+      "questions": [
+        "Why is the apocentre height 27.4·sin 30° rather than 27.4?",
+        "Where are this orbit's nodes, and what happens there?",
+        "How does the tilted ellipse's period compare with the flat one?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-inclined-ellipse-60-b",
+    "engine": "orbits",
+    "title": "A tilted ellipse crosses rings less often",
+    "summary": "The 60°-tilted 0.36 ellipse passes within 3 units of the rings zero times in 30 minutes.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 2,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.36,
+      "launchAngle": 60,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "The 0.36 units/s ellipse tipped 60° keeps its apocentre at 42.3 units and eccentricity 0.557, but passes within 3 units of the seeded rings zero times in 30 minutes, against five times for the flat launch.",
+      "theory": "The tilt moves the probe's out-of-plane excursion up to 42·sin 60° ≈ 36 units near the apocentre, while the seeded rings climb no higher than about 2.5 units. Close approaches therefore happen only near the nodes, and the phase there rarely cooperates. Geometry, not gravity, sets the encounter rate.",
+      "steps": [
+        "Launch at 60° elevation with speed 0.36.",
+        "Track the trail's height at the apocentre passes.",
+        "Watch for any pass within 3 units of a ring body.",
+        "Reset to 0° elevation, launch, and count the flat probe's close passes."
+      ],
+      "questions": [
+        "Why does the tilt suppress close approaches even though the radii match?",
+        "Where must a crossing occur for a close pass to be possible?",
+        "How would you design a tilted orbit that does pass close to a ring?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-tilted-steep-ellipse-90-b",
+    "engine": "orbits",
+    "title": "A steep ellipse in the vertical plane",
+    "summary": "The 0.40 ellipse at 90° elevation climbs past 126 units while tipped upright.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.4,
+      "launchAngle": 90,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "At 90° elevation the 0.40 units/s launch keeps its eccentricity of 0.92 and energy of −0.003 while climbing through 126 units within 15 minutes, headed for an apocentre near 290.",
+      "theory": "The launch direction rotates into the vertical plane, so the ellipse's long axis stands upright: the apocentre at a(1+e) ≈ 288 units sits almost entirely above the reference plane. The speed at radius 100 is √(2(ε + GM/r)) ≈ 0.12 units/s, which is why the climb takes so long. Nothing about the tilt changes the orbit's size or energy.",
+      "steps": [
+        "Launch at 90° elevation with speed 0.40 and time warp 2.",
+        "Watch probeDistance pass 50, 100 and 126 units.",
+        "Read probeSpeed at radius 100 and compare with 0.12 units/s.",
+        "Wait for the return leg and confirm the probe comes back to the pad."
+      ],
+      "questions": [
+        "Why does the apocentre sit almost entirely above the reference plane?",
+        "How long will the full lap take, given the 150-unit semi-major axis?",
+        "What would a 90° elevation change about a circular launch instead?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-polar-crossings-b",
+    "engine": "orbits",
+    "title": "Polar crossings of tilted rings",
+    "summary": "A polar circle crosses each tilted ring twice per lap — how close depends on phase.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 90,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "A polar circle at radius 12 crosses each tilted seeded ring twice per lap, and whether those crossings come close to the ring bodies is a phase question with no single predicted answer.",
+      "theory": "The polar probe's plane stands perpendicular to the reference plane, so it crosses every tilted ring near that ring's nodes, where the ring body's height passes through zero. The probe is at the node only twice per its own 261 s lap, while each ring body arrives on its own slower schedule — 200 s for the innermost, 1002 s for the ring at 29. Whether probe and ring body coincide at a node is set by those periods together.",
+      "steps": [
+        "Launch the polar probe at 90° elevation with the three rings in place.",
+        "Mark where the probe's trail crosses each ring's circle.",
+        "Watch whether the ring body is nearby at those moments.",
+        "Predict, from the periods, which ring will be met first — then check."
+      ],
+      "questions": [
+        "Why must close passes happen near the nodes?",
+        "Which ring's phase aligns soonest with the probe's?",
+        "How would you synchronise the probe with the 21-unit ring?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-inclination-kepler-check-b",
+    "engine": "orbits",
+    "title": "Does tilt change the period?",
+    "summary": "Time the 0.34 ellipse at 0°, 45° and 90° and check the 545 s claim.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.34,
+      "launchAngle": 90,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "The 0.34 units/s ellipse should take 2π√(a³/GM) with a = 19.6, about 545 s, whatever its tilt — measure the period at 90° and compare with the flat-launch value.",
+      "theory": "The period follows from the semi-major axis, and the tilt changes the axis's orientation, not its length: a = −GM/(2ε) = 19.6 units for the 0.34 launch. The measured climb to the apocentre at 27.4 units takes about 237 s, half of the 545 s lap minus the last stretch. If the tilted measurement disagrees, the timing method is at fault, not the orbit.",
+      "steps": [
+        "Launch at 90° elevation with speed 0.34 and time warp 2.",
+        "Time the probe's first return to the launch radius.",
+        "Reset to 0° elevation, launch, and time the flat ellipse.",
+        "Compare both with the predicted 545 s."
+      ],
+      "questions": [
+        "Why must the two periods match despite the different planes?",
+        "Which part of the lap is easiest to time, and why?",
+        "What would a measured difference tell you about the model?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-transfer-graze-21-b",
+    "engine": "orbits",
+    "title": "Transfer to graze the 21-unit ring",
+    "summary": "A 0.325 units/s launch raises the apocentre to 20.9, passing 0.25 units from the ring body.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.325,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "A launch at 0.325 units/s builds a transfer ellipse with its apocentre at 20.9 units, grazing the seeded ring at 21.2 to within 0.25 units.",
+      "theory": "The transfer's semi-major axis is 16.5 units and its eccentricity 0.27, values fixed by wanting the apocentre at 21 from a 12-unit pad. The probe climbs to radius 20.5 after about 173 s and coasts the last stretch to the apocentre, where its speed has fallen to about 0.19 units/s. The ring body itself circles at 0.216 units/s, so a rendezvous would still need the second burn this model cannot perform.",
+      "steps": [
+        "Launch at 0.325 units/s and watch the probe climb toward the 21 ring.",
+        "Note the closest pass with the ring body — measured at 0.25 units.",
+        "Read probeSpeed near the apocentre and compare with the ring's 0.216.",
+        "Reset and try 0.33 to see the apocentre overshoot to 22.8."
+      ],
+      "questions": [
+        "Why does the transfer pass so close to the ring body at some phase?",
+        "How much speed would a second burn need to add to match the ring?",
+        "Why can the probe not simply stay at the ring's radius after one launch?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-transfer-graze-29-b",
+    "engine": "orbits",
+    "title": "Transfer to graze the outermost ring",
+    "summary": "A 0.344 units/s launch lifts the apocentre to 29.6, next to the ring at 29.4.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.344,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "A launch at 0.344 units/s builds a transfer whose apocentre at 29.6 units grazes the outermost seeded ring at 29.4, with the probe passing within 0.8 units of that ring body.",
+      "theory": "The transfer has a semi-major axis of 20.8 units and an eccentricity of 0.42, and the probe reaches radius 28.5 after about 230 s of flight. At the apocentre its speed falls to about 0.14 units/s while the ring body holds 0.184 units/s — a 0.045 units/s shortfall that a real mission would close with a circularisation burn. The model fires every launch from the pad, so the burn has to stay hypothetical.",
+      "steps": [
+        "Launch at 0.344 units/s and follow the climb past the 21 ring.",
+        "Record the closest pass with the ring at 29.4.",
+        "Read probeSpeed near the top of the climb and compare with 0.14 units/s.",
+        "Compute the missing circularisation speed √(GM/29.4) and the gap."
+      ],
+      "questions": [
+        "Why is the probe slower than the ring body at the top of the transfer?",
+        "How does the transfer time of 230 s compare with the ring's 1002 s period?",
+        "Where would the second burn happen in a real two-burn transfer?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-transfer-flight-time-b",
+    "engine": "orbits",
+    "title": "Timing a transfer climb",
+    "summary": "The 0.33 transfer reaches radius 22.5 after 197 s and its apocentre after about 228 s.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.33,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "The 0.33 units/s transfer, with semi-major axis 17.4, needs half of its 456 s period — about 228 s — to climb from the pad to its 22.8-unit apocentre, reaching radius 22.5 after a measured 197 s.",
+      "theory": "A transfer takes exactly half the full period of its ellipse, because the probe runs from one end of the major axis to the other. The measured speed at radius 22.5 is 0.177 units/s, close to the theoretical apocentre speed of √(2GM/22.8 − GM/17.4) ≈ 0.174. Timing the climb is therefore a direct measurement of the ellipse's size.",
+      "steps": [
+        "Launch at 0.33 units/s at time warp 2 and start the clock.",
+        "Record when probeDistance first passes 21.5 and when it passes 22.5.",
+        "Compare both times with the half-period prediction.",
+        "Reset with launchSpeed 0.325 and see how much the climb shortens."
+      ],
+      "questions": [
+        "Why does the climb take half the period rather than a quarter?",
+        "How does the probe's speed at arrival compare with its launch speed?",
+        "What launch speed would halve the transfer time?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-transfer-window-b",
+    "engine": "orbits",
+    "title": "The launch window problem",
+    "summary": "Arriving at a ring is easy; arriving when the ring body is there is a phase puzzle with many answers.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "gravity-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      },
+      {
+        "standard": "us-ngss",
+        "topic": "gravity-orbits",
+        "code": "HS-ESS1-4"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.34,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "The 0.34 transfer reaches the 21-unit ring's radius twice per 545 s lap, but meeting the ring body there requires choosing when to press Launch — a window problem with several valid solutions.",
+      "theory": "The probe arrives at radius 21 about 190 s after launch, climbing and again about 360 s later on the descent. The ring body, on its 354 s circuit, is at a given point once per lap. A rendezvous therefore needs the launch pressed when the ring body's phase leads or trails the transfer's arrival point by the right amount — and because everything is deterministic, each attempt is reproducible.",
+      "steps": [
+        "Launch at 0.34 units/s and note where the probe crosses the 21 ring.",
+        "Watch the ring body's position at that moment.",
+        "Reset, wait until the ring body's phase looks right, and launch again.",
+        "Iterate until the pass is closer than on the first attempt."
+      ],
+      "questions": [
+        "How much does the ring body move during one 190 s climb?",
+        "Why does resetting not change the window, but waiting does?",
+        "What defines 'the right phase' for a closest possible pass?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-transfer-heavy-field-b",
+    "engine": "orbits",
+    "title": "A transfer in a heavy field",
+    "summary": "Under GM = 4 the 0.714 units/s transfer reaches radius 38.5 in 170 s with apocentre 39.3.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 4,
+      "gravity": 1,
+      "launchSpeed": 0.714,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "In the GM = 4 field a launch at 0.714 units/s builds a transfer with apocentre 39.3, arriving at radius 38.5 after 170 s with eccentricity 0.53.",
+      "theory": "The transfer's semi-major axis is 25.7 units, so the flight to the apocentre is half of 2π√(25.7³/4) ≈ 204 s, and the probe passes 38.5 units slightly earlier at 170 s. The transfer energy is −0.078, more bound than the circular orbit at the target radius, which would sit at −GM/(2·39.2) = −0.051. Speeds scale as √GM, so the whole manoeuvre runs twice as fast as its GM = 1 counterpart.",
+      "steps": [
+        "Launch at 0.714 units/s under central mass 4 and time the climb to 38.5.",
+        "Read probeEnergy and compare with the target ring's circular value.",
+        "Read probeSpeed at arrival and compare with the ring's 0.36 units/s.",
+        "Reset to central mass 1 and launch at the scaled 0.357 to check the scaling."
+      ],
+      "questions": [
+        "Why does the heavier field shorten the transfer time?",
+        "How does the energy gap between transfer and target orbit set the second burn?",
+        "What launch speed would graze the ring at 29.4 in this field?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-transfer-speed-window-b",
+    "engine": "orbits",
+    "title": "The transfer speed window",
+    "summary": "Between 0.325 and 0.344 units/s the apocentre sweeps 20.9 to 29.6 — find your window.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.33,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "Launch speeds from 0.325 to 0.344 units/s sweep the apocentre from 20.9 to 29.6 units, so any target radius in that band has a valid speed — and finding yours is an open design task.",
+      "theory": "The apocentre grows smoothly with launch speed: 0.325 gives 20.9, 0.33 gives 22.8, 0.34 gives 27.4 and 0.344 gives 29.6. Each speed also sets a period, from 420 s to 596 s, so the transfer time changes with the choice. There is no single right answer, only a mapping from target radius to launch speed that the learner builds from measurements.",
+      "steps": [
+        "Launch at 0.33 and record the apocentre from the trail and readouts.",
+        "Try 0.325, 0.34 and 0.344 and build the apocentre table.",
+        "Pick a target radius between the rings at 21 and 29 and find your speed.",
+        "Launch your chosen speed and verify the apocentre."
+      ],
+      "questions": [
+        "Why does 0.019 units/s of extra launch speed move the apocentre by 8.8 units?",
+        "Which target radius is hardest to hit precisely, and why?",
+        "How would you hit a radius outside this window, like 45?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-transfer-second-burn-b",
+    "engine": "orbits",
+    "title": "The missing second burn",
+    "summary": "At the 29.6-unit apocentre the probe runs 0.14 units/s; the ring needs 0.184 — a 0.045 gap.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.344,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "The 0.344 transfer arrives at its 29.6-unit apocentre moving at about 0.14 units/s, while the ring at 29.4 needs 0.184 — the 0.045 units/s gap is the second burn this simulation cannot perform.",
+      "theory": "A real Hohmann transfer ends with a circularisation burn at the apocentre, where the probe's speed √(2GM/r_a − GM/a) falls short of the circular speed √(GM/r_a). Here the numbers are 0.140 against 0.184 units/s. Because every launch in this model starts at the pad at radius 12, the second burn cannot be fired where it belongs, and the probe falls back instead of joining the ring.",
+      "steps": [
+        "Launch at 0.344 units/s and let the probe reach the top of the climb.",
+        "Read probeSpeed there and confirm it is about 0.14 units/s.",
+        "Compute √(GM/29.4) for the ring's circular speed.",
+        "Watch the probe fall back and identify where the burn would have gone."
+      ],
+      "questions": [
+        "Why does the probe fall back rather than join the ring?",
+        "How much energy would the second burn add per unit mass?",
+        "What would a launch from the ring's radius itself need to be?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-transfer-inward-b",
+    "engine": "orbits",
+    "title": "The inward transfer",
+    "summary": "A slow 0.20 units/s launch dives to 3.9 units, passing inside all three rings.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "vn-gdpt",
+        "topic": "gravity-and-orbits",
+        "code": "Vật lí 10 · Bài 32"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.2,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "A launch at 0.20 units/s, 0.09 units/s short of the circular speed, becomes an inward transfer whose pericentre at 3.9 units lies inside every seeded ring.",
+      "theory": "The transfer ellipse has its apocentre at the pad (12) and pericentre at 3.9, so the probe crosses the ring at 10 twice per 315 s lap and passes within 0.8 units of the innermost ring body at some phase. Its speed peaks near the pericentre, where the shortened pull — the sim softens the force close in — keeps the dive finite. The launch point is the slowest point of the whole path.",
+      "steps": [
+        "Launch at 0.20 units/s and watch the dive inside the innermost ring.",
+        "Note the closest pass with the ring body at 10.2.",
+        "Read probeSpeed near the pericentre and compare with the 0.20 launch speed.",
+        "Raise the launch speed to 0.25 and confirm the dive shallows."
+      ],
+      "questions": [
+        "Why does the probe speed up most where it is deepest?",
+        "How deep could an inward transfer from the pad go?",
+        "What would the second burn of an inward Hohmann transfer do, and where?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-transfer-to-the-edge-b",
+    "engine": "orbits",
+    "title": "A transfer to the edge of the well",
+    "summary": "The 0.40 near-parabolic transfer passes 100 units after 626 s and keeps climbing.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "energy",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.4,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "The 0.40 units/s transfer, with energy −0.003, passes radius 100 after 626 s moving at 0.117 units/s and keeps climbing toward an apocentre near 290 units.",
+      "theory": "This is the extreme transfer: the energy is barely negative, so the semi-major axis is about 150 units and the flight to the apocentre takes roughly 1300 s — half of the 2600 s period. At radius 100 the speed is √(2(ε + GM/r)) ≈ 0.117 units/s, nearly all of the launch speed spent. A hair faster and the probe would never come back.",
+      "steps": [
+        "Launch at 0.40 units/s at time warp 2 and start the clock.",
+        "Record when probeDistance passes 100 units and read probeSpeed there.",
+        "Keep running and watch the climb slow as the probe nears 200.",
+        "Launch a companion at 0.41 to see the bound case turn into an escape."
+      ],
+      "questions": [
+        "Why does the probe spend so long near the top of its climb?",
+        "How does the 0.117 units/s speed at radius 100 follow from the energy?",
+        "What would the apocentre be for an energy exactly half as negative?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-transfer-energy-budget-b",
+    "engine": "orbits",
+    "title": "The energy budget of a transfer",
+    "summary": "The 0.33 transfer carries −0.029; the ring at 21.2 sits at −0.024 — the gap is the burn.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "energy",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      },
+      {
+        "standard": "us-ngss",
+        "topic": "energy",
+        "code": "HS-PS3-2"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.33,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "The 0.33 units/s transfer carries specific energy −0.029, more bound than the circular orbit at the 21.2-unit ring, which sits at −0.024 — the 0.005 gap is what a circularisation burn must supply.",
+      "theory": "A circular orbit at radius r has energy −GM/(2r), so the ring at 21.2 sits at −0.0236 while the transfer, with its 17.4-unit semi-major axis, sits at −0.0288. The transfer must gain energy to join the ring, which is why the probe arrives slower (0.177 units/s at radius 22.5) than the ring moves (0.216 units/s). Reading the two energies side by side turns the second burn into arithmetic.",
+      "steps": [
+        "Launch at 0.33 units/s and read probeEnergy: about −0.029.",
+        "Compute the ring's circular energy −GM/(2·21.2).",
+        "Read the probe's speed at the top of the climb and compare with the ring's 0.216.",
+        "Reset to 0.344 and check that the larger transfer has a smaller energy gap."
+      ],
+      "questions": [
+        "Why is the transfer more tightly bound than its target orbit?",
+        "How does the energy gap translate into a speed change?",
+        "Which transfer, 0.33 or 0.344, needs the smaller second burn?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-retrograde-sense-b",
+    "engine": "orbits",
+    "title": "Every launch is retrograde",
+    "summary": "The probe runs clockwise while the seeded rings run counter-clockwise.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "The launch pad always fires clockwise about the center, opposite to the seeded rings' counter-clockwise motion, so every probe in this simulation is retrograde.",
+      "theory": "The seeded bodies carry velocity (−v sin θ, v cos θ) at angle θ, which increases their polar angle, while the pad fires in the −z direction from the +x axis, decreasing it. Over 15 minutes of simulated time the probe's polar angle sweeps about −21 radians while the rings sweep positive. Retrograde motion matters for encounter rates: two bodies moving oppositely meet more often than two moving alike.",
+      "steps": [
+        "Launch at 0.29 units/s and watch the probe's trail wind opposite to the rings.",
+        "Follow one ring body and confirm its sense of motion.",
+        "Count how many times probe and ring pass each other in five minutes.",
+        "Explain the count using the two angular speeds added together."
+      ],
+      "questions": [
+        "How can you tell the two senses of motion apart from the trails?",
+        "Why do retrograde pairs meet more often than prograde pairs?",
+        "Is there any slider setting that launches prograde?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-retrograde-encounters-b",
+    "engine": "orbits",
+    "title": "Counting retrograde encounters",
+    "summary": "The retrograde circle meets the innermost ring 13 times in 30 minutes, once within 1 unit.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "A retrograde circular probe at radius 12 crosses the ring at 10.2 thirteen times in 30 minutes of simulated time, once within 0.98 units.",
+      "theory": "The probe laps in 261 s and the ring in 200 s, in opposite senses, so their relative angular rate is 2π(1/261 + 1/200) per second and they pass each other in angle every 114 s — about 16 crossings in 30 minutes, of which 13 come within 3 units. Opposite senses of motion pack the encounters together; a prograde pair would meet at half that rate.",
+      "steps": [
+        "Launch at 0.29 units/s and run for 30 minutes of simulated time.",
+        "Count the passes within 3 units of the innermost ring body.",
+        "Note the closest pass distance.",
+        "Compute the expected crossing rate from the two periods and compare."
+      ],
+      "questions": [
+        "Why does the relative angular rate add the two frequencies?",
+        "How would the count change for a prograde launch?",
+        "What decides whether a crossing is also a close approach?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-retrograde-inclined-b",
+    "engine": "orbits",
+    "title": "Tilt cuts the encounter rate",
+    "summary": "The 45°-tilted retrograde ellipse meets the rings once in 30 minutes; the flat one five times.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 2,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.34,
+      "launchAngle": 45,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "The 0.34 units/s ellipse launched at 45° elevation passes within 3 units of the seeded rings once in 30 minutes, against five close passes for the identical flat launch.",
+      "theory": "The tilt leaves the orbit's size and period untouched (apocentre 27.4, energy −0.025) but lifts the probe up to 27·sin 45° ≈ 19 units above the reference plane near the apocentre, while the rings never climb above about 2.5 units. Close approaches therefore crowd near the nodes, and the phase there rarely cooperates. Encounter rate is geometry plus timing, not force.",
+      "steps": [
+        "Launch at 45° elevation with speed 0.34 and run at time warp 2.",
+        "Count passes within 3 units of either ring over 30 minutes.",
+        "Reset to 0° elevation, launch, and repeat the count.",
+        "Explain the difference using the out-of-plane excursion."
+      ],
+      "questions": [
+        "Why does the tilt not change the orbit's period or energy?",
+        "Where are the only places a close pass can happen?",
+        "How would you build a tilted orbit that meets a ring often?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-retrograde-ellipse-crossings-b",
+    "engine": "orbits",
+    "title": "A retrograde ellipse among the rings",
+    "summary": "The 0.36 ellipse crosses the 21 ring twice per lap and passes 1.1 units from its body.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 2,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.36,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "The retrograde 0.36 units/s ellipse, apocentre 42.3, crosses the ring at 21.2 twice per lap and passes within 1.13 units of its body within 30 minutes.",
+      "theory": "The probe's 660 s lap runs clockwise while the ring's 354 s lap runs counter-clockwise, so the pair meets in angle every 2π/(2π/660 + 2π/354) ≈ 228 s and the geometry brings them within 3 units twice in 30 minutes. The probe is retrograde because every launch is; the ellipse's size comes from the 0.36 launch speed alone.",
+      "steps": [
+        "Launch at 0.36 units/s and let the probe run at time warp 2.",
+        "Count the crossings of the 21-unit ring and the close passes.",
+        "Watch one close pass and note the two bodies' opposing directions.",
+        "Raise the speed to 0.38 and see how the apocentre and the crossings move."
+      ],
+      "questions": [
+        "Why do opposing motions roughly double the meeting rate?",
+        "How does the apocentre at 42 compare with the outermost ring at 29?",
+        "What would a collision model add at the 1.1-unit pass?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-retrograde-hyperbolic-pass-b",
+    "engine": "orbits",
+    "title": "A retrograde hyperbolic pass",
+    "summary": "A 1.3 units/s probe under central mass 10 bends 68° by radius 120 and leaves at 0.16 units/s.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      }
+    ],
+    "params": {
+      "bodyCount": 2,
+      "centralMass": 10,
+      "gravity": 1,
+      "launchSpeed": 1.3,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "A retrograde launch at 1.3 units/s in the GM = 10 field is hyperbolic with energy +0.013: its direction bends 68° by radius 120 and its speed settles toward 0.16 units/s at infinity.",
+      "theory": "The launch exceeds the 1.29 units/s escape speed by a hair, so the specific energy is +0.013 and the speed at infinity is √(2ε) ≈ 0.16 units/s. The strong field bends the path hard: by radius 120 the velocity has rotated 68° from its launch direction. The probe passes 9.8 units from the ring body at 21.2 without either path changing — the central-field model again.",
+      "steps": [
+        "Launch at 1.3 units/s under central mass 10 and watch the bend.",
+        "Read probeSpeed as the probe recedes and watch it settle.",
+        "Note the closest pass with the ring at 21.",
+        "Launch at 1.2 to see the same speed become a bound ellipse."
+      ],
+      "questions": [
+        "Why does 1.3 barely exceed escape here while 0.45 escapes easily at mass 1?",
+        "How does the bend angle depend on how close the probe passes?",
+        "What speed would the probe still carry at radius 300?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-prograde-or-retrograde-b",
+    "engine": "orbits",
+    "title": "Prograde or retrograde — prove it",
+    "summary": "Decide the launch direction's sense from the trails alone and defend the method.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "No readout reports the direction of motion, so deciding whether the launch is prograde or retrograde relative to the seeded rings — and proving it — has several valid observational strategies.",
+      "theory": "The evidence available is geometric: the trails' winding, the relative angular positions over time, and the count of mutual passes. The rings sweep their angles in one sense and the probe in the other, so the pair meets in angle faster than either laps alone. Any method that compares the probe's angular drift against a ring's settles the question.",
+      "steps": [
+        "Launch at 0.29 units/s and pick a reference ring body.",
+        "Watch their angular positions relative to each other for several minutes.",
+        "Decide the two senses of motion and record your evidence.",
+        "Devise a second, independent check and confirm the first conclusion."
+      ],
+      "questions": [
+        "Which observational strategy did you use, and what makes it sound?",
+        "How does the mutual pass rate support your conclusion?",
+        "Why can no readout answer this directly in the current model?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-hyperbolic-v-infinity-b",
+    "engine": "orbits",
+    "title": "Measuring speed at infinity",
+    "summary": "The 0.45 hyperbolic launch keeps 0.22 units/s at radius 120, heading for 0.19.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "energy",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "us-ngss",
+        "topic": "energy",
+        "code": "HS-PS3-2"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.45,
+      "launchAngle": 0,
+      "trailLength": 400
+    },
+    "lesson": {
+      "objective": "A launch at 0.45 units/s carries specific energy +0.018, so its speed falls from 0.45 toward the asymptotic value √(2ε) ≈ 0.19, reading 0.22 at radius 120.",
+      "theory": "Energy conservation gives v² = v∞² + 2GM/r for an escaping probe. With v∞² = 2ε = 0.036, the predicted speed at radius 120 is √(0.036 + 0.0167) = 0.23 units/s, matching the readout. The probe never stops: it keeps the excess over escape speed forever, which is the physical meaning of positive orbital energy.",
+      "steps": [
+        "Launch at 0.45 units/s and let the probe recede.",
+        "Read probeSpeed when probeDistance passes 120 and 200.",
+        "Check both against v = √(0.036 + 2/r).",
+        "Launch at 0.5 and confirm the new asymptote √(2·0.0418) ≈ 0.29."
+      ],
+      "questions": [
+        "Why does the speed stop falling as the probe recedes?",
+        "How does the energy readout fix the speed at infinity?",
+        "What launch speed would leave the probe motionless at infinity?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-hyperbolic-v-infinity-ladder-b",
+    "engine": "orbits",
+    "title": "A ladder of excess speeds",
+    "summary": "Launches at 0.42, 0.45 and 0.5 bend 60°, 43° and 30° by radius 120.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "energy",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.42,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "Launches at 0.42, 0.45 and 0.50 units/s leave with energies +0.005, +0.018 and +0.042, bending their paths 60°, 43° and 30° by radius 120 — faster probes are bent less.",
+      "theory": "The hyperbolic eccentricity grows with excess speed (1.12, 1.43 and 2.00 for the three launches), and the asymptotic deflection is 2·arcsin(1/e): 64°, 44° and 30°. By radius 120 the measured rotations are 60°, 43° and 30°, already close to the asymptotes. The ladder shows quantitatively how excess speed buys a straighter exit.",
+      "steps": [
+        "Launch at 0.42 and note how far the trail bends by radius 120.",
+        "Repeat at 0.45 and 0.50, recording each bend.",
+        "Read each probe's energy and compute the eccentricities.",
+        "Check the measured bends against 2·arcsin(1/e)."
+      ],
+      "questions": [
+        "Why does a faster probe bend less in the same field?",
+        "How close to the asymptotic deflection is the probe at radius 120?",
+        "What would the bend be for a probe at exactly escape speed?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-hyperbolic-fast-flyby-b",
+    "engine": "orbits",
+    "title": "A nearly straight flyby",
+    "summary": "At 1.5 units/s the probe reaches 1300 units with its path bent barely 4°.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      },
+      {
+        "standard": "us-ngss",
+        "topic": "energy",
+        "code": "HS-PS3-2"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 1.5,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "A launch at the 1.5 units/s slider maximum leaves with energy +1.04 and eccentricity 26, reaching 1300 units with its direction changed only a few degrees.",
+      "theory": "The asymptotic deflection of a hyperbola is 2·arcsin(1/e) = 2·arcsin(1/26) ≈ 4.4°, and the probe has turned 2.2° by radius 120 on its way to that limit. Its speed at infinity is √(2ε) = 1.44 units/s, barely below the launch value. The scene shows the gravity well's reach shrinking as the probe's excess energy grows.",
+      "steps": [
+        "Launch at 1.5 units/s and watch how straight the trail stays.",
+        "Read probeSpeed at 120 and 300 units and compare with 1.44.",
+        "Measure the bend between the inbound and outbound trail legs.",
+        "Reset to 0.5 units/s and compare the two bends."
+      ],
+      "questions": [
+        "Why does the fast probe's path approach a straight line?",
+        "How does the 4.4° asymptote follow from the eccentricity?",
+        "What central mass would bend this probe noticeably?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-hyperbolic-heavy-field-b",
+    "engine": "orbits",
+    "title": "A fast flyby of a heavy center",
+    "summary": "Under GM = 4 the 1.5 units/s launch bends 10° by radius 120 and leaves at 1.26 units/s.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 4,
+      "gravity": 1,
+      "launchSpeed": 1.5,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "In the GM = 4 field a launch at the 1.5 units/s maximum carries energy +0.79 and eccentricity 5.75, bending 9.9° by radius 120 with a speed at infinity of 1.26 units/s.",
+      "theory": "The heavy field quadruples the well depth, so the same launch that was a near-straight line at GM = 1 now gives up more speed: the asymptote drops from 1.44 to √(2·0.79) = 1.26 units/s. The deflection 2·arcsin(1/5.75) ≈ 20° is still modest, and the probe has turned 9.9° of it by radius 120. Four times the mass, twice the √ effect on speeds.",
+      "steps": [
+        "Launch at 1.5 units/s under central mass 4 and follow the receding probe.",
+        "Read probeSpeed at 120 and 300 units.",
+        "Measure the trail's bend and compare with the 9.9° measured at radius 120.",
+        "Reset to mass 1 and compare both the bend and the asymptotic speed."
+      ],
+      "questions": [
+        "Why does the heavier field cost the probe more speed?",
+        "How does the eccentricity 5.75 set the asymptotic bend?",
+        "What launch speed would make this flyby as straight as the mass-1 case?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-hyperbolic-threshold-ecce-b",
+    "engine": "orbits",
+    "title": "Watching eccentricity cross 1.0",
+    "summary": "Launches at 0.40, 0.41 and 0.42 read eccentricities 0.92, 1.02 and 1.12.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "energy",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.42,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "Launches at 0.40, 0.41 and 0.42 units/s read eccentricities 0.92, 1.02 and 1.12 — the readout crossing 1.0 marks the bound-to-free boundary directly.",
+      "theory": "The eccentricity computed from the orbital-element vector is below 1 for ellipses and above 1 for hyperbolas, with 1 exactly at the parabolic threshold. The three launches straddle it because their energies run −0.003, +0.0008 and +0.005. The eccentricity readout thus agrees with the energy readout, each an independent witness to the same boundary.",
+      "steps": [
+        "Launch at 0.42 and read both eccentricity and energy.",
+        "Reset to 0.41 and read both again.",
+        "Reset to 0.40 and confirm the eccentricity drops below 1.",
+        "Order the three runs by energy and by eccentricity and compare the rankings."
+      ],
+      "questions": [
+        "Why do the two readouts always agree about the boundary?",
+        "What physical path has eccentricity exactly 1?",
+        "How does the eccentricity grow as the launch speed rises further?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-hyperbolic-through-rings-b",
+    "engine": "orbits",
+    "title": "A hyperbolic pass through the rings",
+    "summary": "The 0.45 escape passes 4.7 units from the innermost ring and never comes back.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.45,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "The hyperbolic 0.45 units/s probe passes 4.7 units from the ring body at 10.2 and 15 units from the 21 ring, then leaves with closest distances that never shrink again.",
+      "theory": "The probe's escape path bends through the ring system once: its closest measured approaches are 4.68, 15.0 and 31.1 units to the three rings. Because it is on a one-way trajectory, each ring is passed exactly once, unlike a bound probe's repeated crossings. The closest pass is a single event fixed by the launch geometry.",
+      "steps": [
+        "Launch at 0.45 units/s and follow the probe through the ring system.",
+        "Note the closest pass with each of the three rings.",
+        "Confirm each ring is passed only once.",
+        "Launch a 0.29 circular probe and contrast the repeated crossings."
+      ],
+      "questions": [
+        "Why does a hyperbolic probe pass each ring once while a circular one passes many times?",
+        "What decides the 4.7-unit closest approach?",
+        "How would you change the launch to pass closer to the 21 ring?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-hyperbolic-deflection-b",
+    "engine": "orbits",
+    "title": "Measuring the bend of an escape",
+    "summary": "The 0.5 units/s escape bends 30° by radius 120 on its way to a 60° asymptote.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.5,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "The 0.5 units/s escape carries energy +0.042 and eccentricity 2.0, so its asymptotic deflection is 2·arcsin(1/2) = 60°, of which 29.5° is already delivered by radius 120.",
+      "theory": "A hyperbola's total bend is set by its eccentricity alone: 2·arcsin(1/e). The probe's path near the pad is nearly radial, and the field does most of the turning while the probe is slow and close. Measuring the bend between the inbound and outbound trail legs gives a visual read on the eccentricity without any formula.",
+      "steps": [
+        "Launch at 0.5 units/s and let the probe recede past 200 units.",
+        "Compare the direction of the outbound trail with the launch direction.",
+        "Estimate the bend and check it against the 29.5° measured at radius 120.",
+        "Reset to 0.42 and confirm the bend grows as the speed falls."
+      ],
+      "questions": [
+        "Why does most of the bending happen close to the center?",
+        "How does the eccentricity alone fix the total bend?",
+        "What bend would an exactly parabolic probe show?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-hyperbolic-design-b",
+    "engine": "orbits",
+    "title": "Design a flyby with a given bend",
+    "summary": "Pick a central mass and launch speed to produce your chosen deflection — many answers work.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      }
+    ],
+    "params": {
+      "bodyCount": 1,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.5,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "Any target deflection between a few degrees and about 60° can be reached by many (central mass, launch speed) pairs — design one, launch it, and measure the bend.",
+      "theory": "The asymptotic bend 2·arcsin(1/e) depends on the eccentricity, which grows with the excess speed and shrinks with the field strength: 0.5 units/s at mass 1 gives e = 2.0 and a 60° bend, while 1.5 at mass 4 gives e = 5.75 and 20°. Because the pad radius is fixed at 12, the design space is two sliders wide and every point in it is a valid answer.",
+      "steps": [
+        "Choose a target bend between 10° and 60°.",
+        "Pick a central mass and compute the launch speed that gives your eccentricity.",
+        "Launch and measure the actual bend from the trail.",
+        "Refine the design once and compare the two measurements."
+      ],
+      "questions": [
+        "Which (mass, speed) pair did you settle on, and why?",
+        "Why is the same bend reachable at lighter fields with slower launches?",
+        "What limits the largest achievable bend from this pad?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-rings-and-probe-close-pass-b",
+    "engine": "orbits",
+    "title": "A close-pass census",
+    "summary": "One circular probe, four rings, thirteen passes under 3 units in 30 minutes.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "bodyCount": 4,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "A retrograde circular probe at radius 12 meets the ring body at 10.2 thirteen times in 30 minutes of simulated time, once within 0.98 units, and never closer to the outer rings.",
+      "theory": "The probe's 261 s retrograde lap against the ring's 200 s prograde lap gives a relative meeting every 114 s. The geometry keeps those meetings near the innermost ring because the two orbits differ by only 1.8 units in radius, while the rings at 21 and 29 are far outside the probe's reach. Encounter statistics are a census of geometry, untouched by forces.",
+      "steps": [
+        "Launch at 0.29 units/s with four rings in place and run at time warp 2.",
+        "Count the passes within 3 units of each ring body over 30 minutes.",
+        "Record the single closest pass and its distance.",
+        "Explain why the outer rings never feature in the census."
+      ],
+      "questions": [
+        "Why does the innermost ring dominate the census?",
+        "How would the census change for a probe at radius 15?",
+        "What would mutual gravity add to the closest pass?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-inclined-fleet-same-period-b",
+    "engine": "orbits",
+    "title": "One period, many planes",
+    "summary": "Circles launched at 0°, 30° and 60° elevation all lap in about 261 s.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "bodyCount": 2,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 30,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "Circular probes launched at 0.29 units/s and elevations 0°, 30° and 60° all take 2π√(12³/1) ≈ 261 s per lap — Kepler's third law is blind to the plane.",
+      "theory": "The period of a circular orbit depends only on GM and the radius, and the tilt changes neither: each probe holds radius 12 with the same speed and energy −0.041. The three trails wind in three different planes that all pass through the center. Timing any one of them measures the shared period.",
+      "steps": [
+        "Launch the first probe at 0° elevation and time its lap.",
+        "Set the elevation to 30°, launch, and time the second.",
+        "Set 60°, launch, and time the third.",
+        "Compare all three timings with 261 s."
+      ],
+      "questions": [
+        "Why must the three periods agree despite the different planes?",
+        "Which timing is most error-prone and why?",
+        "How would the result change for a non-circular launch speed?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-heavy-retrograde-rings-b",
+    "engine": "orbits",
+    "title": "Retrograde among five heavy rings",
+    "summary": "Under central mass 6 the probe circles at 0.71 units/s against five prograde rings.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "vn-gdpt",
+        "topic": "gravity-and-orbits",
+        "code": "Vật lí 10 · Bài 32"
+      }
+    ],
+    "params": {
+      "bodyCount": 5,
+      "centralMass": 6,
+      "gravity": 1,
+      "launchSpeed": 0.71,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "In the GM = 6 field the probe's 0.71 units/s circle (eccentricity 0.01) runs retrograde against five prograde rings moving at 0.795 down to 0.356 units/s.",
+      "theory": "The seeded rings carry the circular speeds √(6/r) for their radii 10 through 48, tilting 13.3° to −8.6° from the reference plane. The probe's 0.71 units/s launch matches the circular speed at radius 12, so it holds a clean circle while running opposite to everything else. The heaviest traffic and the reversed sense make the encounter count climb faster than in lighter fields.",
+      "steps": [
+        "Launch at 0.71 units/s under central mass 6 and confirm the clean circle.",
+        "Watch the five rings run counter to the probe.",
+        "Count close passes with the innermost ring over ten minutes.",
+        "Reset to central mass 1 and compare the pass rate at the same geometry."
+      ],
+      "questions": [
+        "Why does the heavier field raise the encounter rate at fixed radii?",
+        "How do the rings' tilts affect which passes come close?",
+        "What would the pass rate be for a prograde launch?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-inclination-uncertainty-b",
+    "engine": "orbits",
+    "title": "Measure a tilt with no readout",
+    "summary": "No readout reports inclination — design a measurement from the trail.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "functions-and-graphing",
+      "projectile-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      },
+      {
+        "standard": "ib-myp",
+        "topic": "projectile-motion",
+        "code": "Sciences related concept: movement"
+      }
+    ],
+    "params": {
+      "bodyCount": 2,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 45,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "The simulation reports distance, speed, energy and eccentricity but never the tilt of an orbit, so measuring the 45° plane of this circle requires a method the learner designs.",
+      "theory": "The tilt is visible in the trail's maximum height above the reference plane, which equals r·sin(tilt) — 12·sin 45° ≈ 8.5 units for this circle. The grid plane at y = −8 gives a reference surface to judge heights against. Any method that compares the trail's extremes with a known radius can recover the angle.",
+      "steps": [
+        "Launch at 45° elevation and let the trail build a full lap.",
+        "Estimate the trail's maximum height above the reference plane.",
+        "Compute the tilt from height = 12·sin(tilt) and compare with 45°.",
+        "Cross-check by launching at 0° and 90° and bracketing the answer."
+      ],
+      "questions": [
+        "Which method did you use, and what is its main error source?",
+        "Why does the maximum height alone determine the tilt for a circle?",
+        "How would the method fail for an ellipse, and what would fix it?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-hyperbolic-mass-sweep-b",
+    "engine": "orbits",
+    "title": "The same speed, a different fate",
+    "summary": "The 0.45 launch that escapes mass 1 is a firm ellipse under mass 2 (e = 0.22).",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "energy",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "us-ngss",
+        "topic": "energy",
+        "code": "HS-PS3-2"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 2,
+      "gravity": 1,
+      "launchSpeed": 0.45,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "A launch of 0.45 units/s that escapes a GM = 1 field with energy +0.018 becomes a bound ellipse under GM = 2, with energy −0.065, eccentricity 0.22 and apocentre 18.7.",
+      "theory": "Doubling GM at fixed launch speed doubles the well depth: the energy moves from +0.018 to ½·0.45² − 2/12 = −0.065. The probe that flew away now swings out only to 18.7 units and returns every 480 s. Escape is a property of the ratio of speed to field, never of the speed alone.",
+      "steps": [
+        "Launch at 0.45 units/s under central mass 2 and watch the probe return.",
+        "Read probeEnergy and probeEccentricity: about −0.065 and 0.22.",
+        "Reset to central mass 1, launch the same speed, and watch the escape.",
+        "Find the mass at which 0.45 units/s is exactly parabolic."
+      ],
+      "questions": [
+        "Why does the same speed sit on different sides of the boundary in the two fields?",
+        "What central mass makes 0.45 units/s exactly the escape speed?",
+        "How does the apocentre here compare with the mass-1 escape trajectory?"
+      ]
+    }
+  },
+  {
+    "id": "orbits-fleet-paths-independent-b",
+    "engine": "orbits",
+    "title": "A fleet whose paths do not interact",
+    "summary": "A second probe changes nothing about the first: both keep the distances they had alone.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      },
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "bodyCount": 3,
+      "centralMass": 1,
+      "gravity": 1,
+      "launchSpeed": 0.29,
+      "launchAngle": 0,
+      "trailLength": 400,
+      "timeScale": 2
+    },
+    "lesson": {
+      "objective": "Launching a second probe at 0.34 units/s leaves the first probe's path untouched: its closest approaches to the three rings stay at 0.98, 8.78 and 17.13 units, exactly as when it flew alone.",
+      "theory": "The simulation computes each body's acceleration from the central mass alone, so adding bodies cannot alter an existing trajectory. The two probes also never approach each other closer than 11.61 units, because both stay near radius 12 while differing in speed and phase. This independence is what lets several launches be compared inside one scene — and what a real multi-body model would destroy.",
+      "steps": [
+        "Launch the first probe at 0.29 units/s and note its closest approaches to the three rings.",
+        "Raise launchSpeed to 0.34 and launch a second probe.",
+        "Confirm the first probe's closest approaches are unchanged.",
+        "Watch how close the two probes come to each other."
+      ],
+      "questions": [
+        "Why can a probe's path never depend on another body in this model?",
+        "What would mutual gravity do to the first probe's closest approach?",
+        "Which body-to-body effects would a real multi-body simulation add?"
+      ]
+    }
+  }
+]

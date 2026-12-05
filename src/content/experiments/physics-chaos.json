@@ -1,0 +1,4755 @@
+[
+  {
+    "id": "chaos-default-shell",
+    "engine": "chaos",
+    "title": "The default debris shell",
+    "summary": "24 blocks spawn between radii 23 and 53 with speeds from 4 to 13 units/s.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "gravity-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      },
+      {
+        "standard": "us-ngss",
+        "topic": "gravity-orbits",
+        "code": "HS-PS2-4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "The default shell is born with a spread of speeds that straddles the circular value, so the cloud churns from the first second.",
+      "theory": "A block needs about 8.0 units/s to circle at radius 38 in this field, and escape needs √2 times that, about 11.2 units/s. The spawner hands out radii between 0.6 and 1.4 times 38 and speeds between 0.5 and 1.6 times 8, so some blocks start below circular speed and fall inward while faster ones climb outward. The readout fields closest and farthest track that splitting in real time.",
+      "steps": [
+        "Run for 20 s and watch the shell break up into crossing paths.",
+        "Read avgSpeed, closest and farthest every few seconds.",
+        "Identify blocks that stay near radius 38 and blocks that dive toward the center.",
+        "Reset twice with identical settings and confirm the same pattern repeats."
+      ],
+      "questions": [
+        "Why can a single spawn speed not produce a rigid ring?",
+        "Which readout tells you a block is on its way out of the system?",
+        "Why does the same reset always replay the same churn?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-heavy-attractor-200",
+    "engine": "chaos",
+    "title": "A heavy attractor pulls the shell in",
+    "summary": "At mass 200 the circular speed at radius 38 rises to 14.5 units/s and every block falls inward.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      }
+    ],
+    "params": {
+      "attractorMass": 200,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Raising the attractor mass to 200 raises the circular speed at radius 38 to 14.5 units/s, leaving every spawned block far too slow and the whole shell collapsing inward.",
+      "theory": "Circular speed grows as √M, so quintupling the mass from 60 to 200 multiplies the required speed from 8.0 to 14.5 units/s while the spawned speeds stay between 4 and 12.8. Every block therefore starts below circular speed and swings inward, and the readout closest drops to values under 15. The attractor's rendered sphere also grows, because its radius scales as the cube root of the mass.",
+      "steps": [
+        "Run for 15 s and watch the shell contract toward the center.",
+        "Read closest: it falls well below the spawn radius of 38.",
+        "Read avgSpeed: it rises as blocks fall deeper into the field.",
+        "Reset with mass 60 and compare the two runs block for block."
+      ],
+      "questions": [
+        "Why does a heavier attractor turn the same spawn speeds into an inward fall?",
+        "What spawn speed would hold a block at radius 38 with mass 200?",
+        "Why does the attractor's visual radius grow more slowly than its mass?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-light-attractor-20",
+    "engine": "chaos",
+    "title": "A light attractor lets the shell go",
+    "summary": "At mass 20 the escape speed at radius 38 falls to 6.5 units/s and most blocks leave.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "attractorMass": 20,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Dropping the attractor mass to 20 lowers the escape speed at radius 38 to 6.5 units/s, so most spawned blocks leave the field.",
+      "theory": "Escape speed scales as √M, so the mass-20 field can only hold blocks moving slower than 6.5 units/s at radius 38, while the spawner hands out speeds from 4 to 12.8. Blocks faster than escape coast away at nearly constant speed, and the readout farthest grows without limit. Only the slowest blocks remain bound and drop back toward the center.",
+      "steps": [
+        "Run for 20 s and watch the farthest readout climb past 100.",
+        "Identify the few blocks that remain near the attractor.",
+        "Read avgSpeed: it barely changes because escaping blocks keep their speed.",
+        "Reset with mass 60 and compare how many blocks stayed."
+      ],
+      "questions": [
+        "Which blocks escape first — the fast ones or the slow ones?",
+        "What mass would raise the escape speed above every spawned speed?",
+        "Why do escaping blocks barely slow down?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-nearly-still-spawn-2",
+    "engine": "chaos",
+    "title": "Dropping blocks with almost no speed",
+    "summary": "Spawn speed 2 gives blocks 1 to 3.2 units/s, far below the 8.0 needed to circle.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "projectile-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      },
+      {
+        "standard": "vn-gdpt",
+        "topic": "gravity-and-orbits",
+        "code": "Vật lí 10 · Bài 32"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 2,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Blocks released with 1 to 3.2 units/s cannot circle at radius 38, where 8.0 units/s is needed, so the cloud collapses inward and gains speed as it falls.",
+      "theory": "A block with far less than the circular speed has its spawn point as the farthest point of its path, exactly like a ball dropped from rest. Gravity accelerates it inward, and the readout avgSpeed rises from about 2.3 toward 6 or more as blocks dive deep. The shell implodes, and the closest readout falls to a few units.",
+      "steps": [
+        "Run for 20 s and watch the cloud implode.",
+        "Read closest: it drops far below the spawn radius.",
+        "Read avgSpeed: it climbs well above the spawn value of 2.3.",
+        "Reset with spawnSpeed 8 and compare the implosion with the churn."
+      ],
+      "questions": [
+        "Why do blocks speed up as they fall inward?",
+        "What is the block's speed at the bottom of its dive compared with its spawn speed?",
+        "How does this motion resemble a dropped ball more than an orbit?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-flung-out-spawn-20",
+    "engine": "chaos",
+    "title": "Flinging blocks outward",
+    "summary": "Spawn speed 20 hands out 10 to 32 units/s, above the 11.2 escape speed at radius 38.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "energy",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 20,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "With spawn speed 20 the blocks leave at 10 to 32 units/s, so most start above the 11.2 units/s escape speed and the cloud drains outward.",
+      "theory": "Escape from radius 38 in this field needs 11.2 units/s; a block launched faster departs with positive energy and never returns, keeping nearly all of its speed as it climbs. The slowest spawned blocks still fall back, but the cloud as a whole thins out. The farthest readout runs into the hundreds within a minute.",
+      "steps": [
+        "Run for 20 s and watch the farthest readout race past 200.",
+        "Read avgSpeed: it stays near the spawn value of 23 because escaping blocks barely slow.",
+        "Count the blocks still visible near the attractor after a minute.",
+        "Reset with spawnSpeed 8 and compare the two fates."
+      ],
+      "questions": [
+        "Which spawned blocks stay bound, and what decides it?",
+        "How does the energy of a 20 units/s block compare with its escape energy?",
+        "Why does the cloud thin out rather than reform?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-tight-shell-14",
+    "engine": "chaos",
+    "title": "A tight shell near the attractor",
+    "summary": "Spawn radius 14 puts blocks in a strong field where circular speed is 11 to 17 units/s.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 14,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Blocks spawned at radius 14 sit in a field where the circular speed runs from 11 to 17 units/s, so their 4 to 12.8 units/s spawn speeds leave them all bound and packed close together.",
+      "theory": "The field is twice as strong at radius 14 as at 38, because the pull grows as 1/r², so the required circular speed rises to √(2400/r): 11 units/s at the outer edge of the shell and 17 at the inner edge. Spawned speeds are far below that, so every block swings inward on a tight path and the blocks meet often. Collisions become the dominant event.",
+      "steps": [
+        "Run for 15 s and watch the tight core churn.",
+        "Read closest: blocks repeatedly pass well inside 14.",
+        "Watch for block-on-block contacts in the crowd.",
+        "Reset with spawnRadius 38 and compare the collision rate."
+      ],
+      "questions": [
+        "Why does a smaller spawn radius demand a higher circular speed?",
+        "Why do collisions happen more often in the tight shell?",
+        "What would raising spawnSpeed to 14 do to this crowd?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-wide-shell-60",
+    "engine": "chaos",
+    "title": "A wide shell in a weak field",
+    "summary": "Spawn radius 60 spreads blocks from 36 to 84 units, where circular speed is only 5 to 8 units/s.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 60,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Blocks spawned at radius 60 spread from 36 to 84 units where the circular speed is only 5.4 to 8.2 units/s, so their 4 to 12.8 units/s spawn speeds leave most of them drifting outward.",
+      "theory": "The pull at radius 60 is less than half of its value at 38, and the circular speed falls as 1/√r. Most spawned blocks therefore move faster than their local circular speed and climb away, while a few slow ones drop inward. The readout farthest grows steadily, and collisions become rare because the blocks spread apart.",
+      "steps": [
+        "Run for 20 s and watch the shell expand.",
+        "Read farthest: it passes 100 and keeps going.",
+        "Read avgSpeed: it falls slightly as blocks climb the potential hill.",
+        "Reset with spawnRadius 38 and compare the spread."
+      ],
+      "questions": [
+        "Why do blocks at large radius drift outward at these spawn speeds?",
+        "How does the field strength at radius 60 compare with radius 38?",
+        "What spawn speed would keep a block circling at radius 60?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-weak-gravity-02",
+    "engine": "chaos",
+    "title": "Gravity turned down to 0.2",
+    "summary": "Gravity 0.2 cuts the field fivefold and the escape speed at radius 38 to 5 units/s.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "energy",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 0.2,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "With gravity 0.2 the escape speed at radius 38 falls to about 5 units/s, so nearly every spawned block escapes.",
+      "theory": "The field strength is set by the product of attractor mass and gravity, so gravity 0.2 weakens the pull by a factor of five and the escape speed at radius 38 drops from 11.2 to about 5 units/s. Spawned speeds of 4 to 12.8 are almost all above that, so the cloud disperses. Only the slowest blocks bend back toward the center.",
+      "steps": [
+        "Run for 20 s and watch the farthest readout grow without a turn-back.",
+        "Read avgSpeed: escaping blocks keep most of their speed.",
+        "Reset with gravity 1 and count how many more blocks stay bound.",
+        "Set gravity to 0.5 and find the threshold where the majority stays."
+      ],
+      "questions": [
+        "Why does the escape speed drop by √5 when gravity drops by 5?",
+        "Which parameter pair (mass, gravity) matches the default field?",
+        "How does the field readout change as gravity falls?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-strong-gravity-3",
+    "engine": "chaos",
+    "title": "Gravity cranked to 3",
+    "summary": "Gravity 3 triples the field, raising the circular speed at radius 38 to 13.8 units/s.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 3,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Gravity 3 multiplies the field by three, so the circular speed at radius 38 rises to 13.8 units/s and every block plunges inward.",
+      "theory": "The field strength follows the product of mass and gravity, so gravity 3 acts like tripling the attractor mass: the circular speed at radius 38 climbs from 8.0 to 13.8 units/s and escape from 11.2 to 19.5. Spawned speeds of 4 to 12.8 are all below circular, so blocks fall inward and gain speed, and the readout closest falls steadily.",
+      "steps": [
+        "Run for 15 s and watch the shell fall toward the center.",
+        "Read closest and note how deep the blocks reach.",
+        "Read avgSpeed as blocks accelerate in the strong field.",
+        "Reset with gravity 1 and compare the two runs."
+      ],
+      "questions": [
+        "Why does raising gravity behave exactly like raising the attractor mass here?",
+        "What spawn speed would hold blocks at radius 38 with gravity 3?",
+        "How does the acceleration at radius 38 compare between gravity 1 and 3?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-four-tracers",
+    "engine": "chaos",
+    "title": "Four blocks as tracers",
+    "summary": "With only 4 blocks you can follow each path separately through the same field.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "vn-gdpt",
+        "topic": "gravity-and-orbits",
+        "code": "Vật lí 10 · Bài 32"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 4,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Reducing the count to 4 turns the cloud into four traceable paths, showing that the count changes the crowd but not the physics each block obeys.",
+      "theory": "Blocks feel only the central field and collisions with each other, so removing bodies cannot change any single block's gravity-driven path; it only removes chances to collide. Each of the four blocks follows the same rule: slower than the local circular speed of about 8 units/s at radius 38 means falling inward, faster means climbing out. With few blocks the readout closest and farthest describe single identifiable paths.",
+      "steps": [
+        "Run for 30 s and follow each block's trail individually.",
+        "Classify the four paths: diving, climbing or lingering near the spawn radius.",
+        "Raise debrisCount to 24 and confirm the same three path types appear.",
+        "Compare closest and farthest between the two counts."
+      ],
+      "questions": [
+        "Why does the debris count not change how one block moves between collisions?",
+        "Which path type becomes more common as the count grows?",
+        "What does each block's trail tell you about its energy?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-forty-blocks",
+    "engine": "chaos",
+    "title": "Forty blocks in the same field",
+    "summary": "Raising the count to 40 multiplies the collisions without touching the field.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Raising the count from 24 to 40 fills the same shell with nearly twice as many collision opportunities, while the field and every block's gravity path stay unchanged.",
+      "theory": "The attractor's field depends only on its mass and the distance, so the count cannot change any one block's acceleration; what changes is the rate of block-on-block contacts. The spawned radii and speeds still spread over the same ranges, so the mixture of divers and climbers is the same, but encounters come thick and fast. The readout avgSpeed responds to the extra collisions rather than to gravity.",
+      "steps": [
+        "Run for 20 s and count visible collisions in the crowd.",
+        "Read avgSpeed and watch it respond to contacts.",
+        "Reset with debrisCount 4 and compare the collision rate.",
+        "Confirm the closest and farthest readouts behave similarly in both runs."
+      ],
+      "questions": [
+        "Why does the collision rate scale with the count?",
+        "What stays fixed when the count changes, and why?",
+        "How would you measure the collision rate from the readouts alone?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-small-blocks-08",
+    "engine": "chaos",
+    "title": "Pea-sized debris",
+    "summary": "At size 0.8 the blocks are light, so a hit barely changes a partner's motion.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisSize": 0.8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Blocks of size 0.8 carry about 50 times less mass than size-3 blocks, so their collisions exchange little momentum.",
+      "theory": "A cuboid block's mass grows as the cube of its size, so going from size 3 to size 0.8 divides the mass by about 50, from roughly 27 to 0.5 units. Two light blocks meeting at a given speed exchange little momentum, and small cross-sections make contacts rare. Gravity is unaffected: the field's pull per unit mass is the same for every block, which is why small and large blocks fall identically between collisions.",
+      "steps": [
+        "Run for 20 s and watch how rarely the small blocks touch.",
+        "Read avgSpeed and compare with a default-size run.",
+        "Raise debrisSize to 3 and reset: watch contacts multiply.",
+        "Compare the closest readout in both runs."
+      ],
+      "questions": [
+        "Why does a block's own size not change its gravitational acceleration?",
+        "How does the mass of a block scale with its size?",
+        "What would you change to get frequent collisions with small blocks?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-big-blocks-3",
+    "engine": "chaos",
+    "title": "Boulder-sized debris",
+    "summary": "At size 3 the blocks are heavy and broad, so contacts are frequent and shoving is strong.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisSize": 3,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Blocks of size 3 carry about 27 mass units each, roughly 50 times a size-0.8 block, so collisions move them visibly.",
+      "theory": "Mass scales with the cube of the linear size, and the collision cross-section with its square, so bigger blocks hit harder and more often. When two comparable masses collide they split the momentum change between them, and the readout avgSpeed shifts noticeably after each contact. Their gravitational paths are unchanged, because the field accelerates every block equally regardless of its own mass.",
+      "steps": [
+        "Run for 20 s and watch how often the big blocks meet.",
+        "Read avgSpeed before and after a visible cluster of contacts.",
+        "Reset with debrisSize 0.8 and count contacts over the same interval.",
+        "Watch whether big blocks dive as deeply as small ones — they do, between collisions."
+      ],
+      "questions": [
+        "Why do bigger blocks collide more often?",
+        "Why does a heavy block not fall faster than a light one?",
+        "How does a collision between equal masses differ from one between very unequal masses?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-dead-collisions-01",
+    "engine": "chaos",
+    "title": "Dead collisions at restitution 0.1",
+    "summary": "Blocks that meet at restitution 0.1 lose almost all of their closing speed.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "energy",
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "attractorMass": 150,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 10,
+      "debrisCount": 32,
+      "debrisSize": 2.4,
+      "restitution": 0.1,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "At restitution 0.1 a collision returns only a tenth of the closing speed along the line of impact, so the crowd loses energy at every contact.",
+      "theory": "The restitution coefficient sets the ratio of separation speed to approach speed for two colliding blocks: 0.1 means nearly dead, 1.0 means perfectly elastic. Each contact converts ordered motion into heat-like internal agitation, so the swarm slows and packs together. The field keeps pulling, so the loss shows up as deeper dives rather than as a halt.",
+      "steps": [
+        "Run for 20 s and watch the crowd slow down after contact clusters.",
+        "Read avgSpeed and follow its downward drift.",
+        "Read closest: the swarm packs tighter as it loses speed.",
+        "Raise restitution to 1 and reset to compare."
+      ],
+      "questions": [
+        "Where does the lost kinetic energy go in a real collision like this?",
+        "Why does a low restitution crowd end up denser?",
+        "What would a restitution above 1 do to the swarm's energy?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-elastic-collisions-1",
+    "engine": "chaos",
+    "title": "Springy collisions at restitution 1",
+    "summary": "Elastic contacts return the full closing speed, so the crowd stays energetic.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "energy",
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      },
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "attractorMass": 150,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 10,
+      "debrisCount": 32,
+      "debrisSize": 2.4,
+      "restitution": 1,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "At restitution 1 a collision returns the full closing speed, so the swarm keeps its kinetic energy through repeated contacts.",
+      "theory": "Restitution 1 is the perfectly elastic limit: the separation speed along the line of impact equals the approach speed, and kinetic energy survives the exchange. The blocks rebound off each other the way billiard balls do, and the crowd stays spread out and fast. Compare the avgSpeed drift here with the sagging value at restitution 0.1.",
+      "steps": [
+        "Run for 20 s and watch blocks bounce off each other sharply.",
+        "Read avgSpeed: it holds up much better than at low restitution.",
+        "Watch two blocks exchange speeds in a head-on contact.",
+        "Drop restitution to 0.1 and reset to see the same crowd go quiet."
+      ],
+      "questions": [
+        "What is conserved in a perfectly elastic collision?",
+        "Why does an elastic crowd stay more spread out?",
+        "How does restitution interact with gravity in setting the swarm's fate?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-slow-clock-02",
+    "engine": "chaos",
+    "title": "Slow motion at warp 0.2",
+    "summary": "Time warp 0.2 shows each collision frame by frame.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 0.2
+    },
+    "lesson": {
+      "objective": "Time warp 0.2 slows simulated time fivefold, so a block's dive toward the attractor can be watched in detail without changing its path.",
+      "theory": "The time warp scales simulated time per wall-clock second, leaving accelerations, speeds and trajectories untouched: the same physics plays out five times more slowly. A block falling from radius 38 accelerates at about 1.7 units/s² there, and slow motion lets you see that acceleration build as it approaches. The readouts are unchanged from the warp-1 run at equal simulated times.",
+      "steps": [
+        "Run for 60 s of real time and note how little simulated time passes.",
+        "Watch a single block's trail bend as it falls inward.",
+        "Read avgSpeed and compare with a warp-1 run at the same simulated time.",
+        "Switch to warp 4 and confirm the same pattern plays faster."
+      ],
+      "questions": [
+        "Which quantities change with the time warp, and which do not?",
+        "Why is slow motion useful for watching collisions?",
+        "How would you verify that two warps produce the same trajectory?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-fast-clock-4",
+    "engine": "chaos",
+    "title": "Fast forward at warp 4",
+    "summary": "Time warp 4 compresses minutes of evolution into seconds of viewing.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "Time warp 4 advances simulated time four times faster, so the slow outward climb of escaping blocks becomes visible within seconds.",
+      "theory": "The warp multiplies the simulated time per real second; trajectories and readouts at a given simulated time are identical to the warp-1 run. Blocks that crawl outward at 10 units/s need tens of simulated seconds to leave the scene, and warp 4 turns that wait into a few real seconds. The trade-off is that fast events, like a collision, blur past.",
+      "steps": [
+        "Run for 30 s of real time and note how much simulated time has passed.",
+        "Read farthest and watch it grow quickly as the fast blocks leave.",
+        "Drop the warp to 1 and confirm the same pattern, just slower.",
+        "Return to warp 4 and try to catch a single collision in the act."
+      ],
+      "questions": [
+        "What measurement becomes harder at warp 4?",
+        "How much simulated time passes in one real minute at warp 4?",
+        "When would you choose warp 0.2 instead?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-mass-120",
+    "engine": "chaos",
+    "title": "Doubled mass, faster threshold",
+    "summary": "At mass 120 the circular speed at radius 38 is 11.2 units/s, so the 14 units/s spawn overshoots it.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      }
+    ],
+    "params": {
+      "attractorMass": 120,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 14,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "With attractor mass 120 the circular speed at radius 38 is 11.2 units/s, so spawned speeds of 7 to 22.4 units/s straddle the threshold and split the crowd.",
+      "theory": "Doubling the mass from 60 to 120 raises the circular speed at radius 38 from 8.0 to 11.3 units/s and escape from 11.2 to 15.9. Blocks spawned slower than 11.2 units/s fall inward, blocks faster than 15.9 climb away, and the middle band swings on wide ellipses. One spawn setting now produces all three behaviours at once.",
+      "steps": [
+        "Run for 20 s and watch the crowd split into divers, climbers and orbiters.",
+        "Read closest and farthest to quantify both tails.",
+        "Read avgSpeed and compare with the spawn value of 16.",
+        "Reset with mass 60 at the same spawn speed and see the balance shift outward."
+      ],
+      "questions": [
+        "Which spawn speeds stay bound at mass 120?",
+        "How do the circular and escape speeds scale between mass 60 and 120?",
+        "Why does one spawn setting produce three different fates?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-speed-12-mixed",
+    "engine": "chaos",
+    "title": "Spawn speed 12: the mixed crowd",
+    "summary": "Speeds from 6 to 19.2 units/s straddle both the 8.0 circular and 11.2 escape speeds.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "energy",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "us-ngss",
+        "topic": "energy",
+        "code": "HS-PS3-2"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 12,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "A spawn speed of 12 hands out 6 to 19.2 units/s, so the crowd splits into a bound group that swings inward and a free group that climbs away.",
+      "theory": "At radius 38 the field demands 8.0 units/s for a circle and 11.2 for escape. Blocks below 11.2 units/s are bound and dive inward, gaining speed as they fall; blocks above leave with nearly constant speed. The readout farthest grows as the free group departs, while closest marks the dives of the bound group.",
+      "steps": [
+        "Run for 20 s and watch the crowd separate into two streams.",
+        "Read farthest: it grows steadily as escapees depart.",
+        "Read closest: bound blocks dive well inside 38.",
+        "Lower spawnSpeed to 8 and see whether any block still escapes."
+      ],
+      "questions": [
+        "What single number decides whether a spawned block escapes?",
+        "Why do the escaping blocks keep their speed while the bound ones speed up?",
+        "How would you tune spawnSpeed so that nobody escapes?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-speed-6-inward",
+    "engine": "chaos",
+    "title": "Spawn speed 6: everyone falls",
+    "summary": "Speeds from 3 to 9.6 units/s sit below the 11.2 escape speed, so all blocks stay bound.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "vn-gdpt",
+        "topic": "gravity-and-orbits",
+        "code": "Vật lí 10 · Bài 32"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 6,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "With spawn speed 6 the blocks leave at 3 to 9.6 units/s, all below the 11.2 units/s escape speed, so nobody escapes and the cloud dives and churns inward.",
+      "theory": "Every spawned block is bound, because even the fastest is below the escape speed at radius 38. Most are also below the 8.0 units/s circular speed, so their spawn points are the far ends of their paths and they swing inward. The readout closest keeps falling until collisions and the crowded core take over.",
+      "steps": [
+        "Run for 20 s and confirm the farthest readout stays moderate.",
+        "Read closest: blocks repeatedly reach deep inside the shell.",
+        "Watch avgSpeed rise as blocks fall and collide.",
+        "Reset with spawnSpeed 12 and check whether any block escapes now."
+      ],
+      "questions": [
+        "Why can no block escape at this spawn speed?",
+        "What happens to a block's speed as it falls inward?",
+        "How does the crowd's fate differ from the spawn-12 run?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-speed-9-spread",
+    "engine": "chaos",
+    "title": "Spawn speed 9: just above circular",
+    "summary": "Speeds from 4.5 to 14.4 units/s cluster around the 8.0 circular speed but some top 11.2.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 9,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "A spawn speed of 9 puts most blocks near the 8.0 units/s circular speed of radius 38, with the fastest few above the 11.2 escape speed.",
+      "theory": "Blocks spawned near their local circular speed stay close to their spawn radius at first, which is why the crowd holds together longer than at spawn 6 or 12. The spread of radii from 23 to 53 also matters: a block at radius 53 needs only 6.7 units/s to circle, so a 9 units/s block there climbs, while the same speed at radius 23 falls short of the 10.3 needed. Position and speed jointly set each block's fate.",
+      "steps": [
+        "Run for 20 s and watch how long the crowd holds its shell.",
+        "Track one block near the outer edge and one near the inner edge.",
+        "Read closest and farthest to measure the spread after 20 s.",
+        "Reset with spawnSpeed 8 and compare the holding time."
+      ],
+      "questions": [
+        "Why does the same spawn speed behave differently at different radii?",
+        "Which blocks escape from this configuration?",
+        "What spawn speed would hold the shell together longest?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-speed-10-threshold",
+    "engine": "chaos",
+    "title": "Spawn speed 10: mostly outbound",
+    "summary": "Speeds from 5 to 16 units/s put most blocks above the 11.2 escape speed.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 10,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "At spawn speed 10 the handed-out speeds of 5 to 16 units/s leave most blocks above the 11.2 units/s escape threshold at radius 38.",
+      "theory": "The escape speed is the boundary: a block above it departs with positive energy, and one below stays bound. With a spawn speed of 10, roughly the upper half of the crowd escapes while the lower half dives. Comparing runs at 8, 9, 10 and 12 maps the transition from a closed cloud to an open one.",
+      "steps": [
+        "Run for 20 s and read farthest to measure the outbound stream.",
+        "Count how many blocks remain within the original shell.",
+        "Reset at spawnSpeed 9 and repeat the count.",
+        "Build a small table of escape fraction against spawn speed."
+      ],
+      "questions": [
+        "Where exactly does the escape fraction cross one half?",
+        "Why is the boundary a speed and not a radius?",
+        "How does raising attractorMass move that boundary?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-weak-center-20-slow",
+    "engine": "chaos",
+    "title": "A weak center with slow blocks",
+    "summary": "Mass 20 with spawn speed 4 keeps every block below the 6.5 escape speed.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "attractorMass": 20,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 4,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "With attractor mass 20 and spawn speed 4, blocks leave at 2 to 6.4 units/s, below the 6.5 units/s escape speed, so the whole crowd stays bound in a weak field.",
+      "theory": "The mass-20 field holds blocks slower than 6.5 units/s at radius 38, and the slow spawn keeps everyone inside that limit. The circular speed there is only 4.6 units/s, so blocks near the middle of the spread circle lazily while slower ones drop inward. The crowd evolves slowly because both the field and the speeds are small.",
+      "steps": [
+        "Run for 30 s and watch the lazy drift of the crowd.",
+        "Read avgSpeed: it stays in the low single digits.",
+        "Check that no block runs away: farthest grows slowly and turns back.",
+        "Raise spawnSpeed to 8 with the same mass and watch escapees appear."
+      ],
+      "questions": [
+        "Why does a weak field with slow blocks still keep everything bound?",
+        "What spawn speed would start to leak blocks in this field?",
+        "How does the time to cross the scene compare with the default run?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-tight-fast-core",
+    "engine": "chaos",
+    "title": "A tight, fast core",
+    "summary": "Radius 24, speed 12 and size 1 pack 24 small blocks into a hot core.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      },
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "attractorMass": 80,
+      "gravity": 1,
+      "spawnRadius": 24,
+      "spawnSpeed": 12,
+      "debrisSize": 1,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Blocks spawned at radius 24 with speeds 6 to 19.2 units/s face a field demanding 9.8 to 14.9 units/s to circle, so the core heats up with fast crossings and frequent contacts.",
+      "theory": "The mass-80 field at radius 24 is strong: circular speed runs from 9.8 units/s at the shell's outer edge to 14.9 at its inner edge. Spawned speeds straddle that range, so blocks dive past each other in both directions and the small size keeps the cross-section low but the density high. This is the regime where collisions, not gravity, dominate the block-to-block bookkeeping.",
+      "steps": [
+        "Run for 20 s and watch the fast criss-crossing inside the core.",
+        "Read avgSpeed: it sits well above the default run's value.",
+        "Count contacts over 10 s of simulated time.",
+        "Reset with debrisSize 2.5 and see the collision rate jump."
+      ],
+      "questions": [
+        "Why does a small spawn radius raise the circular speed?",
+        "What sets the collision rate in this core?",
+        "How would you cool this crowd down?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-mass-versus-gravity",
+    "engine": "chaos",
+    "title": "Mass 120 at gravity 0.5",
+    "summary": "Two parameter pairs with the same product produce the same field and the same run.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      }
+    ],
+    "params": {
+      "attractorMass": 120,
+      "gravity": 0.5,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Attractor mass 120 with gravity 0.5 gives the same field as mass 60 with gravity 1, so every readout matches the default run.",
+      "theory": "The field strength follows the product of attractor mass and gravity, and 120 × 0.5 = 60 × 1, so the acceleration at any point is identical. Circular and escape speeds match, and the whole evolution replays the default. The two pairs differ only in the attractor's rendered radius, which tracks the mass alone.",
+      "steps": [
+        "Run for 20 s and record closest, farthest and avgSpeed.",
+        "Reset to mass 60 with gravity 1 and run again.",
+        "Compare the two readout histories value by value.",
+        "Spot the one visible difference: the attractor's sphere size."
+      ],
+      "questions": [
+        "Which slider pairs reproduce the default field?",
+        "Why does the visual size of the attractor break the tie between pairs?",
+        "What other product values are reachable with both sliders?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-mixed-sizes",
+    "engine": "chaos",
+    "title": "Forty small blocks in a strong field",
+    "summary": "Mass 100, radius 30, speed 12 and size 1 fill the core with light, fast traffic.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "forces-and-motion",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 100,
+      "gravity": 1,
+      "spawnRadius": 30,
+      "spawnSpeed": 12,
+      "debrisSize": 1,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Forty light blocks in the mass-100 field at radius 30 — where circular speed runs from 9.8 to 14.9 units/s — produce dense, fast traffic with many small-angle contacts.",
+      "theory": "The mass-100 field raises the circular speed at radius 30's shell edges to 9.8–14.9 units/s, and spawn speeds of 6 to 19.2 straddle it. Small blocks of size 1 carry little mass, so even frequent contacts barely change their paths, and the crowd behaves like a hot gas in a central field. The readout avgSpeed stays high because gravity and elastic-ish contacts both keep the blocks moving.",
+      "steps": [
+        "Run for 20 s and watch the dense traffic inside the shell.",
+        "Read avgSpeed and compare with a 10-block run of the same sizes.",
+        "Watch whether the crowd spreads or contracts over a minute.",
+        "Raise debrisSize to 2.5 and observe how contacts start to matter."
+      ],
+      "questions": [
+        "Why do light-block collisions barely change the traffic?",
+        "What happens to the crowd's spread over time and why?",
+        "How does the count affect the collision rate here?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-collapse-plunge",
+    "engine": "chaos",
+    "title": "Total collapse at mass 200",
+    "summary": "Mass 200 with spawn radius 20 and speed 4 drops blocks into a field needing 16.9 to 25.8 units/s.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      }
+    ],
+    "params": {
+      "attractorMass": 200,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 4,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Blocks released at radius 12 to 28 with 2 to 6.4 units/s face circular speeds of 16.9 to 25.8 units/s, so the configuration collapses hard and fast.",
+      "theory": "The mass-200 field is overpowering for these speeds: even the fastest block carries about a third of the circular speed at its spawn point. Every block therefore dives, gaining speed all the way in, and the closest readout crashes toward single digits. Collisions in the collapsing core are the main way blocks avoid falling straight through.",
+      "steps": [
+        "Run for 15 s and watch the implosion.",
+        "Read closest: it falls to a few units.",
+        "Read avgSpeed: it rises far above the spawn value of 4.6.",
+        "Reset with spawnSpeed 12 and see whether any block survives at radius 20."
+      ],
+      "questions": [
+        "Why does every block dive regardless of its spawn direction?",
+        "Where does a diving block's speed come from?",
+        "What spawn speed would balance this field at radius 20?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-heavy-wide-150",
+    "engine": "chaos",
+    "title": "Mass 150 on a wide shell",
+    "summary": "Radius 50 with speed 12 in a mass-150 field mixes deep dives with wide climbs.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 150,
+      "gravity": 1,
+      "spawnRadius": 50,
+      "spawnSpeed": 12,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Blocks spawned from 30 to 70 units with 6 to 19.2 units/s face circular speeds of 9.3 to 14.6 units/s in the mass-150 field, so the crowd both dives and climbs.",
+      "theory": "The mass-150 field at radius 50 demands 11.0 units/s to circle, with the shell edges needing 14.1 (inner) and 9.3 (outer). Spawned speeds straddle all of these, so some blocks fall inward while others coast outward, and the fastest climb past the escape threshold of about 13.1 at the outer edge. The readout farthest separates the climbers from the returners within half a minute.",
+      "steps": [
+        "Run for 20 s and watch the crowd split.",
+        "Read farthest to identify blocks on escape trajectories.",
+        "Read closest to see how deep the divers reach.",
+        "Reset with spawnSpeed 8 and check whether the outbound stream disappears."
+      ],
+      "questions": [
+        "Why does the outer edge of the shell need a lower circular speed?",
+        "Which spawned blocks escape here?",
+        "How would you make the whole crowd dive?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-outflow-60-11",
+    "engine": "chaos",
+    "title": "Outflow from a wide, fast shell",
+    "summary": "Radius 60 with speed 11 hands out speeds up to 17.6 against an 11.5 escape speed.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "energy",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 60,
+      "spawnSpeed": 11,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Blocks spawned from 36 to 84 units at 5.5 to 17.6 units/s mostly exceed both the local circular speed of 8.2 and the 11.5 escape speed, so the shell drains outward.",
+      "theory": "At radius 60 the field is weak — the circular speed is 8.2 units/s and escape needs 11.5 — while the spawn hands out speeds centred on 11. Most blocks therefore start with positive energy and leave, barely slowing as they go. The few slower blocks drop inward and swing back out on long ellipses.",
+      "steps": [
+        "Run for 20 s and watch the farthest readout race outward.",
+        "Read avgSpeed: it stays high because escapees barely slow.",
+        "Count the blocks that return inward.",
+        "Reset with spawnRadius 38 and compare the drainage."
+      ],
+      "questions": [
+        "Why does a wide shell make escape easier at fixed spawn speed?",
+        "Which blocks return, and what bounds their climb?",
+        "How would you close this system?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-dense-core-40-14",
+    "engine": "chaos",
+    "title": "A dense core at radius 14",
+    "summary": "Mass 40 with radius 14 and speed 12 balances near the local circular speeds of 9 to 14.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 40,
+      "gravity": 1,
+      "spawnRadius": 14,
+      "spawnSpeed": 12,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "In the mass-40 field, blocks spawned at 8.4 to 19.6 units with speeds 6 to 19.2 units/s sit near the local circular speeds of 9.0 to 13.8, so the core churns without flying apart.",
+      "theory": "The mass-40 field at radius 14 is strong but not overwhelming: circular speed runs from 13.8 at the inner edge to 9.0 at the outer edge, and escape is √2 higher. Spawned speeds bracket those values, so blocks trade places across the core, diving and climbing in a dense, self-colliding mix. The readout closest dips regularly as blocks pass near the attractor.",
+      "steps": [
+        "Run for 20 s and watch the dense churn near the attractor.",
+        "Read closest and farthest to measure the core's breathing.",
+        "Watch a collision and how little the crowd's average speed changes.",
+        "Reset with spawnRadius 38 and compare the density of events."
+      ],
+      "questions": [
+        "Why does a smaller shell raise the range of circular speeds?",
+        "What keeps this core from dispersing?",
+        "How does the event density compare with the default shell?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-mass-10-drift",
+    "engine": "chaos",
+    "title": "A barely-there attractor",
+    "summary": "At mass 10 the escape speed at radius 38 is 4.6 units/s and slow blocks still leak away.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy",
+      "gravity-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      },
+      {
+        "standard": "us-ngss",
+        "topic": "gravity-orbits",
+        "code": "HS-PS2-4"
+      }
+    ],
+    "params": {
+      "attractorMass": 10,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 3,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "With attractor mass 10 and spawn speed 3, blocks leave at 1.5 to 4.8 units/s, and even these slow blocks mostly exceed the 4.6 units/s escape speed.",
+      "theory": "The mass-10 field holds only blocks slower than 4.6 units/s at radius 38, where the circular speed is 3.2. The spawn spread straddles that line, so some blocks creep along wide, slow orbits while the rest drift away almost linearly. The scene becomes a study in slow escape rather than in churning.",
+      "steps": [
+        "Run for 30 s and watch the slow outward drift.",
+        "Read farthest: it grows steadily.",
+        "Identify any block that stays near radius 38.",
+        "Raise spawnSpeed to 6 and confirm the leak becomes a flood."
+      ],
+      "questions": [
+        "Why do even slow blocks escape a weak field?",
+        "What would hold a block at radius 38 in this field?",
+        "How does the drift speed compare with the escape speed?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-speed-13-escape",
+    "engine": "chaos",
+    "title": "Spawn speed 13: a leaking shell",
+    "summary": "Speeds from 6.5 to 20.8 units/s put nearly every block above the 11.2 escape speed.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 13,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "With spawn speed 13 the handed-out speeds of 6.5 to 20.8 units/s leave almost the whole crowd above the 11.2 units/s escape speed at radius 38.",
+      "theory": "Escape is a threshold in speed: blocks above it depart with positive energy and never return, and at spawn 13 only the slowest tail stays bound. The scene empties from the outside in, and the readout farthest grows without a turning point. Comparing 10, 12 and 13 shows the escape fraction saturating toward one.",
+      "steps": [
+        "Run for 20 s and watch the shell empty.",
+        "Read farthest as the escapees depart.",
+        "Count the survivors and repeat at spawnSpeed 12 and 10.",
+        "Decide from the table which spawn speed empties the shell within 20 s."
+      ],
+      "questions": [
+        "Why does the escape fraction saturate rather than grow smoothly?",
+        "What keeps the last few blocks bound?",
+        "How does raising attractorMass at fixed spawn speed close the system?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-upward-kick",
+    "engine": "chaos",
+    "title": "The hidden upward kick",
+    "summary": "Every block is spawned with an upward push of 0.35 times its speed, so the cloud rides above the plane.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "projectile-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "projectile-motion",
+        "code": "3.4.1.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 0.2
+    },
+    "lesson": {
+      "objective": "Every block receives an upward velocity component of 0.35 times its speed at spawn, so the cloud starts above the equatorial plane and rises before gravity bends it back.",
+      "theory": "The spawner adds a systematic vertical push of 0.35 × spawn speed to each block, on top of its tangential motion, which is why the average vertical velocity is positive and the cloud sits displaced from the plane at spawn. In slow motion you can watch the whole cloud climb, decelerate, and fall back as the central field pulls it down — projectile motion on a planetary scale. The tangential component, meanwhile, decides whether each block dives or climbs radially.",
+      "steps": [
+        "Run at warp 0.2 and watch the cloud rise away from the equatorial plane.",
+        "Follow one block: it climbs, slows and falls back while still moving sideways.",
+        "Raise spawnSpeed to 16 and confirm the kick grows with it.",
+        "Reset and check that the pattern repeats exactly."
+      ],
+      "questions": [
+        "Why does every block share the same upward push?",
+        "How does the vertical motion resemble a thrown ball's arc?",
+        "What would remove the systematic rise from the cloud?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-mass-90-ring-30",
+    "engine": "chaos",
+    "title": "Thirty blocks on a mid shell",
+    "summary": "Mass 90, radius 30 and speed 11 keep a dense crowd of divers and orbiters.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 90,
+      "gravity": 1,
+      "spawnRadius": 30,
+      "spawnSpeed": 11,
+      "debrisCount": 30,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Thirty blocks spawned from 18 to 42 units at 5.5 to 17.6 units/s face circular speeds of 9.3 to 14.1 in the mass-90 field, so the crowd stays crowded and busy.",
+      "theory": "The mass-90 field at radius 30 demands about 11.0 units/s to circle, and the spawn hands out speeds centred on that value, so many blocks linger near their spawn radii before encounters scatter them. The innermost blocks need up to 14.1 and dive; the outermost need only 9.3 and climb. With 30 blocks the encounters come fast enough to keep reshuffling the crowd.",
+      "steps": [
+        "Run for 20 s and watch the busy mid-shell traffic.",
+        "Read closest and farthest every few seconds.",
+        "Count visible contacts over 10 s.",
+        "Reset with debrisCount 10 and compare the reshuffling rate."
+      ],
+      "questions": [
+        "Why do blocks near the local circular speed linger longest?",
+        "How does the count change the pace of the churn?",
+        "Which readout would show the crowd heating up?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-mass-200-rim-60",
+    "engine": "chaos",
+    "title": "A heavy field at a far rim",
+    "summary": "Mass 200 at radius 60 demands 14.9 units/s to circle, and 8 units/s is not enough.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      }
+    ],
+    "params": {
+      "attractorMass": 200,
+      "gravity": 1,
+      "spawnRadius": 60,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Blocks spawned at 36 to 84 units with 4 to 12.8 units/s face circular speeds of 9.8 to 14.9 in the mass-200 field, so even the far rim falls inward.",
+      "theory": "The mass-200 field keeps its grip far out: at radius 60 the circular speed is 11.5 units/s, still above every spawned speed. All blocks therefore start below the local circular pace and swing inward, trading altitude for speed as they go. The readout closest shows the dives reaching deep inside the shell, and avgSpeed climbing as blocks fall.",
+      "steps": [
+        "Run for 20 s and watch the far rim fall toward the center.",
+        "Read avgSpeed as blocks accelerate inward.",
+        "Read closest to see how deep the dives reach.",
+        "Reset with attractorMass 60 and watch the same rim drift outward instead."
+      ],
+      "questions": [
+        "Why does a heavy field dominate even at large radius?",
+        "What spawn speed would hold a block at radius 60 with mass 200?",
+        "How does the fall inward resemble the plunge experiments at small radius?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-g2-speed-12",
+    "engine": "chaos",
+    "title": "Gravity 2 with a fast spawn",
+    "summary": "Doubling gravity raises the circular speed at radius 38 to 11.2 and turns escapees into divers.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 2,
+      "spawnRadius": 38,
+      "spawnSpeed": 12,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "With gravity 2 the escape speed at radius 38 rises to 15.9 units/s, so the spawn-12 crowd that leaked away at gravity 1 now stays bound and dives.",
+      "theory": "The field scales with the product of mass and gravity, so gravity 2 doubles the acceleration everywhere and lifts both the circular speed (8.0 to 11.2 units/s) and the escape speed (11.2 to 15.9). Spawned speeds of 6 to 19.2 now straddle the new escape line instead of clearing it easily. The same crowd that drained outward at gravity 1 becomes a diving, colliding swarm here.",
+      "steps": [
+        "Run for 20 s and watch the crowd stay bound and dive inward.",
+        "Read closest: the dives reach far inside the shell.",
+        "Reset with gravity 1 and compare the escape fraction.",
+        "Find the gravity value between 1 and 2 where the leak just stops."
+      ],
+      "questions": [
+        "How do the circular and escape speeds scale with gravity?",
+        "Why does the same spawn speed change from escaping to diving?",
+        "What product of mass and gravity would reproduce this field another way?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-size-versus-count",
+    "engine": "chaos",
+    "title": "Ten big blocks versus many small ones",
+    "summary": "Size sets the mass and reach of each block; the count sets how many meetings happen.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisSize": 3,
+      "debrisCount": 10,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Ten size-3 blocks carry the same total mass as about 150 size-0.8 blocks but collide far less often, showing that size and count shape the crowd in different ways.",
+      "theory": "A block's mass grows as the cube of its size, so ten size-3 blocks total roughly 270 mass units — and splitting that same volume into size-0.8 blocks keeps the mass but spreads it over hundreds of blocks. The small crowd collides far more often and exchanges far less per contact, while the field accelerates each block the same way regardless of its own mass. Big blocks hit hard and rarely; small blocks hit softly and often. The readout avgSpeed responds to the energy exchanged per contact, which scales with mass.",
+      "steps": [
+        "Run for 20 s with ten size-3 blocks and count contacts.",
+        "Read avgSpeed and note the jumps after contacts.",
+        "Reset to 40 blocks of size 0.8 and repeat both measurements.",
+        "Compare total momentum shuffled per second in the two crowds."
+      ],
+      "questions": [
+        "Why does a bigger block exchange more momentum per contact?",
+        "Which crowd changes its average speed faster, and why?",
+        "Why does neither block's gravity path depend on its own size?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-size-small-count-large",
+    "engine": "chaos",
+    "title": "Forty pebbles in the shell",
+    "summary": "Size 0.8 with count 40 makes a swarm whose contacts are frequent but feeble.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "forces-and-motion",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      },
+      {
+        "standard": "vn-gdpt",
+        "topic": "gravity-and-orbits",
+        "code": "Vật lí 10 · Bài 32"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisSize": 0.8,
+      "debrisCount": 40,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Forty size-0.8 blocks collide often but exchange little momentum each time, so the swarm's statistics move slowly even as its members scurry.",
+      "theory": "Each pebble carries about 0.5 mass units, so a contact between two of them shuffles about 50 times less momentum than a collision between two size-3 boulders. Gravity still moves every pebble identically, because the field's pull per unit mass ignores the pebble's own mass. The result is a lively-looking crowd whose average speed drifts only slowly.",
+      "steps": [
+        "Run for 20 s and count the frequent small contacts.",
+        "Read avgSpeed and confirm it drifts rather than jumps.",
+        "Reset with debrisSize 3 and the same count, then compare.",
+        "Watch whether pebbles dive as deeply as boulders between contacts."
+      ],
+      "questions": [
+        "Why do many weak contacts change less than a few strong ones?",
+        "What does the pebbles' equal dive depth tell you about gravity?",
+        "How would you design a crowd that both collides often and exchanges a lot?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-hold-the-band",
+    "engine": "chaos",
+    "title": "Hold the band for thirty seconds",
+    "summary": "Tune mass, radius and speed so closest and farthest stay near the spawn radius.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Several combinations of mass, radius and speed can hold the crowd near its spawn band, because the requirement is that spawn speeds sit near the local circular speed √(GM_field/r).",
+      "theory": "A block lingers near its spawn radius when its speed matches the local circular speed: 8.0 units/s at radius 38 for the default field, 11.2 at radius 38 for mass 120, 7.3 at radius 45 for mass 60. Because the spawner spreads radii by ±40% and speeds by +60%/−50%, the band always breathes a little; the design task is to centre the spread, not to eliminate it. Collisions and the slight upward kick widen the band over time.",
+      "steps": [
+        "Start from the defaults and read closest and farthest after 30 s.",
+        "Adjust spawnSpeed by one unit at a time and find the value with the tightest band.",
+        "Try a heavier attractor with a higher spawn speed and compare.",
+        "State two different (mass, radius, speed) combinations that both hold the band."
+      ],
+      "questions": [
+        "Why is more than one combination a valid answer?",
+        "What stops the band from ever being perfectly tight?",
+        "How does the upward kick show up in your measurements?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-maximize-collisions",
+    "engine": "chaos",
+    "title": "Design a collision storm",
+    "summary": "Crowd a heavy field with big, springy blocks and count the contacts.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "forces-and-motion",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "attractorMass": 200,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 4,
+      "debrisCount": 40,
+      "debrisSize": 2.4,
+      "restitution": 1,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Collisions peak when many large blocks are packed into a strong field with speeds far below the local circular speed, and the design has several valid variants.",
+      "theory": "The collision rate rises with the count, the block cross-section (which grows as size²), and the crowding; a strong field with slow spawn speeds forces everyone into the same small volume. Restitution 1 keeps the blocks energetic after each contact, so the storm sustains itself instead of dying out. Any design that raises density and cross-section together works, which is why the task has many correct answers.",
+      "steps": [
+        "Run the preset for 20 s and count contacts.",
+        "Increase the count to the maximum and re-count.",
+        "Shrink the spawn radius and observe the density rise.",
+        "Compare a restitution-1 run with a restitution-0.1 run of the same geometry."
+      ],
+      "questions": [
+        "Which change raised the collision rate most, and why?",
+        "Why does restitution 1 sustain the storm longer?",
+        "What trade-off does a very small spawn radius introduce?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-keep-everything-bound",
+    "engine": "chaos",
+    "title": "Keep every block bound",
+    "summary": "A heavy field with modest speeds holds all 24 blocks inside radius 60.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "energy",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      }
+    ],
+    "params": {
+      "attractorMass": 200,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Keeping the farthest readout under 60 for a full minute requires every spawned speed to sit below the escape speed, and several mass-speed pairs achieve it.",
+      "theory": "A block escapes when its speed exceeds √2 times the local circular speed; at radius 38 the mass-200 field sets that limit at 20.5 units/s, far above the spawned 4 to 12.8. Slower fields can also hold the crowd if the spawn speed is cut: mass 60 with spawn speed 6 keeps the fastest block below its 11.2 limit. The valid designs all share one rule — fastest spawned speed below the escape speed at the innermost spawn radius.",
+      "steps": [
+        "Run the preset for 60 s and record the maximum of farthest.",
+        "Try mass 60 with spawnSpeed 6 and repeat the measurement.",
+        "Try mass 120 with spawnSpeed 8 and check the bound holds.",
+        "Identify which design keeps farthest lowest, and why."
+      ],
+      "questions": [
+        "Why is the innermost spawn radius the binding constraint?",
+        "What happens to a design that leaves one block above escape?",
+        "How does raising the count affect the bound?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-minimize-closest",
+    "engine": "chaos",
+    "title": "Minimise the closest approach",
+    "summary": "Push the closest readout as low as it will go without losing the crowd.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      },
+      {
+        "standard": "vn-gdpt",
+        "topic": "gravity-and-orbits",
+        "code": "Vật lí 10 · Bài 32"
+      }
+    ],
+    "params": {
+      "attractorMass": 200,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 2,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "The closest readout falls lowest when blocks start slow in a strong field, because they fall deepest before their sideways motion turns the dive around.",
+      "theory": "A block's dive ends where its remaining tangential motion balances the pull; the less speed it starts with and the stronger the field, the deeper it reaches before turning back. With mass 200 and spawn speed 2, blocks released at radius 12 to 28 carry a tenth of the local circular speed, so they fall nearly radially toward the center. Collisions deflect some dives, which is why the minimum is a distribution, not a single number.",
+      "steps": [
+        "Run the preset and read the lowest value closest reaches.",
+        "Try spawnSpeed 4 with the same mass and compare the minimum.",
+        "Try mass 150 with spawnSpeed 2 and compare again.",
+        "Decide which change — mass or spawn speed — moved the minimum more."
+      ],
+      "questions": [
+        "Why does a slow start produce a deeper dive?",
+        "How do collisions affect the minimum closest value?",
+        "Why is there more than one design that reaches a similar minimum?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-most-dissipative",
+    "engine": "chaos",
+    "title": "The most dissipative crowd",
+    "summary": "Low restitution, small radius and modest speeds drain the swarm fastest.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "energy",
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      },
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "attractorMass": 150,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 10,
+      "debrisCount": 40,
+      "debrisSize": 2.4,
+      "restitution": 0.1,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Energy drains fastest when restitution is near zero and collisions are frequent, so the readout avgSpeed sags within seconds.",
+      "theory": "Each collision at restitution 0.1 returns a tenth of the closing speed, so most of the relative kinetic energy leaves the blocks at every contact. The rate of loss is set by the collision frequency, which rises with count, size and crowding. Gravity keeps feeding speed back as blocks fall, so the crowd reaches a slow, dense, grinding state rather than stopping.",
+      "steps": [
+        "Run for 20 s and follow avgSpeed downward.",
+        "Reset with restitution 1 and compare the drift.",
+        "Drop the count to 10 and see the drain slow.",
+        "Rank the three runs by how fast avgSpeed falls."
+      ],
+      "questions": [
+        "Where does the lost kinetic energy go in a real swarm?",
+        "Which change slowed the drain most?",
+        "Why does gravity prevent the crowd from ever stopping?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-most-elastic",
+    "engine": "chaos",
+    "title": "The bounciest crowd",
+    "summary": "Restitution 1 in a tight shell keeps the swarm hot for minutes.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "energy",
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      },
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "attractorMass": 150,
+      "gravity": 1,
+      "spawnRadius": 14,
+      "spawnSpeed": 12,
+      "debrisCount": 40,
+      "debrisSize": 2.4,
+      "restitution": 1,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "With restitution 1 the swarm's kinetic energy survives every contact, so the readout avgSpeed holds up in a tight, busy shell.",
+      "theory": "Perfectly elastic collisions return the full closing speed along the line of impact, so the only way the crowd loses energy is by climbing out of the field's potential well and regaining it on the way down. A tight shell at radius 14 keeps the blocks in the strong-field region where speed changes are large, so the traffic stays hot. The contrast with the restitution-0.1 run is visible in the avgSpeed history.",
+      "steps": [
+        "Run for 20 s and watch the rapid, sharp rebounds.",
+        "Read avgSpeed and confirm it stays near its initial level.",
+        "Reset with restitution 0.1 and compare the histories.",
+        "Watch two blocks exchange speeds in a head-on contact."
+      ],
+      "questions": [
+        "What is conserved in each elastic contact?",
+        "Why does the crowd stay spread out instead of packing?",
+        "How does the field still shape the crowd between contacts?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-overpowered-field",
+    "engine": "chaos",
+    "title": "An overpowered field",
+    "summary": "Mass 200 at radius 20 with speed 12 still drags every block in.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      }
+    ],
+    "params": {
+      "attractorMass": 200,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 12,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Even with a fast spawn, the mass-200 field at radius 20 demands 16.9 to 25.8 units/s to circle, so all 24 blocks end up diving.",
+      "theory": "The spawned speeds of 6 to 19.2 units/s top out below the 16.9 units/s needed at the shell's outer edge, so every block starts below the local circular pace. The strongest field the sliders allow therefore turns even a fast spawn into an implosion. The readout closest collapses and avgSpeed rises as gravitational potential energy converts to motion.",
+      "steps": [
+        "Run for 15 s and watch the whole shell dive.",
+        "Read closest and avgSpeed as the implosion proceeds.",
+        "Reset with attractorMass 100 and the same spawn and check whether any block survives at radius 20.",
+        "Find the highest spawn speed that still leaves the crowd bound here."
+      ],
+      "questions": [
+        "Why can no spawn speed on the slider hold this configuration?",
+        "What would you change first to stabilise it?",
+        "How does the outcome differ from the mass-60 field at the same spawn?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-underpowered-field",
+    "engine": "chaos",
+    "title": "An underpowered field",
+    "summary": "Mass 10 at gravity 0.5 with radius 60 and speed 4 lets everything drift off.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "energy",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      }
+    ],
+    "params": {
+      "attractorMass": 10,
+      "gravity": 0.5,
+      "spawnRadius": 60,
+      "spawnSpeed": 4,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "In the mass-10-at-gravity-0.5 field the escape speed at radius 60 is only 2.6 units/s, so blocks spawned at 2 to 6.4 units/s almost all leave.",
+      "theory": "The weakest field the sliders allow — the product of mass and gravity is 5 — holds only the slowest blocks: escape from radius 60 needs 2.6 units/s, and even the circular speed there is just 1.8. Spawned speeds exceed both, so the crowd disperses at nearly constant speed, and the readout farthest grows steadily. The scene is the mirror image of the overpowered run.",
+      "steps": [
+        "Run for 30 s and watch the farthest readout climb.",
+        "Read avgSpeed: escaping blocks barely slow.",
+        "Count the blocks that remain within the original shell after a minute.",
+        "Double the attractor mass and see whether the drift turns around."
+      ],
+      "questions": [
+        "Why do escaping blocks keep nearly all their speed?",
+        "What product of mass and gravity would start to hold this crowd?",
+        "How does the outcome compare with the overpowered run?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-balanced-90-30-11",
+    "engine": "chaos",
+    "title": "A long-lived churning cloud",
+    "summary": "Mass 90, radius 30 and speed 11 keep 30 blocks busy without emptying the scene.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 90,
+      "gravity": 1,
+      "spawnRadius": 30,
+      "spawnSpeed": 11,
+      "debrisCount": 30,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "With mass 90, radius 30 and speed 11, most blocks start near the local circular speeds of 9.3 to 14.1 units/s, so the crowd churns in place instead of draining or imploding.",
+      "theory": "A configuration survives longest when spawn speeds bracket the local circular speed: blocks slightly above it climb and fall back, blocks slightly below dive and rise, and the two streams keep crossing. The 30-block count supplies enough encounters to scatter paths without packing the core. The band breathes over tens of seconds as collisions and the upward kick shift speeds.",
+      "steps": [
+        "Run for 60 s and record closest and farthest every 10 s.",
+        "Confirm neither readout runs away in either direction.",
+        "Nudge spawnSpeed to 10 and to 12 and compare the band widths.",
+        "Decide which setting holds the band longest, and defend the choice."
+      ],
+      "questions": [
+        "Why does a spread of speeds keep the crowd busy rather than orderly?",
+        "Which parameter nudges narrowed the band most?",
+        "What finally ends a long-lived configuration like this?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-two-regimes-gravity",
+    "engine": "chaos",
+    "title": "Find the gravity that flips the crowd",
+    "summary": "Somewhere between gravity 1 and 2 the spawn-12 crowd stops escaping and starts diving.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "energy",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 2,
+      "spawnRadius": 38,
+      "spawnSpeed": 12,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "The escape speed at radius 38 is 11.2 units/s at gravity 1 and 15.9 at gravity 2, so the spawn-12 crowd crosses from mostly escaping to mostly bound somewhere in between — and any gravity in that interval is a defensible answer.",
+      "theory": "The escape speed scales as the square root of the mass-gravity product, so the boundary for a 12 units/s spawn sits where 2·40·60·g/38 = 12², near gravity 1.14. Below it most blocks leave; above it most stay and dive. Because the spawner spreads speeds by ±50%, the transition is a range, not a single setting.",
+      "steps": [
+        "Run at gravity 1 and count how many blocks escape.",
+        "Run at gravity 2 and repeat the count.",
+        "Bisect between 1 and 2, counting escapees each time.",
+        "State your transition gravity and compare it with the estimate from the escape-speed formula."
+      ],
+      "questions": [
+        "Why is the transition a range rather than a single value?",
+        "How does the square-root scaling show up in your bisection?",
+        "What would shift the transition gravity upward?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-tracer-comparison",
+    "engine": "chaos",
+    "title": "Six tracers in slow motion",
+    "summary": "A handful of blocks at warp 0.2 lets you compare individual paths in the same field.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "vn-gdpt",
+        "topic": "gravity-and-orbits",
+        "code": "Vật lí 10 · Bài 32"
+      }
+    ],
+    "params": {
+      "attractorMass": 120,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 10,
+      "debrisCount": 6,
+      "restitution": 0.6,
+      "timeScale": 0.2
+    },
+    "lesson": {
+      "objective": "Six blocks spawned at 5 to 16 units/s in the mass-120 field — where circular speed at radius 38 is 11.2 units/s — show all three path types at once, traceable one by one.",
+      "theory": "A block below the local circular speed dives, one above it climbs, and one near it lingers: the mass-120 field at radius 38 puts the circular speed at 11.2, right in the middle of the spawn spread. With only six blocks, trails rarely overlap, so each path can be classified individually. Slow motion at warp 0.2 stretches the dives enough to watch the speed build.",
+      "steps": [
+        "Run at warp 0.2 and classify each of the six blocks by its path.",
+        "Match each path type to its block's speed relative to 11.2 units/s.",
+        "Pause and restart to confirm the same six paths reappear.",
+        "Raise the count to 24 and find the same three types in the crowd."
+      ],
+      "questions": [
+        "Which block's path matches the local circular speed most closely?",
+        "Why do the same six paths reappear after a reset?",
+        "How does raising the count change the mix of path types?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-sensitivity-check",
+    "engine": "chaos",
+    "title": "Deterministic reset versus one changed slider",
+    "summary": "Identical settings replay identically; one unit of spawn speed changes every path.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "functions-and-graphing",
+      "projectile-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      },
+      {
+        "standard": "ib-myp",
+        "topic": "projectile-motion",
+        "code": "Sciences related concept: movement"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "The simulation is deterministic — the same settings replay the same churn — while a one-unit change in spawn speed reshuffles every block's path within seconds.",
+      "theory": "The core seeds its random spawn from a fixed seed, so identical parameters produce identical initial conditions and identical motion; the readouts repeat exactly. Changing spawnSpeed from 8 to 9 shifts every block's initial velocity, and because blocks cross the same volume, those shifts compound through collisions. This is sensitivity to initial conditions inside a deterministic system — the defining feature of chaotic dynamics.",
+      "steps": [
+        "Run for 20 s, note the readouts, then reset and run again.",
+        "Verify the second run matches the first value for value.",
+        "Raise spawnSpeed to 9, reset, and run for the same 20 s.",
+        "Compare the two histories and list where they diverge first."
+      ],
+      "questions": [
+        "Why does the same reset replay exactly, and what would break that?",
+        "Why does a one-unit change matter so much here?",
+        "How can a system be fully deterministic and still unpredictable in practice?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-rotating-field-b",
+    "engine": "chaos",
+    "title": "A rotating debris field",
+    "summary": "Every block leaves the spawner moving the same way round, so the cloud turns as a whole.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "All 24 blocks start with the same tangential sense — the velocity is the radial direction rotated 90° — so the cloud rotates as a coherent swarm at birth.",
+      "theory": "The spawner hands out tangential velocities of 4 to 12.8 units/s across radii 22.8 to 53.2, where the circular speeds run from 10.3 down to 6.7 units/s. Because the tangential direction is the same fixed rotation of the radial direction for every block, no block starts moving the opposite way. The rotation is differential, though: the inner edge needs 10.3 units/s to circle while the outer edge needs 6.7, so the field shears as it turns.",
+      "steps": [
+        "Run for 20 s and watch the cloud turn about the attractor.",
+        "Follow an inner block and an outer block and compare their angular progress.",
+        "Read avgSpeed and note it sits near the circular value of 8.0.",
+        "Reset and confirm the same rotation sense reappears."
+      ],
+      "questions": [
+        "Why does every block share one tangential sense at spawn?",
+        "Which part of the cloud turns fastest, and why?",
+        "What would a counter-rotating block do to the cloud?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-rotating-shear-b",
+    "engine": "chaos",
+    "title": "Shear across the rotating shell",
+    "summary": "The inner edge needs 10.3 units/s to circle, the outer edge 6.7 — the ring winds itself up.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "Across the shell from radius 23 to 53 the circular speed falls from 10.3 to 6.7 units/s, so the rotating field winds up: inner blocks lap outer blocks.",
+      "theory": "Circular speed falls as 1/√r, so a factor of 2.3 in radius costs a factor of 1.5 in speed. Blocks spawned near the inner edge therefore advance in angle about half again as fast as those at the outer edge, and any initial clump of blocks is drawn out into an arc. This shear, not collisions, is what stretches a rotating shell into a spiral over a minute.",
+      "steps": [
+        "Run at time warp 4 and pick two blocks near the inner and outer edges.",
+        "Watch the inner block gain angle on the outer one.",
+        "Reset and check the same shear repeats.",
+        "Shrink the shell to spawnRadius 24 and confirm the shear weakens."
+      ],
+      "questions": [
+        "How long until the inner block gains a full lap on the outer one?",
+        "Why does a narrower shell shear more slowly?",
+        "What shape does a sheared shell become over a minute?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-rotating-fast-disk-b",
+    "engine": "chaos",
+    "title": "A fast-rotating disk",
+    "summary": "Mass 100, radius 30 and speed 12 spin a dense crowd at up to 14.9 units/s.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 100,
+      "gravity": 1,
+      "spawnRadius": 30,
+      "spawnSpeed": 12,
+      "debrisCount": 30,
+      "restitution": 0.6,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "In the mass-100 field the shell from 18 to 42 units demands 14.9 down to 9.8 units/s to circle, and spawn speeds of 6 to 19.2 units/s keep the disk turning fast while a few blocks climb away.",
+      "theory": "The measured mean speed holds near 9.8 units/s while the cloud's outer edge runs from 154 units at 10 s to 434 at 30 s — the fastest blocks exceed the escape speed of 13.8 to 21.1 units/s at their radii. The disk that remains keeps rotating in the shared tangential sense. Fast rotation and slow leakage go together here.",
+      "steps": [
+        "Run at time warp 4 and watch the disk spin.",
+        "Read farthest: it climbs past 150 as the fastest blocks leave.",
+        "Read avgSpeed: it stays near 10 units/s for the survivors.",
+        "Reset with spawnSpeed 10 and see whether the leakage stops."
+      ],
+      "questions": [
+        "Which blocks escape from this rotating disk?",
+        "Why does the survivors' mean speed hold steady?",
+        "What spawn speed would keep the whole disk bound?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-rotating-slow-field-b",
+    "engine": "chaos",
+    "title": "A slow-rotating, weakly bound field",
+    "summary": "Mass 20 with speed 4 spins the crowd at 2 to 6.4 units/s against escape at 5 to 8.4.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "attractorMass": 20,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 4,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 0.2
+    },
+    "lesson": {
+      "objective": "In the mass-20 field the shell from 23 to 53 units circles at 5.9 down to 3.9 units/s, and spawn speeds of 2 to 6.4 units/s leave the crowd turning slowly while drifting outward.",
+      "theory": "Escape at the inner edge needs 8.4 units/s and at the outer edge 5.5, so the faster half of the spawn spread leaks away: the cloud's outer edge runs from 74 units at 10 s to 119 at 30 s while the mean speed falls from 4.2 to 3.6. The rotation survives because even escaping blocks keep their tangential direction. Slow motion at warp 0.2 makes the leakage watchable.",
+      "steps": [
+        "Run at warp 0.2 and follow the cloud's slow turn.",
+        "Read farthest every 30 s of real time.",
+        "Read avgSpeed as the escaping blocks depart.",
+        "Reset with attractorMass 60 and compare the rotation."
+      ],
+      "questions": [
+        "Why do escaping blocks keep the field's rotation sense?",
+        "How does the mean speed change as the crowd leaks?",
+        "What mass would bind the whole crowd?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-rotation-sense-b",
+    "engine": "chaos",
+    "title": "Can the field spin the other way?",
+    "summary": "Decide the rotation sense from the trails and hunt for a slider setting that reverses it.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "vn-gdpt",
+        "topic": "gravity-and-orbits",
+        "code": "Vật lí 10 · Bài 32"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Working out the cloud's rotation sense from the trails is straightforward, but finding a slider combination that reverses it is not — the investigation is to prove whether one exists.",
+      "theory": "The spawner builds each block's velocity as the radial direction rotated 90° in one fixed sense, scaled by a positive speed, so every block starts counter-clockwise about the attractor. The sliders control speeds, counts and sizes but never the sign of that rotation. Gravity itself is central and cannot add spin, so the sense is locked at spawn.",
+      "steps": [
+        "Run for 20 s and determine the cloud's rotation sense from two or three trails.",
+        "Try several mass, radius and speed settings, resetting each time.",
+        "Check whether any combination starts the cloud turning the other way.",
+        "State your conclusion and the evidence for it."
+      ],
+      "questions": [
+        "Which direction does the cloud turn, and how do you know?",
+        "Why can no slider setting reverse the rotation?",
+        "What would a spawner need to change to produce a counter-rotating field?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-rotation-rate-vs-mass-b",
+    "engine": "chaos",
+    "title": "A heavier attractor spins the field faster",
+    "summary": "At mass 120 the circular speed at radius 38 is 14.5 units/s against the default's 8.0.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      }
+    ],
+    "params": {
+      "attractorMass": 120,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "Doubling the attractor mass raises the circular speed at radius 38 from 8.0 to 14.5 units/s, so the same spawn speeds leave every block below circular pace and the rotating field turns into a diving swarm.",
+      "theory": "Circular speed grows as √M, so the mass-120 field demands √2 times the speed at every radius: 17.7 at the inner edge and 11.6 at the outer. Spawn speeds of 4 to 12.8 units/s now fall short everywhere, so blocks fall inward while still turning in the shared sense. The rotation persists but every orbit tightens.",
+      "steps": [
+        "Run at time warp 4 and watch the crowd dive while turning.",
+        "Read closest as the blocks fall inside the spawn radius.",
+        "Reset with attractorMass 60 and compare the two rotation speeds.",
+        "Raise spawnSpeed to 12 and see whether the crowd can hold the shell."
+      ],
+      "questions": [
+        "Why does a heavier field tighten orbits without changing their sense?",
+        "What spawn speed would restore near-circular motion here?",
+        "How does the dive change the shear across the cloud?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-rotating-core-b",
+    "engine": "chaos",
+    "title": "A rotating core",
+    "summary": "Mass 150 at radius 20 demands 14.6 to 22.4 units/s; the crowd turns but dives.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 150,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 10,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "In the mass-150 field the shell from 12 to 28 units demands 22.4 down to 14.6 units/s to circle, so the 40 blocks turn in the shared sense while spiralling inward.",
+      "theory": "Spawn speeds of 5 to 16 units/s all sit below the local circular pace, so every block's spawn point is the far end of its path and it dives while keeping its angular momentum. The rotation survives the dive — blocks swing around the attractor as they fall. Collisions in the crowded core reshuffle speeds but not the shared sense.",
+      "steps": [
+        "Run at time warp 4 and watch the rotating collapse.",
+        "Read closest as blocks pass deep inside the shell.",
+        "Watch whether the tumbling core keeps one sense of rotation.",
+        "Reset with spawnSpeed 14 and check whether the dive stops."
+      ],
+      "questions": [
+        "Why does a block keep turning as it falls inward?",
+        "What happens to the rotation when blocks collide?",
+        "How fast would the spawn need to be to hold this core?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-rotating-wide-field-b",
+    "engine": "chaos",
+    "title": "A wide, slowly draining field",
+    "summary": "At radius 60 the circular speed is 5.3 to 8.2 units/s and the crowd leaks outward.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 60,
+      "spawnSpeed": 8,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "Across the shell from 36 to 84 units the circular speed is 8.2 down to 5.3 units/s, and spawn speeds of 4 to 12.8 units/s let the rotating crowd drain outward: the mean speed falls from 8.3 to 6.6 while the farthest block runs from 133 to 348 units.",
+      "theory": "Blocks faster than their local circular speed climb outward on long ellipses, keeping their tangential direction as they go. The field weakens as 1/r², so the outgoing blocks barely slow. What remains near the attractor keeps turning, which is why the scene reads as a rotating disk losing its outskirts.",
+      "steps": [
+        "Run at time warp 4 and watch the outskirts stream away.",
+        "Read avgSpeed as the mean falls toward the circular value.",
+        "Read farthest every 15 s of simulated time.",
+        "Reset with spawnRadius 38 and compare the drainage."
+      ],
+      "questions": [
+        "Why do outgoing blocks keep most of their speed?",
+        "Which blocks stay bound in this wide field?",
+        "How does the rotation of the survivors differ from the initial cloud?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-rotation-and-kick-b",
+    "engine": "chaos",
+    "title": "Rotation with a hidden upward tilt",
+    "summary": "Every block also carries 0.35 of its speed upward, so the 'rotation' climbs as it turns.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "projectile-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "projectile-motion",
+        "code": "3.4.1.4"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 0.2
+    },
+    "lesson": {
+      "objective": "Alongside the shared tangential motion, every block is spawned with an upward component of 0.35 × its speed — about 2.8 units/s here — so the rotating field also climbs away from the equatorial plane.",
+      "theory": "The spawner adds a fixed upward fraction to each block's velocity on top of the tangential part, which is why the cloud's mean height rises from about 1.6 units at spawn to more than 15 units within 5 s. In slow motion the rotation and the rise are separately visible: the cloud turns about the attractor while the whole pattern drifts upward until the central field pulls it back.",
+      "steps": [
+        "Run at warp 0.2 and watch the cloud turn while climbing.",
+        "Follow one block's trail: note both the sideways sweep and the rise.",
+        "Raise spawnSpeed to 16 and confirm the climb grows with it.",
+        "Reset and confirm the same rise repeats exactly."
+      ],
+      "questions": [
+        "How much of a block's spawn speed points upward?",
+        "Why does the whole cloud rise together rather than randomly?",
+        "What would remove the systematic rise from the rotation?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-sheared-ring-design-b",
+    "engine": "chaos",
+    "title": "Measure the shear, then fight it",
+    "summary": "Time how long the inner edge takes to lap the outer edge — then try to stop it.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "The inner edge of the shell turns about 1.5 times as fast as the outer edge in angle, so measuring the lap time between them — and then deciding which parameter change would most reduce the shear — is an open design task with several defensible answers.",
+      "theory": "Angular rate falls as 1/√r, so the ratio of angular speeds across the shell is √(53/23) ≈ 1.5. A narrower shell reduces the ratio (√(30/26) ≈ 1.07 at spawnRadius 24); a stronger field does not change the ratio at all, because it scales every speed alike. Collisions can exchange angular rates between blocks, which is the only in-model way to fight the shear.",
+      "steps": [
+        "Run at time warp 4 and pick one block near each edge of the shell.",
+        "Time how long the inner block takes to gain half a lap.",
+        "Try spawnRadius 24 and 50 and measure the shear in each.",
+        "Argue which change best suppresses the shear and why."
+      ],
+      "questions": [
+        "What lap time did you measure, and how does it compare with √(r_out/r_in)?",
+        "Why does raising the attractor mass not change the shear ratio?",
+        "Could restitution changes slow the winding, and how?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-cloud-offset-rise-b",
+    "engine": "chaos",
+    "title": "The cloud's offset climb",
+    "summary": "The mean height rises from 1.6 to more than 15 units in 5 s — the cloud sits off the attractor.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 0.2
+    },
+    "lesson": {
+      "objective": "The cloud's mean height climbs from about 1.6 units at spawn to more than 15 units within 5 s, so the swarm's centre is displaced from the attractor from the first second.",
+      "theory": "Each block receives an upward velocity component of 0.35 × its speed — about 2.8 units/s at the default setting — so the whole cloud rises together while the individual blocks also swing sideways. The displacement makes the swarm an off-centre cloud: its centre of mass orbits above the equatorial plane while the attractor sits at the origin. In slow motion the rise, the turn and the fall back are all separately visible.",
+      "steps": [
+        "Run at warp 0.2 and watch the cloud's mean height climb.",
+        "Read the trails: every block rises while sweeping sideways.",
+        "Wait for the field to pull the cloud back down.",
+        "Reset and confirm the same rise repeats."
+      ],
+      "questions": [
+        "Why does the cloud rise as a whole rather than scattering vertically?",
+        "How high does the offset climb before the field wins?",
+        "What does the off-centre cloud orbit — the attractor, or its own centre?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-cloud-offset-heavy-b",
+    "engine": "chaos",
+    "title": "An offset cloud in a heavy field",
+    "summary": "At mass 200 the displaced crowd starts 2.5 units high and is yanked back hard.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      }
+    ],
+    "params": {
+      "attractorMass": 200,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "The mass-200 field starts the 40-block cloud with its centre 2.5 units above the plane and pulls the displaced swarm inward hard enough that blocks reach within 15 units of the attractor.",
+      "theory": "The upward kick of 0.35 × 8 = 2.8 units/s displaces the cloud's centre from the attractor, and in a strong field that offset cannot persist: the acceleration at radius 38 is 5.5 units/s², five times the default. The displaced cloud therefore behaves like a comet around a star — swinging through the inner region while its individual blocks dive and climb. Collisions in the crowded core absorb much of the organised motion.",
+      "steps": [
+        "Run for 15 s and watch the offset crowd swing inward.",
+        "Read closest: blocks reach well inside the spawn radius.",
+        "Watch whether the cloud's displaced centre stays displaced.",
+        "Reset with attractorMass 60 and compare the offset's lifetime."
+      ],
+      "questions": [
+        "Why does a heavy field destroy the offset quickly?",
+        "What does the displaced centre's motion resemble?",
+        "How do collisions reshape the offset cloud?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-cloud-offset-return-b",
+    "engine": "chaos",
+    "title": "A big kick, a long swing",
+    "summary": "At spawn speed 16 the cloud's mean height passes 57 units by 10 s and 162 by 30 s.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "projectile-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "projectile-motion",
+        "code": "3.4.1.4"
+      },
+      {
+        "standard": "vn-gdpt",
+        "topic": "gravity-and-orbits",
+        "code": "Vật lí 10 · Bài 32"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 16,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Raising the spawn speed to 16 doubles the upward kick to 5.6 units/s, and the cloud's mean height climbs past 57 units by 10 s and 162 by 30 s while the blocks spread beyond 700 units.",
+      "theory": "The upward kick scales with spawn speed, so doubling the speed doubles the climb rate — but the field weakens with distance, so the climb barely decelerates: the mean height keeps growing through the whole minute. Meanwhile the tangential speeds of 8 to 25.6 units/s exceed the 11.2 units/s escape speed at radius 38 for most blocks, so the displaced cloud both rises and disperses. It is a fountain, not an orbit.",
+      "steps": [
+        "Run for 30 s and read the mean height's progress past 50 and then 150 units.",
+        "Read farthest as blocks stream beyond 400 units.",
+        "Read avgSpeed: escaping blocks barely slow.",
+        "Reset with spawnSpeed 10 and compare the climb."
+      ],
+      "questions": [
+        "Why does the climb not slow as the cloud rises?",
+        "Which blocks are still bound in this configuration?",
+        "What spawn speed would make the rise stop and reverse?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-cloud-offset-weak-b",
+    "engine": "chaos",
+    "title": "An offset cloud in a weak field",
+    "summary": "At mass 20 the displaced crowd climbs past 146 units of mean height within a minute.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      }
+    ],
+    "params": {
+      "attractorMass": 20,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "In the mass-20 field the displaced cloud's mean height runs from 30 units at 10 s to 146 at 60 s, because the weak pull — under 1 unit/s² at radius 38 — cannot reverse the 2.8 units/s upward kick.",
+      "theory": "The mass-20 field accelerates a block at radius 38 by only 0.55 units/s², so the upward motion decays slowly and the offset grows without bound on this timescale. The cloud's blocks also spread from 74 to 736 units outward, since most exceed the 6.5 units/s escape speed. The scene shows an off-centre cloud that the attractor never reels back in.",
+      "steps": [
+        "Run at time warp 4 and track the mean height past 30 and 100 units.",
+        "Read farthest as the crowd disperses.",
+        "Check that no block returns to the spawn radius.",
+        "Reset with attractorMass 60 and watch the field win instead."
+      ],
+      "questions": [
+        "Why can the weak field not reverse the offset's climb?",
+        "How does the escape speed here compare with the spawn speeds?",
+        "What is the smallest mass that would turn the climb around?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-offset-symmetric-check-b",
+    "engine": "chaos",
+    "title": "Is the spawn symmetric about the plane?",
+    "summary": "Measure the mean height at spawn: 1.6 to 2.5 units, never zero — find out why.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "functions-and-graphing",
+      "projectile-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-myp",
+        "topic": "projectile-motion",
+        "code": "Sciences related concept: movement"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 0.2
+    },
+    "lesson": {
+      "objective": "The spawn looks symmetric about the equatorial plane but measures 1.6 to 2.5 units high on average, and deciding why — and whether any setting fixes it — is an open question.",
+      "theory": "The spawner compresses the vertical coordinate to 0.6 of its share of the radius but adds the fixed upward velocity fraction, so the height distribution is biased positive from the first instant. The bias scales with spawn speed (2.8 units/s at the default) and shrinks in weak fields only because blocks leave. No slider controls the bias directly, which is what makes the investigation open-ended.",
+      "steps": [
+        "Run at warp 0.2 and read the mean height in the first seconds.",
+        "Reset with spawnSpeed 4 and 16 and compare the initial bias.",
+        "Try several attractor masses and check the bias at spawn.",
+        "State whether any configuration produces a symmetric cloud."
+      ],
+      "questions": [
+        "What measured value would count as 'symmetric' here?",
+        "Why does the bias scale with spawn speed rather than mass?",
+        "What would a symmetric spawner need to change?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-offset-swing-design-b",
+    "engine": "chaos",
+    "title": "Design the biggest vertical swing",
+    "summary": "At 60/20/12 the cloud's centre swings past 55 units; can you beat it?",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy",
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      },
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 12,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "The preset lifts the 40-block cloud's mean height past 55 units within a minute while blocks dive to 4 units and fly out past 875 — beating that swing is an open design problem with several valid parameter sets.",
+      "theory": "The vertical swing grows with the upward kick (0.35 × spawn speed) and with how long the field takes to reverse it, which favours weak fields and high spawn speeds. A small spawn radius adds dive depth, because the strong inner field accelerates blocks hard before they climb. Competing effects — kick, field strength, spawn radius — mean no single setting maximises the swing.",
+      "steps": [
+        "Run the preset for a minute and record the largest mean height.",
+        "Try spawnSpeed 16 with the same geometry.",
+        "Try attractorMass 30 and compare the climb.",
+        "Argue for your best configuration from the measurements."
+      ],
+      "questions": [
+        "Which change raised the swing most in your trials?",
+        "Why does a weak field help the climb but lose the crowd?",
+        "What trade-off defines the best swing design?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-tidal-differential-b",
+    "engine": "chaos",
+    "title": "Tidal stretch across the shell",
+    "summary": "The inner edge of the shell feels 4.5 units/s², the outer edge 0.85 — five times more.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "gravity-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      },
+      {
+        "standard": "us-ngss",
+        "topic": "gravity-orbits",
+        "code": "HS-PS2-4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Across the shell from 23 to 53 units the field falls from 4.5 to 0.85 units/s², so the inner edge is pulled five times harder and the cloud stretches along the radial direction.",
+      "theory": "The pull grows as 1/r², so a factor of 2.3 in radius costs a factor of 5.3 in acceleration. Blocks at the inner edge dive sooner and faster than blocks at the outer edge, and the cloud elongates radially — the same differential pull that raises tides. Because the acceleration is per unit mass, every block, heavy or light, feels the same stretch.",
+      "steps": [
+        "Run for 20 s and watch the inner-edge blocks pull ahead of the outer ones.",
+        "Compute the field at both edges from 40·M/r² and compare the ratio.",
+        "Read closest and farthest to measure the growing radial spread.",
+        "Reset with spawnRadius 24 and check the ratio shrinks."
+      ],
+      "questions": [
+        "Why is the stretch radial rather than tangential?",
+        "How does the 5.3 ratio change with a narrower shell?",
+        "What would the stretch look like for a 1/r field instead?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-tidal-heavy-b",
+    "engine": "chaos",
+    "title": "Tidal pull under a heavy attractor",
+    "summary": "At mass 200 the inner edge feels 15 units/s² against the outer edge's 2.8.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      }
+    ],
+    "params": {
+      "attractorMass": 200,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "The mass-200 field accelerates the shell's inner edge at 15 units/s² and its outer edge at 2.8, so the differential — the tidal term — is five times the default field's.",
+      "theory": "Scaling the field up multiplies both edge accelerations by the same 3.33, leaving the ratio at 5.3, but the absolute difference grows from 3.7 to 12.2 units/s². That absolute difference is what sets how fast the cloud elongates: inner blocks reach radius 13 within 10 s while the outer edge holds near 48. Tidal stretching strengthens with mass even when the ratio does not.",
+      "steps": [
+        "Run for 10 s and compare the innermost and outermost blocks' radii.",
+        "Compute both edge accelerations and their difference.",
+        "Reset with attractorMass 60 and compare the spread after the same time.",
+        "Watch whether any block crosses the whole shell inward."
+      ],
+      "questions": [
+        "Why does the ratio stay fixed while the difference grows with mass?",
+        "Which matters more for stretching: the ratio or the absolute difference?",
+        "How would the stretching change at spawnRadius 20?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-tidal-near-attractor-b",
+    "engine": "chaos",
+    "title": "Tidal stretch close to the attractor",
+    "summary": "At radius 14 with mass 200 the inner edge feels 107 units/s² — five times the outer edge.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      }
+    ],
+    "params": {
+      "attractorMass": 200,
+      "gravity": 1,
+      "spawnRadius": 14,
+      "spawnSpeed": 8,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 0.2
+    },
+    "lesson": {
+      "objective": "In the tight shell from 8.4 to 19.6 units the mass-200 field delivers 107 down to 20.6 units/s², so the inner edge feels five times the outer edge's pull and the cloud rips apart radially.",
+      "theory": "Close to the attractor the 1/r² law is steep, so a modest 2.3-fold radius spread produces a 5.2-fold acceleration spread. Blocks at the inner edge dive almost immediately, crossing the whole shell within seconds, while outer blocks follow. In slow motion the peeling-apart of the cloud — inner blocks first — is the clearest tidal demonstration the sliders allow.",
+      "steps": [
+        "Run at warp 0.2 and watch the innermost blocks leave first.",
+        "Compute the field at both edges and check the 5.2 ratio.",
+        "Read closest as the peeled-off blocks dive deep.",
+        "Reset with spawnRadius 38 and compare the peeling rate."
+      ],
+      "questions": [
+        "Why does the 1/r² law amplify stretching near the center?",
+        "How long does the outermost block wait before diving?",
+        "What would a real Roche-limit story add to this picture?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-tidal-size-independent-b",
+    "engine": "chaos",
+    "title": "Does size change the stretching?",
+    "summary": "The field accelerates every block identically regardless of its own size — prove it.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisSize": 1,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "The tidal stretch is identical for size-1 and size-3 blocks — the field's pull per unit mass ignores the block's own size — and demonstrating that equivalence is the investigation.",
+      "theory": "The field gives every block the same acceleration at the same position, a = 40·M·g/r², so mass and size drop out of the gravitational motion entirely. A block's size enters only through its collision geometry and its mass in contacts, both of which live in the collision engine rather than the field. The equivalence is the same principle that makes a hammer and a feather fall together.",
+      "steps": [
+        "Run the size-1 preset and note the radial spreading after 20 s.",
+        "Reset with debrisSize 3 and compare the spreading block for block.",
+        "Check the closest and farthest readouts match between runs.",
+        "Explain where size does and does not matter in this simulation."
+      ],
+      "questions": [
+        "Why is the gravitational stretch blind to block size?",
+        "Where would you see a size difference if you watched collisions?",
+        "How does this experiment echo the equivalence principle?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-tidal-weak-field-b",
+    "engine": "chaos",
+    "title": "Tidal stretch in a weak field",
+    "summary": "At mass 20 the inner edge feels 1.5 units/s² and the outer 0.28 — stretching in slow motion.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "vn-gdpt",
+        "topic": "gravity-and-orbits",
+        "code": "Vật lí 10 · Bài 32"
+      }
+    ],
+    "params": {
+      "attractorMass": 20,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "The mass-20 field delivers 1.5 down to 0.28 units/s² across the shell, so the differential pull stretches the cloud slowly — the same five-fold ratio at a third of the strength.",
+      "theory": "The ratio of edge accelerations stays at 5.3 because it depends only on the radii, but the absolute difference falls to 1.2 units/s², so the elongation takes about three times longer than in the default field. Meanwhile most blocks exceed the 6.5 units/s escape speed and drift away, thinning the cloud as it stretches. Weak fields stretch gently and lose blocks at the same time.",
+      "steps": [
+        "Run at time warp 4 and time how long the stretching takes.",
+        "Compare the elapsed time with the default-field run.",
+        "Read farthest as blocks drift away.",
+        "Explain why the ratio is unchanged but the pace is not."
+      ],
+      "questions": [
+        "Why is the acceleration ratio independent of the mass?",
+        "What sets the timescale of the stretching?",
+        "How does the escape drain interact with the stretch here?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-tidal-time-warp-b",
+    "engine": "chaos",
+    "title": "The stretch at warp 4",
+    "summary": "Four times the clock turns a slow peel into seconds of viewing.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "Time warp 4 compresses the tidal peel — inner blocks diving within seconds — into a few seconds of real time without changing the physics.",
+      "theory": "The warp multiplies simulated time per real second, so the same differential acceleration plays out four times faster on screen while every trajectory stays identical to the warp-1 run. A stretch that takes 30 simulated seconds unfolds in 7.5 real seconds. Warp trades patience for overview; it never changes closest, farthest or avgSpeed at a given simulated time.",
+      "steps": [
+        "Run at warp 4 and watch the inner-edge peel within seconds.",
+        "Drop to warp 1 and confirm the same pattern, four times slower.",
+        "Read closest and farthest at 15 s of simulated time under both warps.",
+        "Decide which warp suits measuring the stretch and why."
+      ],
+      "questions": [
+        "Why do the readouts agree between warps at equal simulated time?",
+        "When does the fast warp hide an effect you need?",
+        "How would you confirm the two runs are physically identical?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-tidal-radial-vs-vertical-b",
+    "engine": "chaos",
+    "title": "Radial versus vertical stretching",
+    "summary": "Separate the cloud's radial spread from its vertical spread — the kick complicates it.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "projectile-motion",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      },
+      {
+        "standard": "ib-myp",
+        "topic": "energy",
+        "code": "Sciences related concept: energy"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 0.2
+    },
+    "lesson": {
+      "objective": "The tidal pull stretches the cloud radially, but the spawner's upward kick stretches it vertically at the same time — separating the two effects from the trails is the open part of this investigation.",
+      "theory": "Differential gravity acts only along the radial direction, growing the spread of distances from 27 units at spawn toward 45 or more within 5 s. The vertical kick, meanwhile, adds a systematic 2.8 units/s to every block, growing the height spread from 25 to 36 units on the same clock. Both spreads grow; only one comes from tides, and telling them apart needs a comparison against a run where the kick is absent or dominated.",
+      "steps": [
+        "Run at warp 0.2 and measure the radial spread after 5 s of simulated time.",
+        "Measure the vertical spread over the same interval.",
+        "Reset with spawnSpeed 16 and compare how each spread grows.",
+        "Argue which growth is tidal and which is the kick."
+      ],
+      "questions": [
+        "How would you isolate the tidal part of the vertical growth?",
+        "Why does the kick add a systematic rather than random spread?",
+        "What measurement would settle the separation cleanly?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-tidal-vs-restitution-b",
+    "engine": "chaos",
+    "title": "Does dissipation slow the stretch?",
+    "summary": "Restitution 0.1 drains collision energy but leaves the tidal pull untouched.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "forces-and-motion",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      }
+    ],
+    "params": {
+      "attractorMass": 150,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 10,
+      "debrisCount": 40,
+      "debrisSize": 2.4,
+      "restitution": 0.1,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Restitution 0.1 removes most of the closing speed at every contact, yet the tidal pull — which acts on each block independently — keeps stretching the cloud; whether the collisions or the tides dominate the cloud's shape is what the run decides.",
+      "theory": "The field acts block by block and cannot be dissipated, so the differential pull across the 12-to-28-unit shell — 22.4 down to 12.2 units/s² of circular demand, 31.7 to 17.2 of acceleration — persists whatever the contacts do. Dead collisions convert the crowd's organised motion into a slow grinding swirl, which changes how the stretching looks but not its cause. Comparing this run with restitution 1 isolates the two effects.",
+      "steps": [
+        "Run the dead-collision preset and note the crowd's pace after 20 s.",
+        "Reset with restitution 1 and compare the spreading.",
+        "Read avgSpeed in both runs after the same simulated time.",
+        "Decide which run shows the cleaner tidal stretch and why."
+      ],
+      "questions": [
+        "Why can collisions never change the tidal acceleration?",
+        "How does the dead-collision crowd's shape differ from the elastic one?",
+        "Which run loses more blocks outward, and why?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-tidal-count-independent-b",
+    "engine": "chaos",
+    "title": "Six tracers show the same stretch",
+    "summary": "Cutting the count to 6 leaves the differential pull exactly as strong.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 6,
+      "restitution": 0.6,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "With only six blocks the tidal differential — 4.5 versus 0.85 units/s² across the shell — acts exactly as before, because the pull is per block and never depends on how many blocks there are.",
+      "theory": "The count changes collision opportunities, not the field, so the stretch of the cloud's envelope proceeds identically while the crowd thins. Six tracers make the effect readable block by block: the innermost tracer dives first, the outermost lingers, and the ordering matches the accelerations computed from 40·M/r². Fewer bodies also means fewer near approaches — none within 1.5 units in a minute.",
+      "steps": [
+        "Run at time warp 4 and rank the six tracers by when they dive.",
+        "Check the ranking against each tracer's spawn radius.",
+        "Reset with debrisCount 40 and confirm the same envelope growth.",
+        "Count near approaches in both runs and compare."
+      ],
+      "questions": [
+        "Why is the stretch identical at both counts?",
+        "What does the six-tracer ranking tell you that the crowd hides?",
+        "How does the count change the collision statistics instead?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-tidal-extreme-b",
+    "engine": "chaos",
+    "title": "The strongest stretch the sliders allow",
+    "summary": "Mass 200 at radius 14 with speed 12: the inner edge feels 107 units/s².",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      }
+    ],
+    "params": {
+      "attractorMass": 200,
+      "gravity": 1,
+      "spawnRadius": 14,
+      "spawnSpeed": 12,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Combining the heaviest attractor with the tightest shell puts 107 units/s² at the inner edge against 14.1 at the outer — the largest absolute tidal difference the sliders allow — and the mean speed climbs past 26 units/s within 10 s.",
+      "theory": "The strongest field and the smallest radius multiply: the acceleration spread reaches 93 units/s², and blocks dive to within 2.4 units of the attractor's visual surface within 10 s. The fast spawn (speeds 6 to 19.2) keeps some blocks climbing even as others plunge, so the cloud both stretches and churns. This is the configuration where the 1/r² law does the most visible work.",
+      "steps": [
+        "Run for 10 s and read closest and avgSpeed.",
+        "Compute the edge accelerations and their difference.",
+        "Watch a block dive and a block climb in the same interval.",
+        "Reset with spawnRadius 20 and measure how much milder the stretch becomes."
+      ],
+      "questions": [
+        "Why does this configuration maximise the absolute stretch?",
+        "What happens to a block that dives past the attractor's surface?",
+        "How would you quantify 'churn' from the readouts alone?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-core-cloud-b",
+    "engine": "chaos",
+    "title": "A cloud wrapped around the attractor",
+    "summary": "Blocks spawned at radius 14 face circular demands of 16.9 to 25.8 units/s.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      }
+    ],
+    "params": {
+      "attractorMass": 200,
+      "gravity": 1,
+      "spawnRadius": 14,
+      "spawnSpeed": 8,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "The 40 blocks spawned from 8.4 to 19.6 units face circular speeds of 25.8 down to 16.9 units/s, so the whole cloud is bound tight around the attractor and grinds through constant close approaches.",
+      "theory": "Spawn speeds of 4 to 12.8 units/s sit far below the local circular pace, so every block swings inward on a tight path and the crowd stays packed within about 20 units. The field at the inner edge is 107 units/s², so blocks there accelerate violently between contacts. The scene is a dense, rotating, colliding core — the closest the sliders get to an accretion disc.",
+      "steps": [
+        "Run for 20 s and watch the packed core churn.",
+        "Read closest: blocks repeatedly pass deep inside the shell.",
+        "Read avgSpeed as collisions and gravity trade energy.",
+        "Reset with spawnRadius 38 and compare the looseness."
+      ],
+      "questions": [
+        "Why does the tight shell never disperse?",
+        "What limits how close a block can pass to the attractor?",
+        "How would you loosen this core gradually?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-core-deep-pass-b",
+    "engine": "chaos",
+    "title": "Deep passes near the attractor",
+    "summary": "Blocks in the 150-mass core dive within 2 units of the centre between contacts.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      },
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "attractorMass": 150,
+      "gravity": 1,
+      "spawnRadius": 14,
+      "spawnSpeed": 12,
+      "debrisSize": 1,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "In the mass-150 core, blocks spawned at 6 to 19.2 units/s dive to a few units from the centre — the closest approaches the readout records — between frequent small-block contacts.",
+      "theory": "Spawn speeds bracket the local circular speeds of 22.4 down to 14.6 units/s, so some blocks dive while others climb, and everyone crosses everyone's path in a shell only 11 units wide. The small size keeps the contact cross-section low, so blocks pass close before they touch. The closest readout therefore tracks genuine deep dives rather than grazing contacts.",
+      "steps": [
+        "Run for 20 s and follow the closest readout's minimum.",
+        "Watch one deep pass and note the block's speed there.",
+        "Reset with debrisSize 2.4 and compare how contacts change the dives.",
+        "Explain why small blocks dive more cleanly."
+      ],
+      "questions": [
+        "Why does a block speed up most at the bottom of its dive?",
+        "How do contacts alter the depth of later dives?",
+        "What does the closest readout measure here — contacts or gravity?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-core-elastic-b",
+    "engine": "chaos",
+    "title": "An elastic core that flings blocks out",
+    "summary": "Restitution 1 in the 80-mass core: blocks dive to 1.6 units and fly back past 64.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "forces-and-motion",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      },
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "attractorMass": 80,
+      "gravity": 1,
+      "spawnRadius": 16,
+      "spawnSpeed": 10,
+      "debrisCount": 40,
+      "restitution": 1,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "With restitution 1 the core's collisions return the full closing speed, so blocks that dive to 1.6 units rebound outward past 64 units within 30 s — an elastic core that both packs and scatters.",
+      "theory": "Elastic contacts conserve kinetic energy through each collision, so a block that gains speed falling inward keeps it after contact and can climb well beyond the spawn shell. The measured spread runs from 1.6 units at the bottom to more than 70 at the top, with about 200 close approaches per minute. The core never settles; it keeps pumping blocks in and out.",
+      "steps": [
+        "Run for 30 s and follow the closest and farthest readouts.",
+        "Watch one block dive deep and rebound far outward.",
+        "Reset with restitution 0.1 and compare the rebound distances.",
+        "Explain the difference through collision energy."
+      ],
+      "questions": [
+        "Why do elastic contacts make outward flights possible?",
+        "Where does a rebounding block's speed come from?",
+        "What would settle this core over time?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-core-inward-drift-b",
+    "engine": "chaos",
+    "title": "A slow inward drift",
+    "summary": "At mass 120 with speed 6 the crowd spirals gently to within 4 units.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "vn-gdpt",
+        "topic": "gravity-and-orbits",
+        "code": "Vật lí 10 · Bài 32"
+      }
+    ],
+    "params": {
+      "attractorMass": 120,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 6,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "Spawn speeds of 3 to 9.6 units/s sit below the 13.1 to 20 units/s circular demands of the mass-120 shell, so the crowd drifts inward gradually, reaching within 4 units while the envelope stays inside 26.",
+      "theory": "Every block starts below its local circular pace, so its spawn point is the far end of its path and it falls inward over several swings rather than in one dive. The gentle speeds keep the crowd coherent: the envelope holds between 3 and 26 units for a full minute. Collisions redistribute the slow inward drift without flinging anyone out.",
+      "steps": [
+        "Run at time warp 4 and track the envelope for a minute.",
+        "Read closest every 15 s of simulated time.",
+        "Watch whether any block is flung outward past 30.",
+        "Reset with spawnSpeed 9 and compare the drift."
+      ],
+      "questions": [
+        "Why does this crowd drift rather than plunge?",
+        "What keeps the envelope so tight here?",
+        "How would you reverse the drift?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-core-collapse-clock-b",
+    "engine": "chaos",
+    "title": "Timing a total collapse",
+    "summary": "At mass 200 with speed 4 the innermost block reaches 5 units by 15 s and under 1 within a minute.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      }
+    ],
+    "params": {
+      "attractorMass": 200,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 4,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "Blocks released nearly at rest in the mass-200 field collapse onto the attractor: the closest readout falls to about 5 units by 15 s of simulated time and below 1 within a minute.",
+      "theory": "Spawn speeds of 2 to 6.4 units/s are a fraction of the 16.9 to 25.8 units/s circular demands, so every block falls almost radially, gaining speed all the way in. The collapse is monotonic — the crowd never reforms a shell — because nothing restores the angular motion the spawn failed to provide. The clock on the collapse is set by the field strength and the initial radius.",
+      "steps": [
+        "Run at time warp 4 and record when closest first passes 10, then 5.",
+        "Read avgSpeed as the fall accelerates.",
+        "Watch whether any block escapes the collapse.",
+        "Reset with spawnRadius 30 and time the collapse again."
+      ],
+      "questions": [
+        "Why does the collapse never reverse by itself?",
+        "How does the collapse time scale with the spawn radius?",
+        "What would give the crowd enough angular motion to orbit instead?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-core-bounce-out-b",
+    "engine": "chaos",
+    "title": "Dive in, bounce out",
+    "summary": "At mass 200 with speed 12 the crowd dives to 4 units and rebounds past 35.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "us-ngss",
+        "topic": "energy",
+        "code": "HS-PS3-2"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 200,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 12,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "Blocks spawned at 6 to 19.2 units/s in the mass-200 field dive to about 4 units within 10 s and rebound to 32–35 units by 30 s, trading depth for outward reach in a repeating cycle.",
+      "theory": "A block that falls inward converts potential energy to kinetic and keeps most of it through the crowd's contacts at restitution 0.6, so it climbs back out on the far side of its orbit. The envelope therefore breathes between 4 and 35 units rather than settling. About 214 close approaches per minute keep the exchange going.",
+      "steps": [
+        "Run at time warp 4 and watch the envelope breathe.",
+        "Record the minimum and maximum of closest and farthest over a minute.",
+        "Follow one block through a full dive-and-return cycle.",
+        "Reset with restitution 0.1 and compare the breathing."
+      ],
+      "questions": [
+        "Why does the envelope breathe instead of settling?",
+        "How does restitution set the rebound distance?",
+        "What would damp the breathing to a quiet core?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-core-density-b",
+    "engine": "chaos",
+    "title": "Measuring the core's density",
+    "summary": "Forty blocks in the 150-mass core make 690 approaches within 1.5 units per minute.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "attractorMass": 150,
+      "gravity": 1,
+      "spawnRadius": 14,
+      "spawnSpeed": 12,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Crowding shows up as near approaches: the 40-block core registers hundreds of passes within 1.5 units per minute, a direct geometric measure of density that no slider labels.",
+      "theory": "The shell from 7 to 19.6 units holds 40 blocks of size about 1.7 to 3 units, so the volume per block is small and encounters are frequent — hundreds per minute, with pairwise gaps dipping to fractions of a unit. The readouts do not report approaches directly, so counting them from the trails is the measurement. Density, not force, is the quantity being tracked.",
+      "steps": [
+        "Run for 60 s and estimate how often blocks pass within a block-length of each other.",
+        "Reset with debrisCount 20 and repeat the count.",
+        "Reset with spawnRadius 24 and compare once more.",
+        "Rank the three runs by crowding and justify the ranking."
+      ],
+      "questions": [
+        "Which change reduced the approach count most?",
+        "Why is crowding, not gravity, the quantity measured here?",
+        "How would you define a density from the trails?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-core-long-watch-b",
+    "engine": "chaos",
+    "title": "A core watched in slow motion",
+    "summary": "At warp 0.2 the 60/14/12 core logs a hundred-plus approaches per simulated minute.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 14,
+      "spawnSpeed": 12,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 0.2
+    },
+    "lesson": {
+      "objective": "Slow motion turns the crowded 60-mass core into an observable system: individual contacts become visible while the crowd logs more than a hundred approaches within 1.5 units per simulated minute.",
+      "theory": "The core's circular speeds run from 16.9 units/s at the inner edge to 11.1 at the outer, against spawn speeds of 6 to 19.2, so blocks cross paths constantly. At warp 0.2 each contact unfolds over seconds of real time, making the exchange of speed visible block by block. The readouts are unchanged from the warp-1 run at equal simulated times.",
+      "steps": [
+        "Run at warp 0.2 and watch five individual contacts closely.",
+        "Note how each contact changes the two blocks' speeds.",
+        "Read avgSpeed before and after a contact cluster.",
+        "Switch to warp 1 and confirm the same pattern plays faster."
+      ],
+      "questions": [
+        "What does a single contact exchange between two blocks?",
+        "Why does slow motion not change the statistics?",
+        "Which contact type dominates this core?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-collision-storm-b",
+    "engine": "chaos",
+    "title": "A collision storm",
+    "summary": "Forty size-3 blocks in a collapsing core log 808 approaches within 1.5 units per minute.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "forces-and-motion",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "attractorMass": 200,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 4,
+      "debrisCount": 40,
+      "debrisSize": 3,
+      "restitution": 1,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Collapsing a dense crowd of large elastic blocks produces the busiest contact regime the sliders allow: 808 passes within 1.5 units per minute and pairwise gaps down to 0.04 units.",
+      "theory": "Slow spawn speeds (2 to 6.4 units/s) in a mass-200 field drive the crowd into a core a few units across, where 40 blocks of roughly 27 mass units each meet constantly. Restitution 1 keeps every contact elastic, so the storm never dies down: energy shuttles between gravity, blocks and rebounds. The pairwise gap record of 0.04 units means blocks were essentially touching.",
+      "steps": [
+        "Run for 60 s and watch the packed, springy core.",
+        "Track the closest and farthest readouts as the storm churns.",
+        "Reset with restitution 0.1 and compare the storm's energy.",
+        "Reset with debrisSize 1 and compare the contact regime."
+      ],
+      "questions": [
+        "Why does the storm sustain itself at restitution 1?",
+        "What limits how tightly the blocks can pack?",
+        "How would you end the storm without changing the count?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-collision-small-blocks-b",
+    "engine": "chaos",
+    "title": "The same storm, lighter blocks",
+    "summary": "Size 1 keeps the geometry but cuts each block's mass 27-fold — the contacts soften.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "attractorMass": 200,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 4,
+      "debrisCount": 40,
+      "debrisSize": 1,
+      "restitution": 1,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Shrinking the blocks from size 3 to size 1 leaves the gravitational storm identical — the same 808 approaches and 0.04-unit gaps — while each block carries 27 times less mass into every contact.",
+      "theory": "Mass grows as the cube of the linear size, so size-1 blocks carry about 1 mass unit against 27 for size-3, and their contact cross-sections shrink about 9-fold. The field's pull per unit mass is unchanged, so the storm's geometry repeats exactly; what changes is how much momentum each contact can shuffle. In the 3D collision engine the lighter crowd responds more gently to the same crowding.",
+      "steps": [
+        "Run the size-1 preset and compare the trails with the size-3 storm.",
+        "Confirm the closest and farthest readouts match between runs.",
+        "Reset with debrisSize 3 and watch the difference in contact response.",
+        "Explain what the trails cannot show about the contacts."
+      ],
+      "questions": [
+        "Why are the trajectories identical despite the different masses?",
+        "How does a contact between light blocks differ from one between heavy ones?",
+        "What would make the size difference visible in the 3D view?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-collision-restitution-ladder-b",
+    "engine": "chaos",
+    "title": "A restitution ladder in one core",
+    "summary": "Run the same crowded core at 0.1, 0.5 and 1.0 and compare what survives.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "energy",
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      },
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "attractorMass": 150,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 10,
+      "debrisCount": 40,
+      "debrisSize": 2.4,
+      "restitution": 0.1,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "Restitution decides how much closing speed each contact returns — 0.1 nearly dead, 1.0 fully elastic — and running the same crowded core at 0.1, 0.5 and 1.0 shows the ladder directly in the crowd's pace.",
+      "theory": "At restitution e, a contact returns a fraction e of the approach speed along the line of impact, so the kinetic energy retained per collision scales as e²: about 1 percent at 0.1 and 100 percent at 1.0. The field keeps feeding speed back as blocks fall, so even the dead ladder keeps moving — it grinds rather than stops. The avgSpeed history is the ladder's readout.",
+      "steps": [
+        "Run at restitution 0.1 and follow avgSpeed for 30 s.",
+        "Reset to 0.5 and repeat the measurement.",
+        "Reset to 1.0 and repeat once more.",
+        "Rank the three runs by pace and explain the ranking with e²."
+      ],
+      "questions": [
+        "Why does the dead core keep moving at all?",
+        "How does the retained energy fraction scale with restitution?",
+        "Which run spreads widest, and why?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-collision-springy-b",
+    "engine": "chaos",
+    "title": "A springy, crowded core",
+    "summary": "Restitution 1 in the tight 150-mass shell logs 690 close approaches per minute.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "forces-and-motion",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "attractorMass": 150,
+      "gravity": 1,
+      "spawnRadius": 14,
+      "spawnSpeed": 12,
+      "debrisCount": 40,
+      "debrisSize": 2.4,
+      "restitution": 1,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "In the tightest crowded shell, elastic contacts keep the 40 large blocks energetic: hundreds of approaches within 1.5 units per minute, with pairwise gaps dipping to 0.13 units.",
+      "theory": "Spawn speeds of 6 to 19.2 units/s straddle the shell's 14.6 to 22.4 units/s circular demands, so blocks cross constantly while the elastic contacts return the full closing speed. Nothing damps: the core stays a hot, springy swarm whose blocks rebound off each other the way billiard balls do. The energy that gravity grants on the way in is handed back on the way out.",
+      "steps": [
+        "Run for 30 s and watch the rapid, sharp rebounds.",
+        "Track avgSpeed and confirm it holds up.",
+        "Watch two blocks exchange speeds in a head-on contact.",
+        "Reset with restitution 0.1 and compare the crowd's pace."
+      ],
+      "questions": [
+        "What is conserved at each elastic contact?",
+        "Why does this core never quiet down?",
+        "How does the crowd's spread respond to the springiness?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-collision-dead-b",
+    "engine": "chaos",
+    "title": "A dead-collision core at speed",
+    "summary": "Restitution 0.1 at warp 4: the same crowd grinds slower every simulated minute.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "energy",
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "attractorMass": 150,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 10,
+      "debrisCount": 40,
+      "debrisSize": 2.4,
+      "restitution": 0.1,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "At restitution 0.1 each contact returns a tenth of the closing speed, so the crowded core's mean speed sags run over run while gravity keeps recycling what is left.",
+      "theory": "The retained kinetic energy per contact scales as restitution squared — about 1 percent here — so a few contacts strip most of a block's organised motion. The field then re-accelerates blocks as they fall, so the core reaches a grinding equilibrium: slow, dense, and never still. Warp 4 compresses the sag into seconds of viewing.",
+      "steps": [
+        "Run at warp 4 and follow avgSpeed downward for a minute.",
+        "Read closest as the crowd packs tighter.",
+        "Reset with restitution 1 and compare the two histories.",
+        "Explain the sag with the retained-energy fraction."
+      ],
+      "questions": [
+        "Where does the lost kinetic energy go in a real swarm?",
+        "Why does the crowd pack tighter as it loses speed?",
+        "What would reverse the sag?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-collision-count-effect-b",
+    "engine": "chaos",
+    "title": "Count drives the contact rate",
+    "summary": "Ten blocks log 39 close approaches per minute; forty log 937 in the same field.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      }
+    ],
+    "params": {
+      "attractorMass": 120,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 8,
+      "debrisCount": 10,
+      "restitution": 0.6,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "In the same mass-120 shell, ten blocks log 39 approaches within 1.5 units per minute while forty log 937 — the contact rate scales with the count because each block's motion is unchanged.",
+      "theory": "The field acts per block, so neither the trajectories nor the volume change with the count; what scales is the number of pairs, roughly as count squared, plus the packing density. The ten-block crowd also spreads its pairwise gaps wider (minimum 0.30 units against 0.14). Contacts are a census of geometry, and geometry scales with how many bodies share it.",
+      "steps": [
+        "Run the ten-block preset at warp 4 and estimate the approach rate.",
+        "Reset with debrisCount 40 and repeat.",
+        "Compare the minimum gaps in both runs.",
+        "Explain the scaling from pair counting."
+      ],
+      "questions": [
+        "Why does the rate grow faster than the count itself?",
+        "What stays fixed when the count changes?",
+        "How would you normalise the rate per block?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-collision-energy-sag-b",
+    "engine": "chaos",
+    "title": "Watching the energy sag",
+    "summary": "Dead collisions in a crowded core show avgSpeed falling minute by minute.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "attractorMass": 150,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 10,
+      "debrisCount": 40,
+      "debrisSize": 2.4,
+      "restitution": 0.1,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "In the dead-collision core the mean speed sags as contacts strip the closing speeds, and tracking avgSpeed over minutes of simulated time is the cleanest measurement of the loss.",
+      "theory": "Each contact at restitution 0.1 retains about a hundredth of the relative kinetic energy, so a crowd making hundreds of contacts per minute loses its organised motion quickly. Gravity re-grants speed to falling blocks, which is why the sag bottoms out in a grinding swirl instead of a halt. The sag's depth and pace are set by the contact rate and the restitution together.",
+      "steps": [
+        "Run at warp 4 and record avgSpeed every 15 s of simulated time.",
+        "Reset with restitution 0.5 and repeat the measurements.",
+        "Reset with restitution 1 for a third history.",
+        "Plot the three sags and connect their depths to restitution."
+      ],
+      "questions": [
+        "Why does the sag flatten rather than reach zero?",
+        "How would you estimate the contact rate from the sag?",
+        "What does the residual speed in the settled crowd represent?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-collision-hot-core-b",
+    "engine": "chaos",
+    "title": "A hot, elastic core",
+    "summary": "In the 80-mass core at restitution 1 the mean speed holds near 14–15 units/s.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "forces-and-motion",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      }
+    ],
+    "params": {
+      "attractorMass": 80,
+      "gravity": 1,
+      "spawnRadius": 16,
+      "spawnSpeed": 10,
+      "debrisCount": 40,
+      "debrisSize": 1,
+      "restitution": 1,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "The mass-80 core keeps its 40 light blocks hot: the mean speed holds near 14 to 15 units/s while blocks dive to 1.6 units and fly out past 64 between some 200 close approaches per minute.",
+      "theory": "Light blocks (size 1, about 1 mass unit each) exchange little momentum per contact, so the crowd's speed statistics move slowly even with hundreds of approaches. Elastic contacts return the full closing speed, and gravity re-accelerates every diver, so the energy stays in circulation. The core reads as a hot gas confined by a central field.",
+      "steps": [
+        "Run at warp 4 and follow avgSpeed for a minute.",
+        "Watch one block dive deep and another fly outward.",
+        "Reset with debrisSize 3 and compare how contacts reshuffle speeds.",
+        "Explain why light contacts change less."
+      ],
+      "questions": [
+        "Why does the mean speed hold steady in this core?",
+        "What role does gravity play between contacts?",
+        "How would you cool this gas?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-design-densest-cloud-b",
+    "engine": "chaos",
+    "title": "Design the densest cloud",
+    "summary": "Minimise the typical gap between blocks — many configurations compete.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "forces-and-motion",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 200,
+      "gravity": 1,
+      "spawnRadius": 14,
+      "spawnSpeed": 8,
+      "debrisCount": 40,
+      "debrisSize": 3,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "The preset packs 40 large blocks into a collapsing core with pairwise gaps down to 0.04 units and 1732 approaches within 1.5 units per minute — beating it is an open design problem with several valid configurations.",
+      "theory": "Density in this system comes from three levers: a strong field that pulls blocks into a small volume, a low spawn speed that limits how far they climb back out, and a high count that fills the volume. Large blocks raise the contact rate but also their own exclusion volume. Because the levers interact — a tighter shell also strengthens the tidal peel — no configuration is obviously best, and the answer depends on how density is defined.",
+      "steps": [
+        "Run the preset and record the smallest gap you can observe from the trails.",
+        "Try spawnRadius 10 (the nearest available) and compare.",
+        "Try spawnSpeed 4 and compare the packing.",
+        "Define your density measure, defend it, and report the winner."
+      ],
+      "questions": [
+        "How did you define density, and why that way?",
+        "Which lever mattered most in your trials?",
+        "Why can two different configurations both claim to be densest?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-design-stretched-cloud-b",
+    "engine": "chaos",
+    "title": "Design the most stretched cloud",
+    "summary": "Maximise the radial elongation of the debris cloud — several parameter sets compete.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      }
+    ],
+    "params": {
+      "attractorMass": 200,
+      "gravity": 1,
+      "spawnRadius": 38,
+      "spawnSpeed": 8,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "The preset's cloud spans radii from 13 to 50 units within 10 s under the mass-200 field — designing a configuration with even stronger radial elongation is open-ended, since field strength, shell width and spawn speed all compete.",
+      "theory": "The tidal stretch grows with the absolute difference in acceleration across the shell, which favours a heavy attractor and a wide shell; but a wide shell also needs proportionally faster blocks to stay bound, and slow spawn speeds let the outer blocks drift away instead of stretching. Measuring the radial spread after a fixed interval is the fair comparison, and the best design depends on how long you are willing to wait.",
+      "steps": [
+        "Run the preset and measure the radial spread at 10 s of simulated time.",
+        "Try spawnRadius 50 with the same mass and compare.",
+        "Try attractorMass 120 at spawnRadius 24 and compare.",
+        "Define your elongation measure and report the best design."
+      ],
+      "questions": [
+        "How did you measure elongation, and what biases does it carry?",
+        "Why does a wider shell help the ratio but hurt the binding?",
+        "Which design wins if you wait only 5 s instead of 10?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-design-longest-ring-b",
+    "engine": "chaos",
+    "title": "Keep the ring alive longest",
+    "summary": "The preset ring drains within a minute — find the setting that holds a coherent ring.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "energy",
+        "code": "3.4.1.8"
+      }
+    ],
+    "params": {
+      "attractorMass": 90,
+      "gravity": 1,
+      "spawnRadius": 30,
+      "spawnSpeed": 11,
+      "debrisCount": 30,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "The preset ring leaks away — blocks reach 140 units by 10 s and 750 by 60 s — so designing the longest-lived coherent ring is an open task whose answer depends on which failure you attack first.",
+      "theory": "A ring survives when every block's speed sits between its local circular speed and the local escape speed. The preset hands out 5.5 to 17.6 units/s against escape speeds of 14.1 to 20 units/s, so the fastest blocks leave first. Raising the attractor mass lifts both thresholds; cutting the spawn speed narrows the spread; both have costs in shear and in crowding, so the best design is a trade.",
+      "steps": [
+        "Run the preset and record when the ring visibly breaks up.",
+        "Try attractorMass 150 with the same spawn and time the survival.",
+        "Try spawnSpeed 9 and time it again.",
+        "Pick your best setting and argue why it wins."
+      ],
+      "questions": [
+        "Which failure mode did your design target: escapes or collapse?",
+        "What did raising the mass cost you?",
+        "Could any setting hold the ring indefinitely, and why not?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-design-biggest-swing-b",
+    "engine": "chaos",
+    "title": "Maximise the vertical swing",
+    "summary": "Spawn speed 20 lifts the crowd's centre past 350 units — can you beat that?",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "projectile-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "projectile-motion",
+        "code": "3.4.1.4"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 20,
+      "debrisCount": 24,
+      "restitution": 0.6,
+      "timeScale": 1
+    },
+    "lesson": {
+      "objective": "The preset's 7-unit upward kick lifts the cloud's mean height past 350 units within a minute while blocks spread past 1800 — beating that swing is an open challenge with several working designs.",
+      "theory": "The upward kick is 0.35 of the spawn speed, so speed 20 grants 7 units/s of climb; in a field that grants only 1.7 units/s² at radius 20, the climb runs long before gravity turns it around. A tight spawn radius shortens the climb but deepens the later dive. The swing therefore trades kick against field strength, and the best answer depends on whether you score the climb, the return, or both.",
+      "steps": [
+        "Run the preset and record the largest mean height within a minute.",
+        "Try spawnSpeed 20 at spawnRadius 38 and compare.",
+        "Try attractorMass 30 with speed 16 and compare.",
+        "Define your scoring rule and name the winner."
+      ],
+      "questions": [
+        "Which design scored highest under your rule?",
+        "Why does a stronger field shorten the climb?",
+        "What does the cloud's return look like in your best design?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-design-collisionless-b",
+    "engine": "chaos",
+    "title": "Design a collisionless crowd",
+    "summary": "Keep every block a full block-length apart for a whole minute — a design puzzle.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "forces-and-motion"
+    ],
+    "curriculum": [
+      {
+        "standard": "au-acara",
+        "topic": "forces-and-motion",
+        "code": "ACSPH063"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics A.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 20,
+      "gravity": 1,
+      "spawnRadius": 60,
+      "spawnSpeed": 4,
+      "debrisCount": 6,
+      "restitution": 0.6,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "The preset — six slow blocks in a wide weak field — logs zero approaches within 1.5 units and a minimum pairwise gap of 15.5 units in a minute; the open task is to find every other configuration that achieves collisionlessness, and to say what 'collisionless' should mean.",
+      "theory": "Contacts require both proximity and converging motion, so the levers are few bodies, a large volume, and speeds that keep blocks from crossing: a weak field that lets blocks drift apart, a wide spawn radius, and a low count all help. The trade-off is that weak fields and wide shells also let blocks escape, so a collisionless crowd may simply be a dispersing one. Defining the criterion is part of the answer.",
+      "steps": [
+        "Run the preset and confirm no approach comes within 1.5 units.",
+        "Try debrisCount 12 at the same geometry and re-check.",
+        "Try a tighter or faster variant and find where contacts appear.",
+        "State your criterion for collisionless and list the settings that pass."
+      ],
+      "questions": [
+        "What criterion did you choose for 'collisionless'?",
+        "Why does a dispersing crowd make the test easier?",
+        "Could a bound, non-dispersing crowd also be collisionless?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-design-core-survival-b",
+    "engine": "chaos",
+    "title": "Keep forty blocks in the core",
+    "summary": "Hold the whole crowd inside radius 30 for two minutes — several settings manage it.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "energy",
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "ib-dp",
+        "topic": "energy",
+        "code": "DP Physics A.3"
+      },
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 120,
+      "gravity": 1,
+      "spawnRadius": 20,
+      "spawnSpeed": 6,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "The preset holds its 40 blocks between 4 and 26 units for a full minute — extending that to two minutes is an open design task, and more than one parameter set passes.",
+      "theory": "Keeping the crowd bound requires every block's speed below the local escape speed, which the preset achieves with spawn speeds of 3 to 9.6 units/s against escapes of 13 to 20. Holding it inside a tight radius additionally needs the speeds near the local circular pace, which they are not — hence the slow inward drift. Raising the spawn speed toward circular tightens the envelope but risks overshoot; the balance is the design.",
+      "steps": [
+        "Run the preset for two minutes and confirm the envelope stays inside 30.",
+        "Try spawnSpeed 8 and compare the envelope's width.",
+        "Try attractorMass 150 and compare again.",
+        "Report every setting that passed and the envelope each produced."
+      ],
+      "questions": [
+        "Which settings passed your two-minute test?",
+        "What trade-off did each passing design make?",
+        "Why can no design hold a perfectly fixed envelope?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-design-max-shear-b",
+    "engine": "chaos",
+    "title": "Maximise the shear across a shell",
+    "summary": "At radius 60 the circular speed ratio across the shell is 1.24 — find better.",
+    "subject": "physics",
+    "gradeBands": [
+      "11-12"
+    ],
+    "topics": [
+      "gravity-and-orbits"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.4"
+      }
+    ],
+    "params": {
+      "attractorMass": 60,
+      "gravity": 1,
+      "spawnRadius": 60,
+      "spawnSpeed": 8,
+      "debrisCount": 40,
+      "restitution": 0.6,
+      "timeScale": 4
+    },
+    "lesson": {
+      "objective": "The wide shell at radius 60 spans circular speeds 8.2 down to 5.3 units/s — a ratio of 1.55 across the extremes — and designing a configuration with even stronger differential rotation is an open task because the ratio depends only on the radii, while the consequences depend on everything else.",
+      "theory": "The angular-speed ratio across a shell is √(r_outer/r_inner), fixed by geometry alone; the widest shell the sliders allow maximises it. But a wide shell in this field also drains outward, so the sheared blocks may leave before the wind-up shows. The design tension is between shear ratio and survival time, and the answer depends on which you score.",
+      "steps": [
+        "Run the preset and estimate how much the shell winds up in 30 s.",
+        "Try spawnRadius 60 with a higher spawnSpeed to improve survival.",
+        "Try a narrower shell and measure the weaker wind-up.",
+        "Score both shear and survival and name the best compromise."
+      ],
+      "questions": [
+        "What wind-up did you measure in the preset?",
+        "Why is the shear ratio immune to the attractor mass?",
+        "How would you build a shell that shears and survives?"
+      ]
+    }
+  },
+  {
+    "id": "chaos-design-tidal-extreme-b",
+    "engine": "chaos",
+    "title": "Design the extreme tidal case",
+    "summary": "Heaviest field, tightest shell, fastest spawn: defend your choice of extreme.",
+    "subject": "physics",
+    "gradeBands": [
+      "university"
+    ],
+    "topics": [
+      "gravity-and-orbits",
+      "energy"
+    ],
+    "curriculum": [
+      {
+        "standard": "uk-alevel",
+        "topic": "gravity-and-orbits",
+        "code": "3.7.2.1"
+      },
+      {
+        "standard": "ib-dp",
+        "topic": "gravity-and-orbits",
+        "code": "DP Physics D.1"
+      }
+    ],
+    "params": {
+      "attractorMass": 200,
+      "gravity": 1,
+      "spawnRadius": 14,
+      "spawnSpeed": 12,
+      "debrisCount": 40,
+      "debrisSize": 3,
+      "restitution": 0.6,
+      "timeScale": 0.2
+    },
+    "lesson": {
+      "objective": "The preset pairs the strongest field with the tightest shell and a fast spawn, reaching 107 units/s² at the inner edge and 221 approaches per minute — deciding what 'most extreme' means, tidal difference or contact rate, is the open question.",
+      "theory": "The two candidate extremes pull in different directions: the tidal difference grows with field strength and shell tightness (107 against 14.1 units/s² here), while the contact rate grows with count, size and crowding (221 approaches within 1.5 units per minute at size 3). A configuration maximising one need not maximise the other, so the design must first fix its criterion.",
+      "steps": [
+        "Run the preset at warp 0.2 and measure both the acceleration spread and the contact rate.",
+        "Try spawnRadius 20 and compare both measures.",
+        "Try debrisSize 1 and compare again.",
+        "Fix your criterion, run three designs, and report the extreme you found."
+      ],
+      "questions": [
+        "Which criterion did you choose, and what does it measure?",
+        "Why do the two extremes favour different configurations?",
+        "Which measurement was harder to make reliably?"
+      ]
+    }
+  }
+]
