@@ -1,6 +1,7 @@
 /**
- * Curriculum standards, loaded from content/curriculum/*.json. Adding a country
- * is one data file plus one import here — no code changes.
+ * Curriculum standards, loaded from content/curriculum/*.json. The data stays in
+ * the repo because the library filters by standard; no standard citation or
+ * source link is rendered in the product.
  */
 import auAcara from '../../content/curriculum/au-acara.json'
 import cbse from '../../content/curriculum/in-cbse.json'
@@ -13,24 +14,9 @@ import usNgss from '../../content/curriculum/us-ngss.json'
 import vnGdpt from '../../content/curriculum/vn-gdpt.json'
 import ibDp from '../../content/curriculum/ib-dp.json'
 import ibMyp from '../../content/curriculum/ib-myp.json'
-import type { CurriculumRef } from '../sims/types'
+import { EXPERIMENTS } from './experiments'
 
-export interface CurriculumEntry {
-  code: string
-  title: string
-  gradeBand: string
-  subject: string
-  topic: string
-  source: string
-}
-
-export interface CurriculumStandard {
-  standard: string
-  standardTitle: string
-  entries: CurriculumEntry[]
-}
-
-const standards: CurriculumStandard[] = [
+const standardIds = [
   usNgss,
   usAp,
   ukGcse,
@@ -42,34 +28,16 @@ const standards: CurriculumStandard[] = [
   cnCurriculum,
   jpMext,
   auAcara,
-] as CurriculumStandard[]
+] as { standard: string }[]
 
-const byId = new Map(standards.map((standard) => [standard.standard, standard]))
-
-export function allStandards(): CurriculumStandard[] {
-  return standards
-}
-
-export function standardTitle(id: string): string | undefined {
-  return byId.get(id)?.standardTitle
-}
-
-/** Entries matching a manifest reference; falls back to the topic match. */
-export function entriesFor(ref: CurriculumRef): CurriculumEntry[] {
-  const standard = byId.get(ref.standard)
-  if (!standard) return []
-  const byTopic = standard.entries.filter((entry) => entry.topic === ref.topic)
-  const pool = byTopic.length > 0 ? byTopic : standard.entries
-  if (ref.code) {
-    const exact = pool.filter((entry) => entry.code === ref.code)
-    if (exact.length > 0) return exact
+/** Standard ids present in the catalog, for the library filter. */
+export function catalogStandards(): string[] {
+  const known = new Set(standardIds.map((entry) => entry.standard))
+  const seen = new Set<string>()
+  for (const experiment of EXPERIMENTS) {
+    for (const ref of experiment.curriculum) {
+      if (known.has(ref.standard)) seen.add(ref.standard)
+    }
   }
-  return pool.slice(0, 1)
-}
-
-/** Standard ids covering a topic, for the library filter. */
-export function standardsForTopic(topic: string): string[] {
-  return standards
-    .filter((standard) => standard.entries.some((entry) => entry.topic === topic))
-    .map((standard) => standard.standard)
+  return [...seen]
 }

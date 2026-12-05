@@ -1,7 +1,8 @@
 import { useMemo } from 'react'
+import { catalogStandards } from '../content/curriculum'
 import { useI18n } from '../i18n'
 import { useShell } from '../state/store'
-import { ENGINE_ORDER, EXPERIMENTS, ENGINE_TITLES, catalogStandards } from '../content/experiments'
+import { ENGINE_ORDER, EXPERIMENTS, ENGINE_TITLES } from '../content/experiments'
 import type { Subject } from '../sims/types'
 
 const SUBJECTS: Subject[] = ['physics', 'chemistry', 'biology', 'math']
@@ -37,11 +38,7 @@ export function LibrarySidebar() {
     })).filter((group) => group.items.length > 0)
   }, [filters])
 
-  const standards = useMemo(() => {
-    const unique = new Map<string, string>()
-    for (const entry of catalogStandards()) unique.set(entry.standard, entry.standard)
-    return [...unique.keys()]
-  }, [])
+  const standards = useMemo(() => catalogStandards(), [])
 
   return (
     <nav aria-label={t('nav.label')} className="flex h-full min-h-0 flex-col gap-4 border-e border-line bg-panel">

@@ -11,10 +11,6 @@ function emit() {
   for (const listener of listeners) listener()
 }
 
-export function registerLocale(code: string, messages: Messages) {
-  registry.set(code, messages)
-}
-
 export function availableLocales() {
   return [...registry.keys()]
 }

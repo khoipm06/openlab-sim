@@ -43,10 +43,6 @@ export function hasSim(id: string) {
   return factories.has(id)
 }
 
-export function simIds(): string[] {
-  return [...factories.keys()]
-}
-
 export async function loadSim(id: string): Promise<SimModule> {
   const factory = factories.get(id)
   if (!factory) throw new Error(`Unknown simulation: ${id}`)

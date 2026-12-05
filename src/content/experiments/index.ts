@@ -122,10 +122,6 @@ export function experimentById(id: string): Experiment | undefined {
   return byId.get(id)
 }
 
-export function experimentsForEngine(engine: string): Experiment[] {
-  return EXPERIMENTS.filter((experiment) => experiment.engine === engine)
-}
-
 export const ENGINE_TITLES: Record<string, string> = {
   orbits: 'Projectiles & Orbits',
   chaos: 'Gravity Well',
